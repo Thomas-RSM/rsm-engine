@@ -4198,5 +4198,315 @@
     "fresno car ac repair shop"
    ]
   ]
+ },
+ "medical-clinics-dallas": {
+  "kind": "pairs",
+  "eyebrow": "Medical clinics · Dallas",
+  "title": "A North Texas patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "No insurance",
+    "dallas walk in clinic no insurance"
+   ],
+   [
+    "For children",
+    "pediatrician dallas tx that accept medicaid"
+   ],
+   [
+    "A specialist, uninsured",
+    "dermatologist dallas no insurance"
+   ],
+   [
+    "A doubt",
+    "are free clinics really free"
+   ],
+   [
+    "From home",
+    "telehealth doctor dallas"
+   ]
+  ]
+ },
+ "medical-clinics-houston": {
+  "kind": "pairs",
+  "eyebrow": "Medical clinics · Houston",
+  "title": "A Gulf Coast patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Walk-in, uninsured",
+    "walk in clinic houston no insurance"
+   ],
+   [
+    "A doctor, uninsured",
+    "houston doctor no insurance"
+   ],
+   [
+    "Children",
+    "pediatrician houston medicaid accepted"
+   ],
+   [
+    "Nearby",
+    "urgent care houston heights"
+   ],
+   [
+    "Skin",
+    "dermatologist houston no insurance"
+   ]
+  ]
+ },
+ "medical-clinics-new-york": {
+  "kind": "pairs",
+  "eyebrow": "Medical clinics · New York",
+  "title": "A New York patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Open now",
+    "urgent care nyc open now"
+   ],
+   [
+    "By neighborhood",
+    "urgent care nyc midtown"
+   ],
+   [
+    "The price",
+    "urgent care nyc price"
+   ],
+   [
+    "Equipment",
+    "urgent care nyc x ray"
+   ],
+   [
+    "Coverage",
+    "primary care doctor nyc medicaid"
+   ]
+  ]
+ },
+ "medical-clinics-los-angeles": {
+  "kind": "pairs",
+  "eyebrow": "Medical clinics · Los Angeles",
+  "title": "A Southern California patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "State coverage",
+    "pediatrician los angeles medical"
+   ],
+   [
+    "Uninsured, urgent",
+    "urgent care los angeles no insurance"
+   ],
+   [
+    "Open now",
+    "urgent care los angeles open now"
+   ],
+   [
+    "County-wide",
+    "free clinics los angeles county"
+   ],
+   [
+    "By video",
+    "telehealth therapy los angeles"
+   ]
+  ]
+ },
+ "medical-clinics-chicago": {
+  "kind": "pairs",
+  "eyebrow": "Medical clinics · Chicago",
+  "title": "A Midwest patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Near the office",
+    "primary care doctor chicago loop"
+   ],
+   [
+    "Open now",
+    "urgent care chicago open now"
+   ],
+   [
+    "From the sofa",
+    "chicago telehealth urgent care"
+   ],
+   [
+    "Uninsured",
+    "free clinic chicago no insurance"
+   ],
+   [
+    "A specialist",
+    "dermatologist chicago no insurance"
+   ]
+  ]
+ },
+ "medical-clinics-miami": {
+  "kind": "pairs",
+  "eyebrow": "Medical clinics · Miami",
+  "title": "A South Florida patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Urgent care, by city",
+    "urgent care miami lakes"
+   ],
+   [
+    "For children",
+    "pediatrician miami lakes"
+   ],
+   [
+    "Primary care",
+    "primary care doctor miami beach"
+   ],
+   [
+    "Skin",
+    "dermatologist miami beach"
+   ],
+   [
+    "By video",
+    "telehealth miami florida"
+   ]
+  ]
+ },
+ "medical-clinics-atlanta": {
+  "kind": "pairs",
+  "eyebrow": "Medical clinics · Atlanta",
+  "title": "A Georgia patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A regular doctor",
+    "primary care physician atlanta"
+   ],
+   [
+    "By video",
+    "women’s telehealth atlanta"
+   ],
+   [
+    "By neighborhood",
+    "dermatologist atlanta buckhead"
+   ],
+   [
+    "Uninsured",
+    "can you go to a free clinic without insurance"
+   ],
+   [
+    "On the way",
+    "urgent care atlanta airport"
+   ]
+  ]
+ },
+ "medical-clinics-phoenix": {
+  "kind": "pairs",
+  "eyebrow": "Medical clinics · Phoenix",
+  "title": "A Valley patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Primary care, covered",
+    "primary care doctor phoenix that accepts ahcccs"
+   ],
+   [
+    "A specialist, covered",
+    "dermatologist phoenix that accept ahcccs"
+   ],
+   [
+    "Uninsured",
+    "dermatologist phoenix no insurance"
+   ],
+   [
+    "Open now",
+    "urgent care phoenix open now"
+   ],
+   [
+    "By video",
+    "telehealth urgent care"
+   ]
+  ]
+ },
+ "medical-clinics-denver": {
+  "kind": "pairs",
+  "eyebrow": "Medical clinics · Denver",
+  "title": "A Front Range patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Walk-in, uninsured",
+    "walk in clinic denver no insurance"
+   ],
+   [
+    "Primary care, covered",
+    "primary care doctor denver medicaid"
+   ],
+   [
+    "A specialist, covered",
+    "dermatologist denver medicaid"
+   ],
+   [
+    "Open now",
+    "urgent care denver open now"
+   ],
+   [
+    "By video",
+    "telehealth psychiatrist denver"
+   ]
+  ]
+ },
+ "medical-clinics-fresno": {
+  "kind": "pairs",
+  "eyebrow": "Medical clinics · Fresno",
+  "title": "A Central Valley patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Anyone with room",
+    "fresno doctors accepting new patients"
+   ],
+   [
+    "Frustration",
+    "can’t find a doctor accepting new patients"
+   ],
+   [
+    "Children, covered",
+    "pediatrician fresno ca accept medical"
+   ],
+   [
+    "Skin, covered",
+    "dermatologist fresno that accept medical"
+   ],
+   [
+    "Any hour",
+    "urgent care fresno 24 hour"
+   ]
+  ]
  }
 }

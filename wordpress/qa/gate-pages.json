@@ -1174,5 +1174,75 @@
 "example": "auto shop in clovis",
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "smog check;prices;ac"
+},
+"/industries/medical-clinics/dallas/": {
+"kw": "medical seo in dallas;dallas medical seo;seo for doctors in dallas",
+"type": "service",
+"example": "clinic in oak cliff",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;insurance;appointment"
+},
+"/industries/medical-clinics/houston/": {
+"kw": "medical seo in houston;houston medical seo;seo for doctors in houston",
+"type": "service",
+"example": "clinic in the heights",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;walk-in;medicaid"
+},
+"/industries/medical-clinics/new-york/": {
+"kw": "medical seo in new york;nyc medical seo;seo for doctors in new york",
+"type": "service",
+"example": "clinic in astoria",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;urgent care;medicaid"
+},
+"/industries/medical-clinics/los-angeles/": {
+"kw": "medical seo in los angeles;los angeles medical seo;seo for doctors in los angeles",
+"type": "service",
+"example": "clinic in koreatown",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;medi-cal;telehealth"
+},
+"/industries/medical-clinics/chicago/": {
+"kw": "medical seo in chicago;chicago medical seo;seo for doctors in chicago",
+"type": "service",
+"example": "clinic in the loop",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;primary care;telehealth"
+},
+"/industries/medical-clinics/miami/": {
+"kw": "medical seo in miami;miami medical seo;seo for doctors in miami",
+"type": "service",
+"example": "clinic in miami lakes",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;urgent care;pediatrician"
+},
+"/industries/medical-clinics/atlanta/": {
+"kw": "medical seo in atlanta;atlanta medical seo;seo for doctors in atlanta",
+"type": "service",
+"example": "clinic in buckhead",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;primary care;telehealth"
+},
+"/industries/medical-clinics/phoenix/": {
+"kw": "medical seo in phoenix;phoenix medical seo;seo for doctors in phoenix",
+"type": "service",
+"example": "clinic in glendale",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;ahcccs;urgent care"
+},
+"/industries/medical-clinics/denver/": {
+"kw": "medical seo in denver;denver medical seo;seo for doctors in denver",
+"type": "service",
+"example": "clinic in aurora",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;walk-in;medicaid"
+},
+"/industries/medical-clinics/fresno/": {
+"kw": "medical seo in fresno;fresno medical seo;seo for doctors in fresno",
+"type": "service",
+"example": "clinic in clovis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;new patients;medi-cal"
 }
 }
