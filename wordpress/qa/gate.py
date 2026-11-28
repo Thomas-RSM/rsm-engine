@@ -90,10 +90,10 @@ def main():
         if os.path.exists(src): open(os.path.join(d, 'assets', f), 'w', encoding='utf-8').write(open(src, encoding='utf-8').read() + (open(os.path.join(REPO, 'wordpress', 'rsm-theme', 'assets', 'wp.css'), encoding='utf-8').read() if f == 'site.css' else ''))
     out = os.path.join(d, 'result.json')
     arg = lambda k, dflt=None: a[a.index(k) + 1] if k in a else dflt
-    mt = re.search(r'Last reviewed\s+(\d{1,2})\s(\w{3})\w*\s(\d{4})', p.text); mon = dict(Jan=1, Feb=2, Mar=3, Apr=4, May=5, Jun=6, Jul=7, Aug=8, Sep=9, Oct=10, Nov=11, Dec=12)
+    mt = re.search(r'Last reviewed\s+(\w{3})\w*\s(\d{1,2}),\s(\d{4})', p.text); mon = dict(Jan=1, Feb=2, Mar=3, Apr=4, May=5, Jun=6, Jul=7, Aug=8, Sep=9, Oct=10, Nov=11, Dec=12)
     cfg = {'host': base, 'cwv_lab': False, 'lead': lead, 'no_lead': not lead}
     if arg('--trade'): cfg['trade_words'] = [x for x in arg('--trade').split(';') if x]
-    if mt: cfg['modified'] = '%s-%02d-%02d' % (mt.group(3), mon.get(mt.group(2), 0), int(mt.group(1))); cfg['modified_text'] = '%d %s %s' % (int(mt.group(1)), mt.group(2), mt.group(3))
+    if mt: cfg['modified'] = '%s-%02d-%02d' % (mt.group(3), mon.get(mt.group(1), 0), int(mt.group(2))); cfg['modified_text'] = '%s %d, %s' % (mt.group(1), int(mt.group(2)), mt.group(3))
     rng = {'home': [1500, 3500], 'hub': [600, 2200], 'problem': [900, 2600], 'pillar': [1200, 3200], 'service': [900, 2600], 'tool': [300, 8000], 'reference': [1200, 14000], 'about': [500, 2400], 'legal': [300, 4000]}
     cfg['words'] = rng.get(arg('--type', 'home'), [300, 3200])
     if arg('--example'): cfg['example'] = arg('--example')

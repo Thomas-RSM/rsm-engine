@@ -2,30 +2,30 @@
 
 Rules every spec follows: one lead keyword (qa/keyword-map.csv), a 40 to 60 word answer under the H1, question H2s,
 facts only from the signed register, one specific example, a dated original figure, FAQs of 40 to 60 words, a clear next step."""
-PUB = ('2026-11-28', '28 Nov 2026')
+PUB = ('2026-11-28', 'Nov 28, 2026')
 
 FIG = {}   # one original figure per page: what build.py hands to qa/figures.py to draw
 
 GATE = {
-    '/dsouza-equation/how-search-works/': {'kw': 'how does google search work;how do ai overviews work;how does chatgpt search work', 'type': 'pillar', 'example': 'ac repair dallas', 'original': '413;v1.0, 23 Nov 2026', 'trade': 'crawl;index;engine'},
-    '/dsouza-equation/seo-vs-aeo-vs-geo/': {'kw': 'seo vs geo;seo vs aeo;seo vs aeo vs geo', 'type': 'pillar', 'example': 'roofer in denver', 'original': '413;v1.0, 23 Nov 2026', 'trade': 'engine;assistant;invoice'},
-    '/elements/': {'kw': 'seo ranking factors;google ranking factors;seo factors', 'type': 'hub', 'example': 'plumber in miami', 'original': '113;v1.0, 23 Nov 2026', 'trade': 'title tag;reviews;listings'},
-    '/dsouza-equation/law-of-search/': {'kw': "d'souza's law of search;is seo dead;future of seo", 'type': 'pillar', 'example': 'when a pipe bursts', 'original': '413;v1.0, 23 Nov 2026', 'trade': 'engine;question;customers'},
-    '/dsouza-equation/engines/': {'kw': 'ai search engines;best ai search engines;list of ai search engines', 'type': 'pillar', 'example': 'dentist in chicago', 'original': 'engine register;23 Nov 2026', 'trade': 'engine;assistant;customers'},
-    '/dsouza-equation/method/': {'kw': 'seo strategy;seo process;how does seo work', 'type': 'pillar', 'example': 'plumber in miami', 'original': '413;v1.0, 23 Nov 2026', 'trade': 'log;report;day 5'},
-    '/dsouza-equation/standard/': {'kw': 'seo audit;seo audit checklist;website seo audit', 'type': 'reference', 'example': 'the title is 30 to 60 characters', 'original': '413;v1.0, 23 Nov 2026', 'trade': 'checks;page;site'},
-    '/dsouza-equation/read/': {'kw': 'on page seo;what is on page seo;on page seo checklist', 'type': 'pillar', 'example': 'law firm in new york', 'original': '250;v1.0, 23 Nov 2026', 'trade': 'crawl;index;markup'},
-    '/dsouza-equation/confirm/': {'kw': 'off page seo;what is off page seo;off page seo techniques', 'type': 'pillar', 'example': 'contractor in atlanta', 'original': '99;v1.0, 23 Nov 2026', 'trade': 'listings;reviews;mentions'},
-    '/dsouza-equation/choose/': {'kw': 'conversion rate optimization;what is conversion rate optimization;conversion rate optimization examples', 'type': 'pillar', 'example': 'dentist in chicago', 'original': '50;v1.0, 23 Nov 2026', 'trade': 'reviews;listing;call'},
-    '/dsouza-equation/': {'kw': "d'souza equation;how do search engines rank websites;how does google rank websites", 'type': 'pillar', 'example': 'who fixes a burst pipe', 'original': '413;v1.0, 23 Nov 2026', 'trade': 'engine;customers;reviews'},
-    '/ask/': {'kw': 'getting found online', 'type': 'tool', 'example': 'why did my reviews disappear', 'original': '413;v1.0, 23 Nov 2026', 'trade': 'question;answer;page'},
-    '/book/': {'kw': 'book a discovery call', 'type': 'tool', 'example': 'roofing company denver', 'original': '413;v1.0, 23 Nov 2026', 'trade': 'call;plumber;dentist'},
-    '/problems/seo-cost/': {'kw': 'how much does seo cost;seo pricing;seo cost for small business', 'type': 'problem', 'example': 'kitchen remodel atlanta', 'original': '177;v4, 18 Nov 2026', 'trade': 'quote;contract;month to month'},
-    '/problems/traffic-dropped/': {'kw': 'website traffic dropped suddenly;google ranking dropped dramatically;why has my website traffic dropped', 'type': 'problem', 'example': 'hvac repair dallas', 'original': '165;v4, 18 Nov 2026', 'trade': 'update;rankings;search console'},
-    '/problems/not-recommended-by-chatgpt/': {'kw': 'how to get my business recommended by chatgpt;how to get my business on chatgpt;how to show up in chatgpt', 'type': 'problem', 'example': 'divorce lawyer in new york', 'original': '211;v4, 18 Nov 2026', 'trade': 'lawyer;sources;reviews'},
-    '/problems/not-getting-leads/': {'kw': 'how to get more leads for my business;how to get more customers for my business;how to get more leads', 'type': 'problem', 'example': 'emergency dentist chicago', 'original': '186;v4, 18 Nov 2026', 'trade': 'dentist;reviews;listing'},
-    '/problems/not-showing-up-on-google/': {'kw': 'why is my business not showing up on google;why is my business not showing up on google maps;how to get my business on google', 'type': 'problem', 'example': 'roof repair denver', 'original': '170;v4, 18 Nov 2026', 'trade': 'roofer;profile;listing'},  # what the gate is told about each page: keywords, page type, the specific example and the dated original figure it must carry
-    '/problems/': {'kw': 'seo problems;common seo issues;seo issues', 'type': 'hub', 'example': 'emergency plumber miami', 'original': '166;v4, 18 Nov 2026', 'trade': 'plumber;roofer;dentist'},
+    '/dsouza-equation/how-search-works/': {'kw': 'how does google search work;how do ai overviews work;how does chatgpt search work', 'type': 'pillar', 'example': 'ac repair dallas', 'original': '413;v1.0, Nov 23, 2026', 'trade': 'crawl;index;engine'},
+    '/dsouza-equation/seo-vs-aeo-vs-geo/': {'kw': 'seo vs geo;seo vs aeo;seo vs aeo vs geo', 'type': 'pillar', 'example': 'roofer in denver', 'original': '413;v1.0, Nov 23, 2026', 'trade': 'engine;assistant;invoice'},
+    '/elements/': {'kw': 'seo ranking factors;google ranking factors;seo factors', 'type': 'hub', 'example': 'plumber in miami', 'original': '113;v1.0, Nov 23, 2026', 'trade': 'title tag;reviews;listings'},
+    '/dsouza-equation/law-of-search/': {'kw': "d'souza's law of search;is seo dead;future of seo", 'type': 'pillar', 'example': 'when a pipe bursts', 'original': '413;v1.0, Nov 23, 2026', 'trade': 'engine;question;customers'},
+    '/dsouza-equation/engines/': {'kw': 'ai search engines;best ai search engines;list of ai search engines', 'type': 'pillar', 'example': 'dentist in chicago', 'original': 'engine register;Nov 23, 2026', 'trade': 'engine;assistant;customers'},
+    '/dsouza-equation/method/': {'kw': 'seo strategy;seo process;how does seo work', 'type': 'pillar', 'example': 'plumber in miami', 'original': '413;v1.0, Nov 23, 2026', 'trade': 'log;report;day 5'},
+    '/dsouza-equation/standard/': {'kw': 'seo audit;seo audit checklist;website seo audit', 'type': 'reference', 'example': 'the title is 30 to 60 characters', 'original': '413;v1.0, Nov 23, 2026', 'trade': 'checks;page;site'},
+    '/dsouza-equation/read/': {'kw': 'on page seo;what is on page seo;on page seo checklist', 'type': 'pillar', 'example': 'law firm in new york', 'original': '250;v1.0, Nov 23, 2026', 'trade': 'crawl;index;markup'},
+    '/dsouza-equation/confirm/': {'kw': 'off page seo;what is off page seo;off page seo techniques', 'type': 'pillar', 'example': 'contractor in atlanta', 'original': '99;v1.0, Nov 23, 2026', 'trade': 'listings;reviews;mentions'},
+    '/dsouza-equation/choose/': {'kw': 'conversion rate optimization;what is conversion rate optimization;conversion rate optimization examples', 'type': 'pillar', 'example': 'dentist in chicago', 'original': '50;v1.0, Nov 23, 2026', 'trade': 'reviews;listing;call'},
+    '/dsouza-equation/': {'kw': "d'souza equation;how do search engines rank websites;how does google rank websites", 'type': 'pillar', 'example': 'who fixes a burst pipe', 'original': '413;v1.0, Nov 23, 2026', 'trade': 'engine;customers;reviews'},
+    '/ask/': {'kw': 'getting found online', 'type': 'tool', 'example': 'why did my reviews disappear', 'original': '413;v1.0, Nov 23, 2026', 'trade': 'question;answer;page'},
+    '/book/': {'kw': 'book a discovery call', 'type': 'tool', 'example': 'roofing company denver', 'original': '413;v1.0, Nov 23, 2026', 'trade': 'call;plumber;dentist'},
+    '/problems/seo-cost/': {'kw': 'how much does seo cost;seo pricing;seo cost for small business', 'type': 'problem', 'example': 'kitchen remodel atlanta', 'original': '177;v4, Nov 18, 2026', 'trade': 'quote;contract;month to month'},
+    '/problems/traffic-dropped/': {'kw': 'website traffic dropped suddenly;google ranking dropped dramatically;why has my website traffic dropped', 'type': 'problem', 'example': 'hvac repair dallas', 'original': '165;v4, Nov 18, 2026', 'trade': 'update;rankings;search console'},
+    '/problems/not-recommended-by-chatgpt/': {'kw': 'how to get my business recommended by chatgpt;how to get my business on chatgpt;how to show up in chatgpt', 'type': 'problem', 'example': 'divorce lawyer in new york', 'original': '211;v4, Nov 18, 2026', 'trade': 'lawyer;sources;reviews'},
+    '/problems/not-getting-leads/': {'kw': 'how to get more leads for my business;how to get more customers for my business;how to get more leads', 'type': 'problem', 'example': 'emergency dentist chicago', 'original': '186;v4, Nov 18, 2026', 'trade': 'dentist;reviews;listing'},
+    '/problems/not-showing-up-on-google/': {'kw': 'why is my business not showing up on google;why is my business not showing up on google maps;how to get my business on google', 'type': 'problem', 'example': 'roof repair denver', 'original': '170;v4, Nov 18, 2026', 'trade': 'roofer;profile;listing'},  # what the gate is told about each page: keywords, page type, the specific example and the dated original figure it must carry
+    '/problems/': {'kw': 'seo problems;common seo issues;seo issues', 'type': 'hub', 'example': 'emergency plumber miami', 'original': '166;v4, Nov 18, 2026', 'trade': 'plumber;roofer;dentist'},
 }
 
 def make(h):
@@ -77,9 +77,9 @@ def make(h):
                  B('About Thomas', '/thomas-dsouza/', 'rs-more', mb=0)], 'rs-trust-who')
         proof = C([T('<ul class="rs-proof"><li><b>900+</b> businesses served since 2020. <span>Fact register C1</span></li>'
                      '<li><b>About 400</b> projects, 90% successful, by the founder’s own records. <span>Fact register C3</span></li>'
-                     '<li><b>413</b> numbered checks, published in full. <span>The D’Souza Standard, v1.0, 23 Nov 2026</span></li></ul>', mb=16),
+                     '<li><b>413</b> numbered checks, published in full. <span>The D’Souza Standard, v1.0, Nov 23, 2026</span></li></ul>', mb=16),
                    T('<p><b>Two commitments, in writing.</b> Everything ships, or that 15-day period is free. Half on page one by month four, or we keep working at no charge.</p>'
-                     '<p>Live work by day 5 and a report every 15 days. Every plan is month to month. Prices are discussed on the call, not listed here.</p>', 'rs-trust-terms', mb=14),
+                     '<p>Live work by day 5 and a report every 15 days. Every plan is month to month, with no setup fee. Prices are discussed on the call, not listed here.</p>', 'rs-trust-terms', mb=14),
                    B('Read the two commitments', '/commitments/', 'rs-more', mb=0)], 'rs-trust-proof glass')
         return S([G([who, proof], 'minmax(0,5fr) minmax(0,7fr)', 'minmax(0,1fr)', 'minmax(0,1fr)', g=(32, 56), cls='rs-boiler', align='center')], eid='trust')
 
@@ -127,7 +127,7 @@ def make(h):
                card('day', number='Check 3', title='Ask an AI assistant', text='Type the question a customer would ask. See which business it names, and why.'),
                card('day', number='Check 4', title='Date the drop', text='If calls fell, find the week it began. A date turns a mystery into a cause.'),
                card('day', number='Check 5', title='Ask three things of a quote', text='What will be mapped, what ships in the first fifteen days, and what is in writing.')], 5, 2, 1, g=(16, 16)),
-            T('<p>For example, a plumber, a roofer or a dentist in Miami would start with searches such as “plumber near me” and “emergency plumber miami”. People search in far more ways than owners expect: our own map counts 166 different searches that plumbers in Miami make when they look for a company like ours (v4, 18 Nov 2026).</p>', 'small rs-note', mt=22, mb=18),
+            T('<p>For example, a plumber, a roofer or a dentist in Miami would start with searches such as “plumber near me” and “emergency plumber miami”. People search in far more ways than owners expect: our own map counts 166 different searches that plumbers in Miami make when they look for a company like ours (v4, Nov 18, 2026).</p>', 'small rs-note', mt=22, mb=18),
             B('See your own trade and city', '/searches/', 'rs-more', mb=0), eid='checks'),
         sec('Everything else', 'What if mine is one of the narrower search marketing problems?', ['Then it is probably one of these: a suspended Google listing, a page Google crawled and will not index, reviews that vanished, a redesign that lost its rankings. The encyclopedia holds 1,822 entries so far, one per problem, each signed by the specialist who checked it.', 'Entries are being published here in batches. Until yours is up, the Ask page finds the closest answer, and a discovery call covers the rest.'],
             C([B('Ask a question', '/ask/'), B('See all 413 checks', '/dsouza-equation/standard/', 'rs-more')], 'rs-actions', 'row', flex_gap=gap(14), flex_wrap='wrap', flex_align_items='center', margin=box(0, 0, 0, 0)), eid='else'),
@@ -156,7 +156,7 @@ def make(h):
                    ('Check 2', 'Search your trade and city', 'Type what a customer would, such as “roof repair denver”. Note page one and the map separately.'),
                    ('Check 3', 'Search site:yourdomain.com', 'This lists the pages Google holds from your site. No results means the site is not indexed.'),
                    ('Check 4', 'Open your Business Profile', 'Sign in and look at its status: verified, pending, suspended or duplicate.')]),
-            T('<p>For example, a roofer in Denver would run Check 2 with “roof repair denver” and “roofing company denver”. Owners search in many ways too: our own map counts 170 different searches roofers in Denver make when they look for a company like ours (v4, 18 Nov 2026).</p>', 'small rs-note', mt=22, mb=18),
+            T('<p>For example, a roofer in Denver would run Check 2 with “roof repair denver” and “roofing company denver”. Owners search in many ways too: our own map counts 170 different searches roofers in Denver make when they look for a company like ours (v4, Nov 18, 2026).</p>', 'small rs-note', mt=22, mb=18),
             B('See the searches for your trade and city', '/searches/', 'rs-more', mb=0), eid='check'),
         sec('Six causes', 'Why is my business not showing up on Google, cause by cause?', ['A business not on Google has one of six causes. Match what the four checks showed you to the row, then to the fix.', 'More than one row can apply. Work from the top, because Google has to know the business exists before it can rank it.'],
             table('Why a business does not show up on Google: what you find, the cause and the fix', ('What you find', 'Cause', 'What fixes it'), [
@@ -198,7 +198,7 @@ def make(h):
                    ('Check 2', 'Compare with the three beside you', 'Count their reviews and yours. Note the rating, the date of the latest review and whether the owner replied.'),
                    ('Check 3', 'Tap to call', 'On a phone, tap your own call button. It should ring the right number in one tap, during the hours shown.'),
                    ('Check 4', 'Read your first screen', 'Open your page. Without scrolling, it should say what you do, where, and what to do next.')]),
-            T('<p>For example, a dentist in Chicago would run Check 2 against the three practices shown for “emergency dentist chicago”. Owners look for help in many ways as well: our own map counts 186 different searches dentists in Chicago make when they look for a company like ours (v4, 18 Nov 2026).</p>', 'small rs-note', mt=22, mb=18),
+            T('<p>For example, a dentist in Chicago would run Check 2 against the three practices shown for “emergency dentist chicago”. Owners look for help in many ways as well: our own map counts 186 different searches dentists in Chicago make when they look for a company like ours (v4, Nov 18, 2026).</p>', 'small rs-note', mt=22, mb=18),
             B('See the searches for your trade and city', '/searches/', 'rs-more', mb=0), eid='check'),
         sec('Six causes', 'How to get more leads for my business: where are the six leaks?', ['A website not getting leads is losing people at one of six points. Match what you see to the row, then to the fix.', 'Start at the top. The listing is seen before the website, so it loses more people than any page does.'],
             table('Why a business is found and not chosen: what you see, the cause and the fix', ('What you see', 'Cause', 'What fixes it'), [
@@ -239,7 +239,7 @@ def make(h):
                    ('Check 2', 'Ask two more assistants', 'Put the same question to Gemini and Perplexity. One answer proves little; three show a pattern.'),
                    ('Check 3', 'Ask about your business by name', 'Type “What do you know about” and your business name. Write down anything wrong or missing.'),
                    ('Check 4', 'Read the sources', 'Where an assistant shows its sources, open them. Those are the places you need to be named.')]),
-            T('<p>For example, a lawyer in New York would run Check 1 with “divorce lawyer in new york” and note who is named. Owners ask in many ways too: our own map counts 211 different searches law firms in New York make when they look for a company like ours (v4, 18 Nov 2026).</p>', 'small rs-note', mt=22, mb=18),
+            T('<p>For example, a lawyer in New York would run Check 1 with “divorce lawyer in new york” and note who is named. Owners ask in many ways too: our own map counts 211 different searches law firms in New York make when they look for a company like ours (v4, Nov 18, 2026).</p>', 'small rs-note', mt=22, mb=18),
             B('See who AI names, by trade and city', '/ai-recommendation-index/', 'rs-more', mb=0), eid='check'),
         sec('Six causes', 'How to get my business recommended by ChatGPT when it names a rival?', ['When an assistant names a rival, owners often assume it is random. It is not: each of these six answers points to a cause.', 'Match what the assistant said to the row. The fix is rarely on your own website alone.'],
             table('Why an AI assistant names another business: what it says, the cause and the fix', ('What the assistant does', 'Cause', 'What fixes it'), [
@@ -279,7 +279,7 @@ def make(h):
                    ('Check 2', 'See what fell', 'In Search Console, compare the weeks before and after. Is it every page, or a few? Search only, or all visits?'),
                    ('Check 3', 'Match Google’s updates', 'Open Google’s Search Status Dashboard and look for a ranking update in that week.'),
                    ('Check 4', 'List your own changes', 'A redesign, a new plugin, a host move, changed addresses, an edited listing: anything from that week.')]),
-            T('<p>For example, an HVAC company in Dallas whose calls fell in one week would check “hvac repair dallas” before and after that date. That is one search among many. Our own map holds 165 separate searches that HVAC owners in Dallas type when they want a company such as ours (v4, 18 Nov 2026).</p>', 'small rs-note', mt=22, mb=18),
+            T('<p>For example, an HVAC company in Dallas whose calls fell in one week would check “hvac repair dallas” before and after that date. That is one search among many. Our own map holds 165 separate searches that HVAC owners in Dallas type when they want a company such as ours (v4, Nov 18, 2026).</p>', 'small rs-note', mt=22, mb=18),
             B('Look up your own trade and city', '/searches/', 'rs-more', mb=0), eid='check'),
         sec('Seven causes', 'Google ranking dropped dramatically: which of seven causes is it?', ['When a Google ranking dropped dramatically, one of seven things happened. The date and the pattern from your four checks point to the row.', 'Rule out the top three first. They are the ones an owner can cause by accident, and the quickest to put right.'],
             table('Why traffic and rankings fall: the pattern, the cause and the fix', ('The pattern', 'Cause', 'What fixes it'), [
@@ -321,7 +321,7 @@ def make(h):
                    ('Step 2', 'Ask for the first fifteen days', 'Ask for named items with dates. “Onboarding” and “strategy” are not items.'),
                    ('Step 3', 'Ask what is in writing', 'Ask what is promised, what happens if it is missed, how you cancel and what you keep.'),
                    ('Step 4', 'Ask to see the log', 'Ask to see a log with links you can open. A monthly PDF of charts is not a log.')]),
-            T('<p>For example, a contractor in Atlanta comparing two quotes would ask each agency which searches it mapped, such as “kitchen remodel atlanta”. The map is the measure of the job: ours counts 177 separate searches contractors in Atlanta make when they want a company such as ours (v4, 18 Nov 2026).</p>', 'small rs-note', mt=22, mb=18),
+            T('<p>For example, a contractor in Atlanta comparing two quotes would ask each agency which searches it mapped, such as “kitchen remodel atlanta”. The map is the measure of the job: ours counts 177 separate searches contractors in Atlanta make when they want a company such as ours (v4, Nov 18, 2026).</p>', 'small rs-note', mt=22, mb=18),
             B('See a map for your trade and city', '/searches/', 'rs-more', mb=0), eid='check'),
         sec('Six ways to charge', 'How does SEO pricing work?', ['SEO pricing comes in six shapes. Each sells something different, so two quotes can differ widely and both be honest.', 'Find the row that matches your quote, then ask the question in the last column.'],
             table('How SEO is priced: the model, what it buys and what to ask', ('How it is priced', 'What you are buying', 'What to ask'), [
@@ -346,7 +346,7 @@ def make(h):
             ('What is a fair SEO cost for small business owners?', 'It depends on how many searches the business needs to win and how hard its market is. A one-trade business in one city needs a smaller map than a company serving several.\nCompare quotes by what will be mapped and what ships each month, not by the monthly figure alone.'),
             ('Is cheap SEO worth it?', 'Sometimes a low price buys real work on a small map, and that can be right for a small business. Often it buys a monthly report and little else.\nAsk the four questions on this page. Cheap work that ships and is logged beats expensive work that cannot be shown.'),
             ('Why do SEO quotes vary so much?', 'Because they are rarely quoting the same thing. One agency prices a large map and daily work; another prices a few pages and a report.\nUntil each states what is mapped, what ships and what is in writing, the two numbers cannot be compared.'),
-            ('Do I have to sign a long contract?', 'Not with us. Every plan is month to month, and you cancel by email.\nYou keep the website, the content, the listings and every account from day one. Nothing is held back and nothing is charged to leave. You own everything created.'),
+            ('Do I have to sign a long contract?', 'Not with us. Every plan is month to month, with no setup fee, and you cancel by email.\nYou keep the website, the content, the listings and every account from day one. Nothing is held back and nothing is charged to leave. You own everything created.'),
             ('What should an SEO proposal include?', 'The list of searches it targets, the items that ship in the first fifteen days, what is promised in writing, how the work is logged, and what you keep if you leave.\nA proposal missing any of the five is missing the part that lets you hold the agency to it.'),
         ]),
         trust(),
@@ -363,7 +363,7 @@ def make(h):
                    ('Step 2', 'Open the page', 'Each line opens the page that answers it, at the question.'),
                    ('Step 3', 'Not there? Send it', 'If nothing matches, send the question. A person replies, and it gets a page.')], 3),
             W('rsm-ask', {}, 'rv', mt=22),
-            T('<p>For example, typing “why did my reviews disappear” or “chatgpt” narrows the list to the pages that deal with it. Each answer was checked against the D’Souza Standard: 413 numbered checks, v1.0, 23 Nov 2026.</p>', 'small rs-note', mt=22, mb=18),
+            T('<p>For example, typing “why did my reviews disappear” or “chatgpt” narrows the list to the pages that deal with it. Each answer was checked against the D’Souza Standard: 413 numbered checks, v1.0, Nov 23, 2026.</p>', 'small rs-note', mt=22, mb=18),
             B('See the five problems owners bring us', '/problems/', 'rs-more', mb=0), eid='ask'),
         sec('Where to look', 'Which page answers which kind of question?', ['Most questions fall into one of five kinds. This table shows where each kind is answered, so you can go straight there.'],
             table('Kinds of SEO question and the page that answers each', ('The question sounds like', 'Kind', 'Where it is answered'), [
@@ -423,7 +423,7 @@ def make(h):
             ('Do I have to buy anything before the call?', 'No. There is no audit to buy first and no trial to sign up for, and you are not asked for a card to book.\nA discovery call is only worth having if you leave with something, so Thomas shows you what he found for your trade and city.'),
             ('How long is the call, and who is on it?', 'It takes 20 to 30 minutes and it is with Thomas D’Souza, the founder, not a salesperson. He has worked in digital marketing since 2010.\nBring anyone who helps you decide. One conversation is all we ask of you before work would begin.'),
             ('What do I need to have ready?', 'Only your trade, your city and your website address. If you were given a quote by another agency, or your calls fell on a known date, bring that too.\nYou do not need to share passwords or give access to anything before the call.'),
-            ('Will I get a price on the call?', 'Yes. Prices are not listed on this site because they depend on your trade, your city and how many searches have to be won. Thomas gives you the price on the call.\nEvery plan is month to month, and you own everything created for you.'),
+            ('Will I get a price on the call?', 'Yes. Prices are not listed on this site because they depend on your trade, your city and how many searches have to be won. Thomas gives you the price on the call.\nEvery plan is month to month, with no setup fee, and you own everything created for you.'),
             ('What if my trade is already taken in my city?', 'Then we tell you right away and do not sell you a plan. We take one business per trade per city, because two rivals cannot both be the business an engine names.\nYou can ask to be told if the place opens again.'),
         ]),
         trust(),
@@ -491,7 +491,7 @@ def make(h):
                    ('Check 2', 'Look for the words in the source', 'Open a page, view its source and search for your phone number. If it is missing, the text is added by script.'),
                    ('Check 3', 'Read the first screen aloud', 'Does it say who you are, what you do and where, in one sentence a stranger would understand?'),
                    ('Check 4', 'Ask an assistant what the site does', 'Give an AI assistant your web address and ask what the business does. Its answer is what it could read.')]),
-            T('<p>For example, a law firm in New York might find that “site:” shows 40 pages when it published 120. The other 80 are unread, whatever they say. In the D’Souza Standard, Read holds 250 of the 413 checks (v1.0, 23 Nov 2026), more than the other two terms together.</p>', 'small rs-note', mt=22, mb=18),
+            T('<p>For example, a law firm in New York might find that “site:” shows 40 pages when it published 120. The other 80 are unread, whatever they say. In the D’Souza Standard, Read holds 250 of the 413 checks (v1.0, Nov 23, 2026), more than the other two terms together.</p>', 'small rs-note', mt=22, mb=18),
             B('Is your business missing from Google?', '/problems/not-showing-up-on-google/', 'rs-more', mb=0), eid='check'),
         sec('Eight blockers', 'What makes a crawlable website, and what stops one?', ['A crawlable website lets an engine fetch every page, see its words and follow its links. Eight things commonly stop that, and most are accidents left over from a rebuild.'],
             table('What stops an engine reading a site: the blocker, the sign and the fix', ('The blocker', 'How to tell', 'What fixes it'), [
@@ -539,7 +539,7 @@ def make(h):
                    ('Check 2', 'Compare three listings', 'Open your Google profile and two directories. The name, address and phone should match to the letter.'),
                    ('Check 3', 'Read your latest review', 'Note its date and platform. An engine notices when the newest praise is two years old.'),
                    ('Check 4', 'Ask who recommends you', 'Ask an AI assistant which sources mention your business. An empty answer is the finding.')]),
-            T('<p>For example, a contractor in Atlanta who appears as “Smith Build”, “Smith Building Co.” and “Smith Builders LLC” on three sites has three weak records and no strong one. In the D’Souza Standard, Confirm holds 99 of the 413 checks (v1.0, 23 Nov 2026), in seven groups.</p>', 'small rs-note', mt=22, mb=18),
+            T('<p>For example, a contractor in Atlanta who appears as “Smith Build”, “Smith Building Co.” and “Smith Builders LLC” on three sites has three weak records and no strong one. In the D’Souza Standard, Confirm holds 99 of the 413 checks (v1.0, Nov 23, 2026), in seven groups.</p>', 'small rs-note', mt=22, mb=18),
             B('Google shows you and AI does not?', '/problems/not-recommended-by-chatgpt/', 'rs-more', mb=0), eid='check'),
         sec('Seven sources', 'What is off page SEO, and where does confirmation come from?', ['What is off page SEO? It is the work done away from your own pages. It has seven sources, and an engine weighs them together.'],
             table('The seven sources of confirmation, what each proves and how many checks cover it', ('The source', 'What it proves', 'Checks in the Standard'), [
@@ -579,7 +579,7 @@ def make(h):
                    ('Check 2', 'Time the first screen', 'Open your page and count to five. Could a stranger say what you do and how to reach you?'),
                    ('Check 3', 'Make the call yourself', 'Tap your number from the listing. Count the taps, and whether a person answers.'),
                    ('Check 4', 'Find your own proof', 'Look for a result, a review or a guarantee near the button. If you cannot see one, neither can they.')]),
-            T('<p>For example, a dentist in Chicago whose listing shows “Open now”, forty recent reviews and a one-tap call button is chosen over a better dentist whose listing shows none of them. In the D’Souza Standard, Choose holds 50 of the 413 checks (v1.0, 23 Nov 2026).</p>', 'small rs-note', mt=22, mb=18),
+            T('<p>For example, a dentist in Chicago whose listing shows “Open now”, forty recent reviews and a one-tap call button is chosen over a better dentist whose listing shows none of them. In the D’Souza Standard, Choose holds 50 of the 413 checks (v1.0, Nov 23, 2026).</p>', 'small rs-note', mt=22, mb=18),
             B('Found, and still not picked?', '/problems/not-getting-leads/', 'rs-more', mb=0), eid='check'),
         sec('Four moments', 'What is conversion rate optimization?', ['What is conversion rate optimization in practice? Winning four moments, of which the click is only the first. A searcher chooses, or does not, at each one, and a business can win three and lose at the fourth.'],
             table('The four moments of choice, what the searcher sees and what wins it', ('The moment', 'What the searcher sees', 'What wins it'), [
@@ -613,7 +613,7 @@ def make(h):
     P.append(page('standard', '/dsouza-equation/standard/', "SEO Audit: The D'Souza Standard, 413 Checks",
         'This SEO audit is the D’Souza Standard: 413 numbered checks, published in full. Use it on your own site, or hold any agency to it.', [
         hero(eq('The Standard'), 'The D’Souza Standard', 'The SEO audit, written out: all 413 checks',
-             'This SEO audit is the D’Souza Standard: 413 numbered checks, version 1.0, dated 23 Nov 2026, published here in full. Every page we build and every client site we take on is run through all of them. You can use the list on your own site, or hold any agency, including us, to it.',
+             'This SEO audit is the D’Souza Standard: 413 numbered checks, version 1.0, dated Nov 23, 2026, published here in full. Every page we build and every client site we take on is run through all of them. You can use the list on your own site, or hold any agency, including us, to it.',
              'Most agencies keep the method private. This is ours, in the open.', ctas=(('Book a discovery call', '/book/'), ('Ask a question', '/ask/'))),
         sec('How it is built', 'How is this SEO audit checklist organized?', ['The SEO audit checklist follows the D’Souza Equation. Every check belongs to one of its terms, so a failed check tells you which part of the equation it weakens.', 'The 413 checks sit in 27 groups. Of them, 193 apply to every page, 149 to the whole site and 71 to places beyond the site, such as listings and reviews.'],
             table('The 413 checks by equation term', ('Equation term', 'What it covers', 'Groups and checks'), [
@@ -637,7 +637,7 @@ def make(h):
                    ('Step 3', 'Mark each line', 'Pass, fail or cannot tell. Be strict: a check you are unsure of is a fail until shown otherwise.'),
                    ('Step 4', 'Fix the fails in order', 'Work from the top of the list. The early groups decide whether the later ones matter.')]),
             more=('What to check first, by problem', '/problems/'), eid='use'),
-        sec('Versions', 'How often does the Standard change?', ['It is versioned and dated. This is version 1.0 of 23 Nov 2026. When a new engine or a new kind of question matters, checks are added as numbered rows and the version moves.', 'A check is never quietly reworded. Changes are recorded on the corrections page.'],
+        sec('Versions', 'How often does the Standard change?', ['It is versioned and dated. This is version 1.0 of Nov 23, 2026. When a new engine or a new kind of question matters, checks are added as numbered rows and the version moves.', 'A check is never quietly reworded. Changes are recorded on the corrections page.'],
             more=('See the corrections record', '/about/corrections/'), eid='versions'),
         faq('Questions about the Standard', 'What do people ask about the checklist?', 'Short answers. For anything else, use the <a href="/ask/">Ask page</a>.', [
             ('Why publish the whole checklist?', 'Because a method you cannot see cannot be checked. Publishing all 413 lines lets a client hold us to them, and lets anyone compare another agency’s work with the same list.\nIt also means we cannot quietly skip the hard ones.'),
@@ -694,12 +694,12 @@ def make(h):
     ], parent='dsouza-equation'))
     # ------------------------------------------------------------------ /dsouza-equation/engines/
     P.append(page('engines', '/dsouza-equation/engines/', 'AI Search Engines: The Full List We Cover',
-        'AI search engines, search engines, maps and assistants. This is every engine that answers your customers, from our register of 23 Nov 2026.', [
+        'AI search engines, search engines, maps and assistants. This is every engine that answers your customers, from our register of Nov 23, 2026.', [
         hero(eq('Every engine'), 'The engine register', 'Every AI search engine and search engine we cover',
-             'AI search engines are systems that answer a question in sentences instead of a list of links: ChatGPT, Gemini, Perplexity, Copilot, Claude and Google’s own AI answers among them. To us an engine is any system that answers your customers. This page lists every one we cover, from our engine register of 23 Nov 2026.',
+             'AI search engines are systems that answer a question in sentences instead of a list of links: ChatGPT, Gemini, Perplexity, Copilot, Claude and Google’s own AI answers among them. To us an engine is any system that answers your customers. This page lists every one we cover, from our engine register of Nov 23, 2026.',
              'The list is open. A new engine is added as a row, with its date.', ctas=(('Book a discovery call', '/book/'), ('Ask a question', '/ask/'))),
         sec('AI answers', 'What is on our list of AI search engines?', ['The list has two columns that matter. Tracked means we put your customers’ questions to that engine and record what it answers. Covered means the work is done so your business can be read, confirmed and chosen there.'],
-            table('AI answer engines and assistants in the engine register, 23 Nov 2026', ('Engine', 'Maker', 'Tracked or covered'), [
+            table('AI answer engines and assistants in the engine register, Nov 23, 2026', ('Engine', 'Maker', 'Tracked or covered'), [
                 ('Google AI Overviews', 'Google', 'Tracked'), ('Google AI Mode', 'Google', 'Tracked'), ('Gemini', 'Google', 'Tracked'),
                 ('ChatGPT, including ChatGPT search', 'OpenAI', 'Tracked'), ('Microsoft Copilot', 'Microsoft', 'Tracked'), ('Perplexity', 'Perplexity', 'Tracked'),
                 ('Claude', 'Anthropic', 'Tracked'), ('Meta AI, in Facebook, Instagram and WhatsApp', 'Meta', 'Tracked'), ('Grok', 'xAI', 'Tracked'),
@@ -707,7 +707,7 @@ def make(h):
                 ('Le Chat', 'Mistral', 'Covered'), ('Brave Search AI answers', 'Brave', 'Covered'), ('DuckDuckGo AI answers', 'DuckDuckGo', 'Covered'), ('You.com', 'You.com', 'Covered'),
             ]), more=('See who AI recommends for your trade', '/ai-recommendation-index/'), eid='ai'),
         sec('Search', 'Which search engines do we cover?', ['The classic search engines still send most of the visits, and several AI search engines like ChatGPT lean on them for fresh information. Work that makes you readable to Google and Bing reaches the assistants built on top of them.'],
-            table('Search engines in the engine register, 23 Nov 2026', ('Engine', 'How it is covered', 'Tracked'), [
+            table('Search engines in the engine register, Nov 23, 2026', ('Engine', 'How it is covered', 'Tracked'), [
                 ('Google', 'Directly', 'Yes'), ('Bing', 'Directly', 'Yes'), ('Yahoo', 'Through Bing', 'Covered'), ('DuckDuckGo', 'Through Bing', 'Covered'), ('Brave Search', 'Directly', 'Covered'),
             ]), more=('How search engines rank websites', '/dsouza-equation/'), eid='search'),
         sec('Everywhere else', 'Where else do customers ask?', ['A customer does not only ask a search box. They ask a map, a video site, a neighbor on a social network, a review site and a speaker in the kitchen. Each is an engine, because each answers the question “who should I call?”'],
@@ -725,7 +725,7 @@ def make(h):
                    ('Step 2', 'Ask an assistant', 'Put the same question to ChatGPT or Gemini in a fresh chat.'),
                    ('Step 3', 'Ask a third', 'Try Perplexity, which shows its sources. Open them and see whether you are there.'),
                    ('Step 4', 'Compare', 'One engine naming you is luck. Three is a pattern. None is the finding.')]),
-            T('<p>For example, a dentist in Chicago would ask all three “which dentist should I see in Chicago for a cracked tooth?” and compare the names. Our engine register, compiled on 23 Nov 2026, is the list we run that question against.</p>', 'small rs-note', mt=22, mb=18),
+            T('<p>For example, a dentist in Chicago would ask all three “which dentist should I see in Chicago for a cracked tooth?” and compare the names. Our engine register, compiled on Nov 23, 2026, is the list we run that question against.</p>', 'small rs-note', mt=22, mb=18),
             B('Google shows you and AI does not?', '/problems/not-recommended-by-chatgpt/', 'rs-more', mb=0), eid='check'),
         sec('Keeping it current', 'How is the list kept up to date?', ['The register is never frozen and never a fixed count. A row is added when a new engine appears, or when customers of a trade start using an existing one to find businesses.'],
             steps([('First', 'It is noticed', 'A new engine launches, or an old one starts answering “who should I call?”'),
@@ -737,7 +737,7 @@ def make(h):
             ('What AI search engines are free to use?', 'At the time of writing, most offer a free version: ChatGPT, Gemini, Copilot, Perplexity, Claude and Meta AI among them, with paid plans for heavier use.\nThat matters to a business owner for one reason. If it is free, your customers are already asking it.'),
             ('Which AI does Google search use?', 'Google uses its own Gemini models. They write the AI Overviews shown above search results, they run AI Mode, and they are the Gemini assistant.\nThey draw on Google’s index and on Business Profiles, so the work done for Google search carries over.'),
             ('Which are the best AI search engines for finding a local business?', 'There is no single one, and the answer differs by person and by day. What matters to an owner is being named by whichever engine the customer happens to ask.\nThat is why we track ten of them for each client and do the same work for all.'),
-            ('How many of them are there?', 'More each year, which is why we do not publish a fixed count. On 23 Nov 2026 our register held sixteen AI answer engines, ten tracked and six covered.\nThe number will have changed by the time you read this. The method does not.'),
+            ('How many of them are there?', 'More each year, which is why we do not publish a fixed count. On Nov 23, 2026 our register held sixteen AI answer engines, ten tracked and six covered.\nThe number will have changed by the time you read this. The method does not.'),
         ]),
         trust(),
         closing('Every engine. <span class="gold">One answer: you.</span>', 'A discovery call is 20 to 30 minutes with Thomas. He asks the engines the question your customers ask, shows you who they name for your trade in your city, and tells you which searches you are missing.', 'No audit to buy first, no trial. One business per trade per city.'),
@@ -875,7 +875,7 @@ def make(h):
         hero([('Home', '/'), ('The Equation', '/dsouza-equation/'), ('Elements', '')], 'The elements', 'SEO ranking factors: every element of search, explained one by one',
              'SEO ranking factors are the things an engine weighs when it decides which business to name, and they are no secret. This page sets out all 113 elements we work on: on the site, in listings, off the site, on social, in research and in measurement. Each is tied to the part of the D’Souza Equation it serves.',
              'One element, one name, one page.', ctas=(('Book a discovery call', '/book/'), ('See all 413 checks', '/dsouza-equation/standard/'))),
-        sec('The count', 'What are the SEO ranking factors, by where the work happens?', ['An element is one thing we analyze or do: a title tag, a Google review, a local citation. The 413 checks of the D’Souza Standard (v1.0, 23 Nov 2026) are the tests; the 113 elements are the things being tested.'],
+        sec('The count', 'What are the SEO ranking factors, by where the work happens?', ['An element is one thing we analyze or do: a title tag, a Google review, a local citation. The 413 checks of the D’Souza Standard (v1.0, Nov 23, 2026) are the tests; the 113 elements are the things being tested.'],
             table('The 113 elements by where the work happens', ('Where', 'Elements', 'Such as'), [
                 ('On the site', '66', 'Title tags, schema markup, page speed, calls to action'),
                 ('Listings', '16', 'Google Business Profile categories, local citations, Google reviews'),
@@ -929,7 +929,7 @@ def make(h):
             closing(d['closing_h2'], d['closing_p'], 'No audit to buy first, no trial. One business per trade per city.'),
         ]
         P.append(page(d['key'], d['path'], d['title'], d['desc'], body, parent='services', kind='service', label=d['name']))
-        GATE[d['path']] = {'kw': d['kw'], 'type': 'service', 'example': d['example'], 'original': '413;v1.0, 23 Nov 2026', 'trade': d['trade']}
+        GATE[d['path']] = {'kw': d['kw'], 'type': 'service', 'example': d['example'], 'original': '413;v1.0, Nov 23, 2026', 'trade': d['trade']}
     T3 = lambda on: [('Term one', 'gold' if on == 'read' else 'green', 'Read', 'Can every engine read plainly what the business is, what it does and where?', 'On page SEO', '/dsouza-equation/read/'),
                      ('Term two', 'gold' if on == 'confirm' else 'green', 'Confirm', 'Do listings, reviews and mentions elsewhere say the same thing?', 'Off page SEO', '/dsouza-equation/confirm/'),
                      ('Term three', 'gold' if on == 'choose' else 'green', 'Choose', 'When people are shown the business, do they pick it?', 'Conversion rate optimization', '/dsouza-equation/choose/')]
@@ -1005,7 +1005,7 @@ def make(h):
         trust(),
         closing('Not sure which one? <span class="gold">Start with the problem.</span>', 'A discovery call is 20 to 30 minutes with Thomas. He shows you who AI names for your trade in your city, which customer searches you are missing, and whether your trade is still open.', 'No audit to buy first, no trial. One business per trade per city.'),
     ]))
-    GATE['/services/'] = {'kw': '', 'type': 'hub', 'example': 'dentist in chicago', 'original': '413;v1.0, 23 Nov 2026', 'trade': 'services;engine;plan'}
+    GATE['/services/'] = {'kw': '', 'type': 'hub', 'example': 'dentist in chicago', 'original': '413;v1.0, Nov 23, 2026', 'trade': 'services;engine;plan'}
     svc(dict(key='seo', path='/services/seo/', name='SEO', title='SEO Services | Relevant Search Media',
         desc='SEO services that start with a map of every search your customers make. Live work by day 5. Two commitments in writing.',
         kw='seo services;seo services company;affordable seo services for small businesses', example='electrician in phoenix', trade='searches;log;report',
@@ -1048,7 +1048,7 @@ def make(h):
         where_h2='Which trades and cities do we work in?', where_p=['Any US business that depends on being found. We work from New Delhi, India, on US hours, and take one business per trade per city.'],
         faq_about='this service', faq_h2='What do owners ask about SEO services?',
         faqs=[('What are SEO services, in plain words?', 'They are the work that gets a business named when someone searches for what it sells. That means a site engines can read, other sources that confirm it, and a listing people choose.\nA report alone is not a service. The service is the changes that ship.'),
-              ('Are there affordable SEO services for small businesses?', 'Yes, when the work is sized to the business. A small business in one city needs a smaller search map and less work than a company in ten.\nAffordable means worth what it costs and visible to you. Ours is month to month.'),
+              ('Are there affordable SEO services for small businesses?', 'Yes, when the work is sized to the business. A small business in one city needs a smaller search map and less work than a company in ten.\nAffordable means worth what it costs and visible to you. Ours is month to month, with no setup fee.'),
               ('Are SEO services worth it?', 'They are when the work reaches customers you want, and you can see it being done. They are not when the only output is a monthly chart.\nJudge by what shipped and by the leads you confirm were relevant, which is what our 15-day report shows.'),
               ('What is an SEO service provider responsible for?', 'For doing the work and showing it. A provider should name the searches it is working on, ship changes to the site and listings, and report what happened.\nIt is not responsible for a ranking nobody can promise, which is why our commitments are about work shipped and page-one share.'),
               ('How long before results show?', 'On our plans, live work goes up by day 5 and the first report arrives on day 15. Rankings usually start moving between day 30 and day 60.\nBy the end of month four, at least half the searches in your map reach page one of Google, or we keep working at no charge.')],
@@ -2216,7 +2216,7 @@ def make(h):
         trust(),
         closing('Read first, then decide. <span class="gold">Or ask Thomas directly.</span>', 'A discovery call is 20 to 30 minutes with Thomas. He shows you who AI names for your trade in your city, which customer searches you are missing, and whether your trade is still open.', 'No audit to buy first, no trial. One business per trade per city.'),
     ]))
-    GATE['/guides/'] = {'kw': 'seo guide;seo for beginners;how to do seo', 'type': 'hub', 'example': 'plumber in miami', 'original': '413;v1.0, 23 Nov 2026', 'trade': 'searches;guide;owner'}
+    GATE['/guides/'] = {'kw': 'seo guide;seo for beginners;how to do seo', 'type': 'hub', 'example': 'plumber in miami', 'original': '413;v1.0, Nov 23, 2026', 'trade': 'searches;guide;owner'}
 
     def guide(d):
         """One guide page, in the order the plan's guide blueprint sets: question, answer, key points, explain, check, verdict, how we handle it, FAQ."""
@@ -2234,7 +2234,7 @@ def make(h):
             closing(d['closing_h2'], d['closing_p'], 'No audit to buy first, no trial. One business per trade per city.'),
         ]
         P.append(page(d['key'], d['path'], d['title'], d['desc'], body, parent='guides', kind='article'))
-        GATE[d['path']] = {'kw': d['kw'], 'type': 'pillar', 'example': d['example'], 'original': '413;v1.0, 23 Nov 2026', 'trade': d['trade']}
+        GATE[d['path']] = {'kw': d['kw'], 'type': 'pillar', 'example': d['example'], 'original': '413;v1.0, Nov 23, 2026', 'trade': d['trade']}
 
     guide(dict(key='what-is-eeat', fig=({'kind': 'pillars', 'eyebrow': 'Guide', 'title': 'E-E-A-T: three qualities that hold up trust', 'items': [['Experience', 'You have done the work'], ['Expertise', 'You know the subject'], ['Authoritativeness', 'Others point to you']], 'base': 'Trust: accurate, honest, safe'}, 'Diagram: experience, expertise and authoritativeness shown as three pillars resting on trust', 'Trust is the base. Experience, expertise and authoritativeness are how a business shows it.'), path='/guides/what-is-eeat/', name='E-E-A-T, explained', title='What Is E-E-A-T? Google’s Trust Test, Explained',
         desc='What is E-E-A-T? It stands for experience, expertise, authoritativeness and trust. Here is what Google looks for and how a local business shows it.',
@@ -2432,7 +2432,7 @@ def make(h):
     # ------------------------------------------------------------------ identity pages
     def ident(key, path, title, desc, body, kw, example, trade, parent='', typ='about'):
         P.append(page(key, path, title, desc, body, parent=parent))
-        GATE[path] = {'kw': kw, 'type': typ, 'example': example, 'original': '413;v1.0, 23 Nov 2026', 'trade': trade}
+        GATE[path] = {'kw': kw, 'type': typ, 'example': example, 'original': '413;v1.0, Nov 23, 2026', 'trade': trade}
     ASK = 'Short answers. For anything else, use the <a href="/ask/">Ask page</a>.'
     SMALL = 'No audit to buy first, no trial. One business per trade per city.'
 
@@ -2630,9 +2630,9 @@ def make(h):
         hero([('Home', '/'), ('About', '/about/'), ('Corrections', '')], 'Corrections', 'Corrections',
              'When something on this site is wrong, we fix it and list it here with the date. A correction is any change to a fact, a figure or a claim; changes of wording that do not alter meaning are not listed. To report an error, write to info@relevantsearchmedia.com and name the page.',
              'When we get something wrong, we fix it and list it here, with the date.', ctas=(('Book a discovery call', '/book/'), ('Ask a question', '/ask/'))),
-        sec('The list', 'What has been corrected so far?', ['One entry since this site was published on 28 November 2026. New entries are added at the top.'],
+        sec('The list', 'What has been corrected so far?', ['One entry since this site was published on November 28, 2026. New entries are added at the top.'],
             table('Corrections to this site, newest first', ('Date', 'Where', 'What was corrected'), [
-                ('28 Nov 2026', 'Several inner pages', 'Wording that was not in the signed fact register was removed on the day of publication: a description of the discovery call as free, a promised reply time, and two quoted lines the founder had not written.'),
+                ('Nov 28, 2026', 'Several inner pages', 'Wording that was not in the signed fact register was removed on the day of publication: a description of the discovery call as free, a promised reply time, and two quoted lines the founder had not written.'),
             ]), more=('How we write and check everything we publish', '/about/editorial-policy/'), eid='list'),
         sec('What counts', 'What counts as a correction?', ['Any change to something a reader could rely on: a date, a number, a name, a claim about how an engine works or about what we do.', 'Fixing a typing error or tidying a sentence is not a correction and is not listed.'],
             more=('How we write and check everything we publish', '/about/editorial-policy/'), eid='counts'),
@@ -2695,7 +2695,7 @@ def make(h):
         'Our privacy policy in plain words. It says what this website collects, why, how long it is kept, and how to reach us about your details.', [
         hero([('Home', '/'), ('Privacy policy', '')], 'Privacy', 'Privacy policy',
              'This website collects only what you choose to send us: the details you type into a form. It sets no advertising cookies and runs no analytics or tracking scripts. This policy says what is collected, why, how long it is kept and how to have it shown, corrected or deleted.',
-             'What we collect, why, and how to reach us about it.', ctas=(('Book a discovery call', '/book/'), ('Ask a question', '/ask/')), note='Published 28 Nov 2026 by Relevant Search Media Pvt. Ltd.'),
+             'What we collect, why, and how to reach us about it.', ctas=(('Book a discovery call', '/book/'), ('Ask a question', '/ask/')), note='Published Nov 28, 2026 by Relevant Search Media Pvt. Ltd.'),
         sec('What we collect', 'What does this website collect?', ['Three things. The table sets out each one, why it is collected and how long it is kept. Nothing is deleted on a timer, so ask if you want it gone.'],
             table('What this website collects, why, and for how long', ('What', 'Why', 'How long'), [
                 ('Form details: name, email, and if you give them your business, phone, trade, city and message', 'To reply to you and prepare for a call', 'Until you ask us to delete them'),
@@ -2729,7 +2729,7 @@ def make(h):
         'The terms for using this website, in plain words. They cover what the site is for, who owns its content, and what it does and does not promise.', [
         hero([('Home', '/'), ('Terms', '')], 'Terms', 'Terms',
              'These are the terms for using this website. In short: the site is free to read, its content belongs to Relevant Search Media, and it gives general information, not advice about your particular business. Work we do for clients is covered by a separate written agreement, not by this page.',
-             'The terms for using this site.', ctas=(('Book a discovery call', '/book/'), ('Ask a question', '/ask/')), note='Published 28 Nov 2026 by Relevant Search Media Pvt. Ltd.'),
+             'The terms for using this site.', ctas=(('Book a discovery call', '/book/'), ('Ask a question', '/ask/')), note='Published Nov 28, 2026 by Relevant Search Media Pvt. Ltd.'),
         sec('In brief', 'What do these terms cover?', ['Five points. Each is explained further down the page.'],
             table('The terms of use in five points', ('Point', 'What it means', 'Where it matters'), [
                 ('Free to read', 'No account, payment or sign-up is needed', 'Every page'),
@@ -3023,15 +3023,15 @@ def make(h):
         hero([('Home', '/'), ('Open Log', '')], 'Open Log', 'An SEO report example: our own, updated in public',
              'This is an SEO report example drawn from a real site: this one. We run the D’Souza Method on our own website and publish the record: what was published, what was checked and what is not yet known. Nothing is rounded up, and a figure we do not have is shown as missing.',
              'We run the D’Souza Method on our own site and show the numbers: what we published, where we appear, who names us.', ctas=(('Book a discovery call', '/book/'), ('See all 413 checks', '/dsouza-equation/standard/'))),
-        sec('The record', 'What does this SEO report example show so far?', ['The position on 28 November 2026, the day this site was published. Each figure can be checked against the site itself.'],
-            table('This website’s own record, 28 Nov 2026', ('Measure', 'Figure', 'How to check it'), [
+        sec('The record', 'What does this SEO report example show so far?', ['The position on November 28, 2026, the day this site was published. Each figure can be checked against the site itself.'],
+            table('This website’s own record, Nov 28, 2026', ('Measure', 'Figure', 'How to check it'), [
                 ('Pages published', '67', 'Count the addresses in the sitemap'),
                 ('Words published', 'More than 88,000', 'Every page is public'),
                 ('Checks run on each page', '413', 'The list is published in full'),
                 ('Checks failed, any page', '0', 'A page with one failure is not published'),
                 ('Checks a machine could test', 'About 140 per page', 'The rest are marked untested, never passed'),
                 ('Lead searches assigned', 'One per page, none shared', 'No two pages aim at the same search'),
-            ]), figure('open-log', {'kind': 'stats', 'eyebrow': 'Open Log', 'title': 'This website, 28 Nov 2026', 'items': [['67', 'pages published'], ['413', 'checks run on each page'], ['0', 'checks failed']]}, 'Figure: 67 pages published, 413 checks run on each, none failed', 'Taken from the build record on the day of publication.'), more=('The SEO audit, written out: all 413 checks', '/dsouza-equation/standard/'), eid='record'),
+            ]), figure('open-log', {'kind': 'stats', 'eyebrow': 'Open Log', 'title': 'This website, Nov 28, 2026', 'items': [['67', 'pages published'], ['413', 'checks run on each page'], ['0', 'checks failed']]}, 'Figure: 67 pages published, 413 checks run on each, none failed', 'Taken from the build record on the day of publication.'), more=('The SEO audit, written out: all 413 checks', '/dsouza-equation/standard/'), eid='record'),
         sec('Not yet known', 'What is not in the report yet?', ['Three things, shown as missing until real data exists. A report that hides its gaps is not a report.'],
             table('What this report cannot show yet, and why', ('Measure', 'State', 'When it appears'), [
                 ('Where the site appears on Google', 'Not yet measured', 'Once Search Console has collected data'),
@@ -3081,7 +3081,7 @@ def make(h):
             closing(d['closing_h2'], d['closing_p'], SMALL),
         ]
         P.append(page(d['key'], d['path'], d['title'], d['desc'], body, parent='industries', kind='service', label=d['title'].split(' | ')[0]))
-        GATE[d['path']] = {'kw': d['kw'], 'type': 'service', 'example': d['example'], 'original': '413;v1.0, 23 Nov 2026', 'trade': d['trade']}
+        GATE[d['path']] = {'kw': d['kw'], 'type': 'service', 'example': d['example'], 'original': '413;v1.0, Nov 23, 2026', 'trade': d['trade']}
 
     trade(dict(key='plumbers', path='/industries/plumbers/', name='Plumbers', title='SEO for Plumbers | Relevant Search Media',
         desc='SEO for plumbers starts with the emergency call. Be the plumber Google, Maps and AI assistants name when a pipe bursts in your city.',

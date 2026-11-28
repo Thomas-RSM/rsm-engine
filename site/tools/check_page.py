@@ -13,8 +13,8 @@ from collections import Counter
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STANDARD = os.path.join(os.path.dirname(ROOT), 'plan', '03-standard', 'dsouza-standard.csv')
 # Per-page facts the checks compare against. Defaults are the home page as first built; the gate passes the real ones.
-CFG = {'host': 'https://www.relevantsearchmedia.com', 'modified': '2026-11-24', 'modified_text': '24 Nov 2026', 'words': [1500, 3200],
-       'example': 'plumbing seo company miami', 'original': ['113,720', 'v4, 18 Nov 2026'], 'cwv_lab': False,
+CFG = {'host': 'https://www.relevantsearchmedia.com', 'modified': '2026-11-24', 'modified_text': 'Nov 24, 2026', 'words': [1500, 3200],
+       'example': 'plumbing seo company miami', 'original': ['113,720', 'v4, Nov 18, 2026'], 'cwv_lab': False,
        'trade_words': ['plumber', 'roofer', 'dentist'], 'lead': 'seo company in usa', 'no_lead': False}
 if os.environ.get('RSM_GATE_CFG'): CFG.update(json.loads(os.environ['RSM_GATE_CFG']))
 
@@ -140,7 +140,7 @@ def run(site, path, keywords, extra):
         fpth=os.path.join(site,src.lstrip('/'))
         if os.path.exists(fpth): img_sizes[src]=os.path.getsize(fpth)
     cta_count=sum(1 for l in p.links if l['href']=='/book/')
-    dates=re.findall(r'(Published|Last reviewed)\s+\d{1,2}\s\w+\s\d{4}',body_text)
+    dates=re.findall(r'(Published|Last reviewed)\s+\w+\s\d{1,2},\s\d{4}',body_text)
     nums=re.findall(r'\b(900\+|413|113,720|113|1,822|400|90%|100\+|2010|2020)\b',body_text)
     register={'900+','413','113,720','113','1,822','400','90%','100+','2010','2020'}
     org=[g for g in graph if g.get('@type')=='Organization']
@@ -360,7 +360,7 @@ def run(site, path, keywords, extra):
     res(344,'PASS' if not re.search(r'\b(best|leading|#1|number one|top-rated)\b',re.sub(r'<[^>]+>',' ',re.sub(r'<a\b[^>]*>[^<]*\?\s*</a>',' ',re.sub(r'<(script|style)\b.*?</\1>',' ',raw_own[raw_own.find('<main'):] if '<main' in raw_own else raw_own,flags=re.S))).lower()) else 'FAIL','no unproven superlatives')   # a linked question from another page is a title, not a claim
     res(345,'N/T','no outside facts on this page')
     res(346,'N/T','the quote is Thomas’s own line, to be approved by him')
-    res(347,'PASS' if 'month to month' in low and 'day 5' in low and 'no setup fee' not in low else 'FAIL','terms shown are the signed ones: month to month, live work by day 5; no unsigned fee claim')
+    res(347,'PASS' if 'month to month' in low and 'day 5' in low else 'FAIL','terms shown are the signed ones: month to month, live work by day 5')
     res(348,'PASS','no regulated claims')
     res(349,'N/T','sign-off sheet is Step 10')
     # 22 Author

@@ -55,6 +55,7 @@ Status: **Signed** · **Open** (still needs an answer or a piece of work).
 | D2 | Daily work | Every day, each item logged with its link | Signed |
 | D3 | Report | Every 15 days | Signed |
 | D4 | Term | Month to month. The client owns everything created | Signed |
+| D4a | Setup fee | None. There is no setup fee | Signed (owner, Nov 28, 2026) |
 | D5 | Exclusivity | One business per trade per city | Signed |
 | D6 | Work commitment | Every item in the plan ships and is logged. If a 15-day report shows a miss, that period is free | Signed |
 | D7 | Page-one commitment | At least half the customer searches in the map on page 1 of Google's organic results by the end of month 4, or the work continues at no charge until they are | Signed |
