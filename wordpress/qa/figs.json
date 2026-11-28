@@ -4508,5 +4508,315 @@
     "urgent care fresno 24 hour"
    ]
   ]
+ },
+ "accountants-dallas": {
+  "kind": "pairs",
+  "eyebrow": "Accountants · Dallas",
+  "title": "A North Texas business owner, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A CPA for the company",
+    "small business cpa dallas"
+   ],
+   [
+    "The rate",
+    "dallas sales tax rate"
+   ],
+   [
+    "Behind on taxes",
+    "tax relief dallas texas"
+   ],
+   [
+    "The books",
+    "bookkeeping dallas texas"
+   ],
+   [
+    "Free help",
+    "free tax filing dallas library"
+   ]
+  ]
+ },
+ "accountants-houston": {
+  "kind": "pairs",
+  "eyebrow": "Accountants · Houston",
+  "title": "A Gulf Coast business owner, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "For the business",
+    "cpa houston small business"
+   ],
+   [
+    "Close by",
+    "cpa houston heights"
+   ],
+   [
+    "Trouble",
+    "tax relief houston tx"
+   ],
+   [
+    "The return",
+    "tax preparation houston tx"
+   ],
+   [
+    "For seniors",
+    "free tax preparation houston for seniors"
+   ]
+  ]
+ },
+ "accountants-new-york": {
+  "kind": "pairs",
+  "eyebrow": "Accountants · New York",
+  "title": "A New York freelancer, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "For a small business",
+    "small business tax accountant nyc"
+   ],
+   [
+    "Checking credentials",
+    "cpa nyc lookup"
+   ],
+   [
+    "Sales tax, by item",
+    "nyc sales tax on clothing"
+   ],
+   [
+    "For individuals",
+    "accountant nyc taxes"
+   ],
+   [
+    "Free filing",
+    "free tax preparation nyc library"
+   ]
+  ]
+ },
+ "accountants-los-angeles": {
+  "kind": "pairs",
+  "eyebrow": "Accountants · Los Angeles",
+  "title": "A Southern California client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A small firm, on purpose",
+    "small accounting firms los angeles"
+   ],
+   [
+    "For the business",
+    "small business cpa los angeles"
+   ],
+   [
+    "Rates going up",
+    "los angeles sales tax increase"
+   ],
+   [
+    "Help with tax",
+    "tax relief los angeles"
+   ],
+   [
+    "Free filing",
+    "vita tax prep los angeles"
+   ]
+  ]
+ },
+ "accountants-chicago": {
+  "kind": "pairs",
+  "eyebrow": "Accountants · Chicago",
+  "title": "A Midwest business owner, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A few hours a week",
+    "part time bookkeeper chicago"
+   ],
+   [
+    "Tax for the business",
+    "small business tax accountant chicago"
+   ],
+   [
+    "A small firm",
+    "small accounting firms in chicago"
+   ],
+   [
+    "Sales tax, by item",
+    "chicago sales tax food"
+   ],
+   [
+    "For seniors",
+    "free tax preparation chicago for seniors"
+   ]
+  ]
+ },
+ "accountants-miami": {
+  "kind": "pairs",
+  "eyebrow": "Accountants · Miami",
+  "title": "A South Florida business owner, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A preparer nearby",
+    "tax preparer miami lakes"
+   ],
+   [
+    "For the business",
+    "small business tax accountant miami"
+   ],
+   [
+    "An accountant on the Beach",
+    "accountant miami beach"
+   ],
+   [
+    "Trouble",
+    "tax relief miami florida"
+   ],
+   [
+    "Free help",
+    "miami dade free tax preparation near me"
+   ]
+  ]
+ },
+ "accountants-atlanta": {
+  "kind": "pairs",
+  "eyebrow": "Accountants · Atlanta",
+  "title": "A Georgia client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A specialty",
+    "forensic accountant atlanta"
+   ],
+   [
+    "A CPA for the return",
+    "cpa atlanta tax preparation"
+   ],
+   [
+    "For the business",
+    "small business cpa atlanta"
+   ],
+   [
+    "Trouble",
+    "tax relief atlanta ga"
+   ],
+   [
+    "For seniors",
+    "free tax preparation atlanta for seniors"
+   ]
+  ]
+ },
+ "accountants-phoenix": {
+  "kind": "pairs",
+  "eyebrow": "Accountants · Phoenix",
+  "title": "A Valley business owner, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "For the business",
+    "small business cpa phoenix az"
+   ],
+   [
+    "A shortlist",
+    "phoenix cpa firms"
+   ],
+   [
+    "The rate",
+    "phoenix sales tax rate"
+   ],
+   [
+    "On a car",
+    "phoenix sales tax on cars"
+   ],
+   [
+    "Free help",
+    "vita tax services phoenix az"
+   ]
+  ]
+ },
+ "accountants-denver": {
+  "kind": "pairs",
+  "eyebrow": "Accountants · Denver",
+  "title": "A Front Range business owner, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The license",
+    "denver sales tax license"
+   ],
+   [
+    "Filing",
+    "denver sales tax online"
+   ],
+   [
+    "For the business",
+    "small business tax accountant denver"
+   ],
+   [
+    "The books",
+    "part time bookkeeper"
+   ],
+   [
+    "Free help",
+    "free tax help denver colorado"
+   ]
+  ]
+ },
+ "accountants-fresno": {
+  "kind": "pairs",
+  "eyebrow": "Accountants · Fresno",
+  "title": "A Central Valley client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A shortlist",
+    "fresno cpa firms"
+   ],
+   [
+    "By county",
+    "accountant fresno county"
+   ],
+   [
+    "The rate",
+    "fresno sales tax rate"
+   ],
+   [
+    "Tax services",
+    "tax services fresno ca"
+   ],
+   [
+    "Free help",
+    "vita tax services fresno"
+   ]
+  ]
  }
 }

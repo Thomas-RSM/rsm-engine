@@ -1244,5 +1244,75 @@
 "example": "clinic in clovis",
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "patients;new patients;medi-cal"
+},
+"/industries/accountants/dallas/": {
+"kw": "seo for accountants in dallas;dallas accounting seo;cpa seo in dallas",
+"type": "service",
+"example": "cpa in irving",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "small business;sales tax;deadline"
+},
+"/industries/accountants/houston/": {
+"kw": "seo for accountants in houston;houston accounting seo;cpa seo in houston",
+"type": "service",
+"example": "cpa in the heights",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "small business;tax help;bookkeeping"
+},
+"/industries/accountants/new-york/": {
+"kw": "seo for accountants in new york;nyc accounting seo;cpa seo in new york",
+"type": "service",
+"example": "cpa in brooklyn",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "small business;sales tax;freelancer"
+},
+"/industries/accountants/los-angeles/": {
+"kw": "seo for accountants in los angeles;los angeles accounting seo;cpa seo in los angeles",
+"type": "service",
+"example": "cpa in burbank",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "small business;freelancer;sales tax"
+},
+"/industries/accountants/chicago/": {
+"kw": "seo for accountants in chicago;chicago accounting seo;cpa seo in chicago",
+"type": "service",
+"example": "cpa in wicker park",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "small business;bookkeeper;sales tax"
+},
+"/industries/accountants/miami/": {
+"kw": "seo for accountants in miami;miami accounting seo;cpa seo in miami",
+"type": "service",
+"example": "cpa in miami lakes",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "small business;tax preparer;bilingual"
+},
+"/industries/accountants/atlanta/": {
+"kw": "seo for accountants in atlanta;atlanta accounting seo;cpa seo in atlanta",
+"type": "service",
+"example": "cpa in sandy springs",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "small business;forensic;tax preparation"
+},
+"/industries/accountants/phoenix/": {
+"kw": "seo for accountants in phoenix;phoenix accounting seo;cpa seo in phoenix",
+"type": "service",
+"example": "cpa in scottsdale",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "small business;sales tax;cpa firm"
+},
+"/industries/accountants/denver/": {
+"kw": "seo for accountants in denver;denver accounting seo;cpa seo in denver",
+"type": "service",
+"example": "cpa in lakewood",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "sales tax;license;small business"
+},
+"/industries/accountants/fresno/": {
+"kw": "seo for accountants in fresno;fresno accounting seo;cpa seo in fresno",
+"type": "service",
+"example": "cpa in clovis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "cpa firm;county;agriculture"
 }
 }
