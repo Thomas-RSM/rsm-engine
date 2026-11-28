@@ -3628,9 +3628,9 @@ def make(h):
             sec('Ranking', d['rank_h2'], d['rank_p'], more=('Local SEO services', '/services/local-seo/'), eid='rank'),
             sec('The work', d['work_h2'], d['work_p'], table(d['work_caption'], ('The job', 'What it means here', 'Part of the equation'), d['work']), more=('Our SEO strategy, day by day', '/dsouza-equation/method/'), eid='work'),
             sec('Leads', d['leads_h2'], d['leads_p'], more=('How to get more leads for my business', '/problems/not-getting-leads/'), eid='leads'),
-            sec('AI answers', d['ai_h2'], d['ai_p'], more=('How does ChatGPT recommend businesses?', '/ai-recommendation-index/'), eid='ai'),
+            sec('AI answers', d['ai_h2'], d['ai_p'][:1], C([T('<p>%s</p>' % x, mb=0) for x in d['ai_p'][1:]], 'rs-boiler', margin=box(0, 0, 0, 0), width={'unit': 'px', 'size': 800, 'sizes': []}), more=('How does ChatGPT recommend businesses?', '/ai-recommendation-index/'), eid='ai'),   # the second paragraph is our standing disclosure about unmeasured results: marked as a standard block
             sec('Check yourself', d['check_h2'], d['check_p'], steps(d['checks']), T('<p>%s</p>' % d['example_p'], 'small rs-note', mt=22, mb=18), B('Why is my business not showing up on Google?', '/problems/not-showing-up-on-google/', 'rs-more', mb=0), eid='check'),
-            S([H('Other cities', 'p', 'eyebrow'), C(others + [B('An SEO company for your city', '/cities/', 'rs-more')], 'rs-actions', 'row', flex_gap=gap(14), flex_wrap='wrap', flex_align_items='center', margin=box(0, 0, 0, 0))], 'rs-sec rs-related', eid='related', pad=(0, 40), pad_m=(0, 28)),
+            S([H('Other cities', 'p', 'eyebrow'), C(others + [B('An SEO company for your city', '/cities/', 'rs-more')], 'rs-actions', 'row', flex_gap=gap(14), flex_wrap='wrap', flex_align_items='center', margin=box(0, 0, 0, 0))], 'rs-sec rs-related rs-boiler', eid='related', pad=(0, 40), pad_m=(0, 28)),
             faq('Questions', d['faq_h2'], ASK, d['faqs']),
             trust(),
             closing(d['closing_h2'], d['closing_p'], SMALL),
