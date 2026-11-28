@@ -56,3 +56,15 @@ Updated 28 Nov 2026. Read this first when picking the work up.
 - Engine names should be checked at source before launch (register note).
 - FAQ questions on the first twelve inner pages were written before the plan was found; align them to the woven list.
 - Paint times are measured from a test machine. Real-visitor Core Web Vitals need Search Console.
+
+## Nov 28, 2026 — trade-in-city pages (plan: plan/05-keywords/trade-city-map.csv)
+
+- Owner's instruction: plan first, then page by page. Plan written first (120 URLs: 12 trades x 10 launch cities, one lead keyword each, no clash with existing leads), then pages built and gated singly.
+- URL pattern used: `/industries/<trade>/<city>/` (the plan's earlier `/new-york/plumbers/seo/` needs parent pages that do not exist; flagged to the owner).
+- One page per trade and city holds the owner's questions as headings ("How do I rank my ... in ...?", "How do I get more ... leads in ... from SEO?"), so no two pages compete.
+- Each page's searches table is real Google suggestion data for that city and trade, collected Nov 28, 2026 (raw files in plan/05-keywords/evidence/google-suggest-*-cities-2026-11-28.json). No business names from the suggestions are published.
+- No measured AI results are claimed on any city page; each says so.
+- Gate records: gates must run one at a time. Parallel runs overwrote each other's entries in pages.json; the affected pages were re-gated serially.
+- Found by the serial re-gate: two same-city pages of different trades shared 12.9% (limit 12%). Cause: city-specific phrases reused across trades. Fixes: qa/tcheck.py and qa/tshared.py check specs before publishing; the standing "no measured results" paragraph, the other-cities row and the repeated read-next links on city pages are marked rs-boiler (standard blocks); reused passages rewritten.
+- Ask page: third-level pages are no longer listed one by one (they are reached through their trade page), which also keeps the page readable as the site grows.
+- After a theme install the cache is purged; for a short time cached pages can reference script files that are being rebuilt. Gates run in that window fail on 404s and pass when re-run. Worth a proper fix (warm before purge, or purge selectively).
