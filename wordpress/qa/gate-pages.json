@@ -964,5 +964,75 @@
 "example": "immigration lawyer in downtown fresno",
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "referral;fee;immigration"
+},
+"/industries/contractors/dallas/": {
+"kw": "contractor seo in dallas;dallas contractor seo;seo for contractors in dallas",
+"type": "service",
+"example": "contractor in frisco",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "remodel;permit;adu"
+},
+"/industries/contractors/houston/": {
+"kw": "contractor seo in houston;houston contractor seo;seo for contractors in houston",
+"type": "service",
+"example": "contractor in bellaire",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "addition;permit;rebuild"
+},
+"/industries/contractors/new-york/": {
+"kw": "contractor seo in new york;nyc contractor seo;seo for contractors in new york",
+"type": "service",
+"example": "contractor in park slope",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "renovation;permit;license"
+},
+"/industries/contractors/los-angeles/": {
+"kw": "contractor seo in los angeles;los angeles contractor seo;seo for contractors in los angeles",
+"type": "service",
+"example": "contractor in culver city",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "adu;addition;permit"
+},
+"/industries/contractors/chicago/": {
+"kw": "contractor seo in chicago;chicago contractor seo;seo for contractors in chicago",
+"type": "service",
+"example": "contractor in lincoln square",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "basement;permit;coach house"
+},
+"/industries/contractors/miami/": {
+"kw": "contractor seo in miami;miami contractor seo;seo for contractors in miami",
+"type": "service",
+"example": "contractor in coral gables",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "license;remodel;permit"
+},
+"/industries/contractors/atlanta/": {
+"kw": "contractor seo in atlanta;atlanta contractor seo;seo for contractors in atlanta",
+"type": "service",
+"example": "contractor in grant park",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "basement;renovation;permit"
+},
+"/industries/contractors/phoenix/": {
+"kw": "contractor seo in phoenix;phoenix contractor seo;seo for contractors in phoenix",
+"type": "service",
+"example": "contractor in chandler",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "backyard;adu;license"
+},
+"/industries/contractors/denver/": {
+"kw": "contractor seo in denver;denver contractor seo;seo for contractors in denver",
+"type": "service",
+"example": "contractor in arvada",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "basement;license;adu"
+},
+"/industries/contractors/fresno/": {
+"kw": "contractor seo in fresno;fresno contractor seo;seo for contractors in fresno",
+"type": "service",
+"example": "contractor in clovis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "adu;license;renovation"
 }
 }

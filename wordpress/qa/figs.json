@@ -3268,5 +3268,315 @@
     "how much does a tenant lawyer cost"
    ]
   ]
+ },
+ "contractors-dallas": {
+  "kind": "pairs",
+  "eyebrow": "Contractors · Dallas",
+  "title": "A North Texas remodel, in five planning searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The kitchen budget",
+    "kitchen remodel dallas cost"
+   ],
+   [
+    "A backyard unit",
+    "dallas adu rules"
+   ],
+   [
+    "Checking the contractor",
+    "dallas contractor license search"
+   ],
+   [
+    "Permit fees",
+    "dallas building permit fee schedule"
+   ],
+   [
+    "Doing it alone",
+    "can you build a home addition yourself"
+   ]
+  ]
+ },
+ "contractors-houston": {
+  "kind": "pairs",
+  "eyebrow": "Contractors · Houston",
+  "title": "A Gulf Coast building project, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Adding on",
+    "home additions houston tx"
+   ],
+   [
+    "A unit in the yard",
+    "houston adu requirements"
+   ],
+   [
+    "Is a license needed?",
+    "general contractor license houston texas"
+   ],
+   [
+    "The permit",
+    "houston building permit application"
+   ],
+   [
+    "The kitchen",
+    "kitchen remodel cost houston"
+   ]
+  ]
+ },
+ "contractors-new-york": {
+  "kind": "pairs",
+  "eyebrow": "Contractors · New York",
+  "title": "A New York renovation, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The license, by name",
+    "nyc contractor license search by name"
+   ],
+   [
+    "The permit",
+    "nyc building permit search by address"
+   ],
+   [
+    "Getting it filed",
+    "nyc building permit expediter"
+   ],
+   [
+    "The kitchen",
+    "kitchen remodel nyc cost"
+   ],
+   [
+    "The bathroom",
+    "bathroom remodel nyc cost"
+   ]
+  ]
+ },
+ "contractors-los-angeles": {
+  "kind": "pairs",
+  "eyebrow": "Contractors · Los Angeles",
+  "title": "A Southern California building project, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The cost of a unit",
+    "adu los angeles cost"
+   ],
+   [
+    "What is required",
+    "adu los angeles requirements"
+   ],
+   [
+    "What it looks like",
+    "adu los angeles photos"
+   ],
+   [
+    "An addition",
+    "home addition cost los angeles"
+   ],
+   [
+    "The record",
+    "los angeles building permit history"
+   ]
+  ]
+ },
+ "contractors-chicago": {
+  "kind": "pairs",
+  "eyebrow": "Contractors · Chicago",
+  "title": "A Midwest remodel, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The new units",
+    "adu chicago ordinance"
+   ],
+   [
+    "The basement",
+    "basement remodel cost chicago"
+   ],
+   [
+    "The license",
+    "chicago contractor license lookup"
+   ],
+   [
+    "The permit",
+    "chicago building permit status"
+   ],
+   [
+    "The kitchen",
+    "kitchen remodel chicago cost"
+   ]
+  ]
+ },
+ "contractors-miami": {
+  "kind": "pairs",
+  "eyebrow": "Contractors · Miami",
+  "title": "A South Florida building project, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The county license",
+    "miami dade contractor license search"
+   ],
+   [
+    "A backyard unit",
+    "adu miami dade cost"
+   ],
+   [
+    "The bathroom",
+    "bathroom remodel miami cost"
+   ],
+   [
+    "On the Beach",
+    "general contractor miami beach"
+   ],
+   [
+    "The permit",
+    "miami building permit portal"
+   ]
+  ]
+ },
+ "contractors-atlanta": {
+  "kind": "pairs",
+  "eyebrow": "Contractors · Atlanta",
+  "title": "A Georgia renovation, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The basement",
+    "basement finishing atlanta ga"
+   ],
+   [
+    "The kitchen average",
+    "average kitchen remodel cost atlanta"
+   ],
+   [
+    "A backyard unit",
+    "atlanta adu rules"
+   ],
+   [
+    "Homes only",
+    "general contractor atlanta residential"
+   ],
+   [
+    "The permit",
+    "atlanta building permit tracker"
+   ]
+  ]
+ },
+ "contractors-phoenix": {
+  "kind": "pairs",
+  "eyebrow": "Contractors · Phoenix",
+  "title": "A Valley building project, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The backyard budget",
+    "how much does it cost for a backyard remodel"
+   ],
+   [
+    "Setbacks",
+    "phoenix adu setbacks"
+   ],
+   [
+    "The law",
+    "phoenix adu laws"
+   ],
+   [
+    "Homes only",
+    "residential general contractor phoenix"
+   ],
+   [
+    "The kitchen",
+    "kitchen remodel phoenix cost"
+   ]
+  ]
+ },
+ "contractors-denver": {
+  "kind": "pairs",
+  "eyebrow": "Contractors · Denver",
+  "title": "A Front Range building project, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Downstairs",
+    "basement finishing denver co"
+   ],
+   [
+    "In the yard",
+    "adu denver rules"
+   ],
+   [
+    "Which license?",
+    "denver contractor license types"
+   ],
+   [
+    "The fee",
+    "denver building permit fee schedule"
+   ],
+   [
+    "A modest kitchen",
+    "small kitchen remodel denver"
+   ]
+  ]
+ },
+ "contractors-fresno": {
+  "kind": "pairs",
+  "eyebrow": "Contractors · Fresno",
+  "title": "A Central Valley building project, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The program",
+    "fresno adu program"
+   ],
+   [
+    "City or county",
+    "adu fresno city"
+   ],
+   [
+    "Is a license needed?",
+    "can you be a general contractor without a license"
+   ],
+   [
+    "Old houses",
+    "old home renovation contractors near me"
+   ],
+   [
+    "The bathroom",
+    "how much is a bathroom remodel in california"
+   ]
+  ]
  }
 }
