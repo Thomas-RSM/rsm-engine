@@ -2826,6 +2826,10 @@ def make(h):
                 ('New York', 'New York', 'Northeast'), ('Los Angeles', 'California', 'West'), ('Chicago', 'Illinois', 'Midwest'), ('Houston', 'Texas', 'South'), ('Dallas', 'Texas', 'South'),
                 ('Miami', 'Florida', 'South'), ('Atlanta', 'Georgia', 'South'), ('Phoenix', 'Arizona', 'West'), ('Denver', 'Colorado', 'West'), ('Fresno', 'California', 'West'),
             ]), more=('Check if your trade is open in your city', '/open-board/'), eid='first'),
+        sec('By trade', 'Is there a page for my trade in my city?', ['For twelve trades in each of the first ten cities, yes. Each page shows what customers there search and how a business in that trade gets found.'],
+            C([T('<p><b>%s:</b> %s</p>' % (cn, ' · '.join('<a href="/industries/%s/%s/">%s</a>' % (tk, cs, tl) for tk, tl in (('plumbers', 'Plumbers'), ('hvac', 'HVAC'), ('electricians', 'Electricians'), ('roofers', 'Roofers'), ('contractors', 'Contractors'), ('landscapers', 'Landscapers'), ('auto-repair', 'Auto repair'), ('dentists', 'Dentists'), ('medical-clinics', 'Medical clinics'), ('law-firms', 'Law firms'), ('accountants', 'Accountants'), ('realtors', 'Real estate')))), 'small', mb=10)
+               for cs, cn in (('new-york', 'New York'), ('los-angeles', 'Los Angeles'), ('chicago', 'Chicago'), ('houston', 'Houston'), ('dallas', 'Dallas'), ('miami', 'Miami'), ('atlanta', 'Atlanta'), ('phoenix', 'Phoenix'), ('denver', 'Denver'), ('fresno', 'Fresno'))], 'rs-citytrades', margin=box(0, 0, 0, 0)),
+            more=('SEO by industry: find your trade', '/industries/'), eid='trades'),
         sec('More cities', 'Which other cities do we cover?', ['Forty more, listed by region. If yours is not here, ask: we serve the whole country, and no city is turned away.'],
             table('Further cities we serve, by region', ('Region', 'Cities', 'Count'), [
                 ('Northeast', 'Philadelphia, Boston, Washington, Baltimore', '4'),
