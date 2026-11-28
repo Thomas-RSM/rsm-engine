@@ -859,5 +859,40 @@
 "example": "dentist in the south loop",
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "patients;sunday;payment plan"
+},
+"/industries/dentists/miami/": {
+"kw": "dental seo in miami;miami dental seo;seo for dentists in miami",
+"type": "service",
+"example": "dentist in miami lakes",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;implants;cosmetic"
+},
+"/industries/dentists/atlanta/": {
+"kw": "dental seo in atlanta;atlanta dental seo;seo for dentists in atlanta",
+"type": "service",
+"example": "dentist in midtown",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;medicaid;payment plans"
+},
+"/industries/dentists/phoenix/": {
+"kw": "dental seo in phoenix;phoenix dental seo;seo for dentists in phoenix",
+"type": "service",
+"example": "dentist in tempe",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;ahcccs;kids"
+},
+"/industries/dentists/denver/": {
+"kw": "dental seo in denver;denver dental seo;seo for dentists in denver",
+"type": "service",
+"example": "dentist in lakewood",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;aligners;medicaid"
+},
+"/industries/dentists/fresno/": {
+"kw": "dental seo in fresno;fresno dental seo;seo for dentists in fresno",
+"type": "service",
+"example": "dentist in clovis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;medi-cal;kids"
 }
 }

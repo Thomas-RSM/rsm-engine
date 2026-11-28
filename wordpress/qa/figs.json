@@ -2803,5 +2803,160 @@
     "chicago dentist that accepts medicaid"
    ]
   ]
+ },
+ "dentists-miami": {
+  "kind": "pairs",
+  "eyebrow": "Dentists · Miami",
+  "title": "A South Florida dental patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Implants, priced",
+    "dental implants miami cost"
+   ],
+   [
+    "Whitening, by district",
+    "teeth whitening miami brickell"
+   ],
+   [
+    "Aligners nearby",
+    "invisalign miami lakes"
+   ],
+   [
+    "For the children",
+    "pediatric dentist miami gardens"
+   ],
+   [
+    "Without cover",
+    "dental cleaning miami no insurance"
+   ]
+  ]
+ },
+ "dentists-atlanta": {
+  "kind": "pairs",
+  "eyebrow": "Dentists · Atlanta",
+  "title": "A Georgia dental patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "An alternative",
+    "dental schools in atlanta that take patients"
+   ],
+   [
+    "State coverage",
+    "dentist atlanta that take medicaid"
+   ],
+   [
+    "Paying monthly",
+    "affordable dentist atlanta accepting payment plans"
+   ],
+   [
+    "Open now",
+    "emergency dentist atlanta open now"
+   ],
+   [
+    "By neighborhood",
+    "dentist atlanta midtown"
+   ]
+  ]
+ },
+ "dentists-phoenix": {
+  "kind": "pairs",
+  "eyebrow": "Dentists · Phoenix",
+  "title": "A Valley dental patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "State coverage",
+    "phoenix dentist that accept ahcccs"
+   ],
+   [
+    "For the kids",
+    "dentist phoenix kids"
+   ],
+   [
+    "Right now",
+    "dentist phoenix open now"
+   ],
+   [
+    "Paying later",
+    "emergency dentist phoenix accepting payment plans"
+   ],
+   [
+    "Implants",
+    "cost of dental implants in arizona"
+   ]
+  ]
+ },
+ "dentists-denver": {
+  "kind": "pairs",
+  "eyebrow": "Dentists · Denver",
+  "title": "A Front Range dental patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The whole brief",
+    "open and affordable dentist denver"
+   ],
+   [
+    "Aligner offers",
+    "invisalign deals denver"
+   ],
+   [
+    "State coverage",
+    "denver dentist that accept medicaid"
+   ],
+   [
+    "Uninsured, urgent",
+    "emergency dentist denver no insurance"
+   ],
+   [
+    "The right city",
+    "dentist denver colorado"
+   ]
+  ]
+ },
+ "dentists-fresno": {
+  "kind": "pairs",
+  "eyebrow": "Dentists · Fresno",
+  "title": "A Central Valley dental patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Coverage, every time",
+    "dentist fresno ca accepts medical"
+   ],
+   [
+    "Emergency, covered",
+    "emergency dentist fresno ca medi-cal"
+   ],
+   [
+    "For children",
+    "pediatric dentist fresno ca medi-cal"
+   ],
+   [
+    "At night",
+    "24 hour dentist fresno"
+   ],
+   [
+    "Help with cost",
+    "how can i get free dental work in california"
+   ]
+  ]
  }
 }
