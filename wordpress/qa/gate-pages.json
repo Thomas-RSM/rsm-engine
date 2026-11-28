@@ -894,5 +894,75 @@
 "example": "dentist in clovis",
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "patients;medi-cal;kids"
+},
+"/industries/law-firms/dallas/": {
+"kw": "law firm seo in dallas;dallas law firm seo;seo for lawyers in dallas",
+"type": "service",
+"example": "family lawyer in plano",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "consultation;contingency;practice area"
+},
+"/industries/law-firms/houston/": {
+"kw": "law firm seo in houston;houston law firm seo;seo for lawyers in houston",
+"type": "service",
+"example": "immigration lawyer in sugar land",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "consultation;spanish;fee"
+},
+"/industries/law-firms/new-york/": {
+"kw": "law firm seo in new york;nyc law firm seo;seo for lawyers in new york",
+"type": "service",
+"example": "tenant lawyer in queens",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "consultation;severance;tenant"
+},
+"/industries/law-firms/los-angeles/": {
+"kw": "law firm seo in los angeles;los angeles law firm seo;seo for lawyers in los angeles",
+"type": "service",
+"example": "employment lawyer in pasadena",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "contingency;county;consultation"
+},
+"/industries/law-firms/chicago/": {
+"kw": "law firm seo in chicago;chicago law firm seo;seo for lawyers in chicago",
+"type": "service",
+"example": "divorce lawyer in oak park",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "low cost;consultation;eviction"
+},
+"/industries/law-firms/miami/": {
+"kw": "law firm seo in miami;miami law firm seo;seo for lawyers in miami",
+"type": "service",
+"example": "immigration lawyer in hialeah",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "immigration;labor;consultation"
+},
+"/industries/law-firms/atlanta/": {
+"kw": "law firm seo in atlanta;atlanta law firm seo;seo for lawyers in atlanta",
+"type": "service",
+"example": "family lawyer in decatur",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "consultation;entertainment;family"
+},
+"/industries/law-firms/phoenix/": {
+"kw": "law firm seo in phoenix;phoenix law firm seo;seo for lawyers in phoenix",
+"type": "service",
+"example": "family lawyer in mesa",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "family;tenant;consultation"
+},
+"/industries/law-firms/denver/": {
+"kw": "law firm seo in denver;denver law firm seo;seo for lawyers in denver",
+"type": "service",
+"example": "employment lawyer in aurora",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "contingency;consultation;tenant"
+},
+"/industries/law-firms/fresno/": {
+"kw": "law firm seo in fresno;fresno law firm seo;seo for lawyers in fresno",
+"type": "service",
+"example": "immigration lawyer in downtown fresno",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "referral;fee;immigration"
 }
 }

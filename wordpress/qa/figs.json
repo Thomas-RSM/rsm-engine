@@ -2958,5 +2958,315 @@
     "how can i get free dental work in california"
    ]
   ]
+ },
+ "law-firms-dallas": {
+  "kind": "pairs",
+  "eyebrow": "Law firms · Dallas",
+  "title": "A North Texas legal client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The first meeting",
+    "dallas divorce lawyer free consultation"
+   ],
+   [
+    "The fee",
+    "divorce lawyers dallas cost"
+   ],
+   [
+    "No win, no fee",
+    "employment lawyer dallas contingency"
+   ],
+   [
+    "A referral",
+    "dallas lawyer referral service"
+   ],
+   [
+    "The county",
+    "lawyer dallas county"
+   ]
+  ]
+ },
+ "law-firms-houston": {
+  "kind": "pairs",
+  "eyebrow": "Law firms · Houston",
+  "title": "A Gulf Coast legal client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "In Spanish",
+    "divorce lawyers houston spanish speaking"
+   ],
+   [
+    "What it costs",
+    "how much does a divorce lawyer cost in houston"
+   ],
+   [
+    "When money is short",
+    "employment lawyer houston pro bono"
+   ],
+   [
+    "Renters",
+    "tenant lawyer houston free consultation"
+   ],
+   [
+    "After a crash",
+    "car wreck lawyer houston"
+   ]
+  ]
+ },
+ "law-firms-new-york": {
+  "kind": "pairs",
+  "eyebrow": "Law firms · New York",
+  "title": "A New York legal client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Cost, for renters",
+    "how much does a tenant lawyer cost in nyc"
+   ],
+   [
+    "Cost, for a ticket",
+    "how much does a traffic lawyer cost in nyc"
+   ],
+   [
+    "Leaving a job",
+    "employment lawyer nyc severance package"
+   ],
+   [
+    "Being let go",
+    "employment lawyer nyc wrongful termination"
+   ],
+   [
+    "The borough",
+    "tenant lawyer nyc queens"
+   ]
+  ]
+ },
+ "law-firms-los-angeles": {
+  "kind": "pairs",
+  "eyebrow": "Law firms · Los Angeles",
+  "title": "A Southern California legal client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The county",
+    "tenant lawyer los angeles county"
+   ],
+   [
+    "On contingency",
+    "employment lawyer los angeles contingency"
+   ],
+   [
+    "The divorce bill",
+    "how much does a divorce lawyer cost in los angeles"
+   ],
+   [
+    "Free help",
+    "criminal defense attorney los angeles pro bono"
+   ],
+   [
+    "After a crash",
+    "car accident lawyer los angeles free consultation"
+   ]
+  ]
+ },
+ "law-firms-chicago": {
+  "kind": "pairs",
+  "eyebrow": "Law firms · Chicago",
+  "title": "A Midwest legal client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Low cost",
+    "divorce lawyers chicago low cost"
+   ],
+   [
+    "The general price",
+    "how much does a lawyer cost in chicago"
+   ],
+   [
+    "Contingency",
+    "employment lawyer chicago contingency"
+   ],
+   [
+    "Evictions",
+    "eviction lawyer chicago"
+   ],
+   [
+    "Federal cases",
+    "federal criminal defense lawyer chicago"
+   ]
+  ]
+ },
+ "law-firms-miami": {
+  "kind": "pairs",
+  "eyebrow": "Law firms · Miami",
+  "title": "A South Florida legal client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Immigration, first meeting",
+    "immigration lawyer miami free consultation"
+   ],
+   [
+    "“Labor”, not employment",
+    "labor lawyer miami free consultation"
+   ],
+   [
+    "The county",
+    "eviction lawyer miami dade"
+   ],
+   [
+    "A nearby city",
+    "divorce lawyer miami lakes"
+   ],
+   [
+    "North of the river",
+    "car accident lawyer north miami"
+   ]
+  ]
+ },
+ "law-firms-atlanta": {
+  "kind": "pairs",
+  "eyebrow": "Law firms · Atlanta",
+  "title": "A Georgia legal client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A local field",
+    "entertainment lawyer atlanta free consultation"
+   ],
+   [
+    "Family",
+    "family lawyer atlanta ga"
+   ],
+   [
+    "Renting",
+    "landlord tenant lawyer atlanta ga"
+   ],
+   [
+    "Immigration, priced",
+    "immigration lawyer atlanta cost"
+   ],
+   [
+    "Work",
+    "employment lawyers atlanta free consultation"
+   ]
+  ]
+ },
+ "law-firms-phoenix": {
+  "kind": "pairs",
+  "eyebrow": "Law firms · Phoenix",
+  "title": "A Valley legal client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Family",
+    "family lawyers phoenix"
+   ],
+   [
+    "Divorce, priced",
+    "divorce lawyers phoenix cost"
+   ],
+   [
+    "Renters’ rights",
+    "tenant rights lawyer phoenix"
+   ],
+   [
+    "A first meeting",
+    "tenant lawyer phoenix free consultation"
+   ],
+   [
+    "Work",
+    "labor lawyer phoenix az"
+   ]
+  ]
+ },
+ "law-firms-denver": {
+  "kind": "pairs",
+  "eyebrow": "Law firms · Denver",
+  "title": "A Front Range legal client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Who you serve",
+    "divorce lawyers denver for men"
+   ],
+   [
+    "Contingency",
+    "employment lawyers denver contingency"
+   ],
+   [
+    "First meeting",
+    "criminal defense attorney denver free consultation"
+   ],
+   [
+    "Renters",
+    "tenant lawyer denver free consultation"
+   ],
+   [
+    "The right city",
+    "lawyer denver colorado"
+   ]
+  ]
+ },
+ "law-firms-fresno": {
+  "kind": "pairs",
+  "eyebrow": "Law firms · Fresno",
+  "title": "A Central Valley legal client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A pointer",
+    "fresno lawyer referral service"
+   ],
+   [
+    "How fees work",
+    "personal injury lawyer fee structure"
+   ],
+   [
+    "Near the courts",
+    "immigration lawyer downtown fresno"
+   ],
+   [
+    "A common charge",
+    "dui lawyer fresno"
+   ],
+   [
+    "Renting",
+    "how much does a tenant lawyer cost"
+   ]
+  ]
  }
 }
