@@ -1104,5 +1104,75 @@
 "example": "landscaper in clovis",
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "watering;prices;tree trimming"
+},
+"/industries/auto-repair/dallas/": {
+"kw": "auto repair seo in dallas;dallas auto repair seo;seo for auto repair shops in dallas",
+"type": "service",
+"example": "auto shop in garland",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "inspection;ac;transmission"
+},
+"/industries/auto-repair/houston/": {
+"kw": "auto repair seo in houston;houston auto repair seo;seo for auto repair shops in houston",
+"type": "service",
+"example": "auto shop in spring branch",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "estimate;mobile mechanic;ac"
+},
+"/industries/auto-repair/new-york/": {
+"kw": "auto repair seo in new york;nyc auto repair seo;seo for auto repair shops in new york",
+"type": "service",
+"example": "auto shop in the bronx",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "inspection;labor rate;borough"
+},
+"/industries/auto-repair/los-angeles/": {
+"kw": "auto repair seo in los angeles;los angeles auto repair seo;seo for auto repair shops in los angeles",
+"type": "service",
+"example": "auto shop in van nuys",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "smog check;inspection;classic"
+},
+"/industries/auto-repair/chicago/": {
+"kw": "auto repair seo in chicago;chicago auto repair seo;seo for auto repair shops in chicago",
+"type": "service",
+"example": "auto shop in pilsen",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "check engine;winter;emissions"
+},
+"/industries/auto-repair/miami/": {
+"kw": "auto repair seo in miami;miami auto repair seo;seo for auto repair shops in miami",
+"type": "service",
+"example": "auto shop in hialeah",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "ac;mobile;inspection"
+},
+"/industries/auto-repair/atlanta/": {
+"kw": "auto repair seo in atlanta;atlanta auto repair seo;seo for auto repair shops in atlanta",
+"type": "service",
+"example": "auto shop in east point",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "emissions;inspection;transmission"
+},
+"/industries/auto-repair/phoenix/": {
+"kw": "auto repair seo in phoenix;phoenix auto repair seo;seo for auto repair shops in phoenix",
+"type": "service",
+"example": "auto shop in tempe",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "ac;emissions;battery"
+},
+"/industries/auto-repair/denver/": {
+"kw": "auto repair seo in denver;denver auto repair seo;seo for auto repair shops in denver",
+"type": "service",
+"example": "auto shop in englewood",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "brakes;emissions;mobile"
+},
+"/industries/auto-repair/fresno/": {
+"kw": "auto repair seo in fresno;fresno auto repair seo;seo for auto repair shops in fresno",
+"type": "service",
+"example": "auto shop in clovis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "smog check;prices;ac"
 }
 }

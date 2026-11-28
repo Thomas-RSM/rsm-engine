@@ -3888,5 +3888,315 @@
     "is there a free app for landscape design"
    ]
   ]
+ },
+ "auto-repair-dallas": {
+  "kind": "pairs",
+  "eyebrow": "Auto repair · Dallas",
+  "title": "A North Texas driver, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The law",
+    "is smog check required in texas"
+   ],
+   [
+    "The fee",
+    "car inspection dallas cost"
+   ],
+   [
+    "Cold air",
+    "car ac repair dallas tx"
+   ],
+   [
+    "At my door",
+    "mobile mechanic dallas reviews"
+   ],
+   [
+    "The big one",
+    "transmission shop dallas"
+   ]
+  ]
+ },
+ "auto-repair-houston": {
+  "kind": "pairs",
+  "eyebrow": "Auto repair · Houston",
+  "title": "A Gulf Coast driver, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Close by",
+    "mobile mechanic houston within 5 mi"
+   ],
+   [
+    "At this hour",
+    "mobile mechanic houston open now"
+   ],
+   [
+    "No charge to look",
+    "car ac repair houston free estimate"
+   ],
+   [
+    "Prices",
+    "transmission repair houston prices"
+   ],
+   [
+    "By neighborhood",
+    "auto repair houston heights"
+   ]
+  ]
+ },
+ "auto-repair-new-york": {
+  "kind": "pairs",
+  "eyebrow": "Auto repair · New York",
+  "title": "A New York driver, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The rate",
+    "nyc mechanic labor rate"
+   ],
+   [
+    "The inspection",
+    "car inspection nyc cost"
+   ],
+   [
+    "Open now",
+    "auto repair nyc open now"
+   ],
+   [
+    "By borough",
+    "mobile mechanic nyc bronx"
+   ],
+   [
+    "The small job",
+    "oil change nyc price"
+   ]
+  ]
+ },
+ "auto-repair-los-angeles": {
+  "kind": "pairs",
+  "eyebrow": "Auto repair · Los Angeles",
+  "title": "A Southern California driver, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The smog fee",
+    "los angeles smog check cost"
+   ],
+   [
+    "The right station",
+    "los angeles star smog check"
+   ],
+   [
+    "A discount",
+    "los angeles smog check coupon"
+   ],
+   [
+    "Before buying",
+    "used car inspection los angeles"
+   ],
+   [
+    "Old cars",
+    "classic car inspection los angeles"
+   ]
+  ]
+ },
+ "auto-repair-chicago": {
+  "kind": "pairs",
+  "eyebrow": "Auto repair · Chicago",
+  "title": "A Midwest driver, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The light",
+    "free check engine light scan chicago"
+   ],
+   [
+    "The test",
+    "does chicago require smog check"
+   ],
+   [
+    "At the curb",
+    "mobile mechanic chicago prices"
+   ],
+   [
+    "Open now",
+    "auto repair chicago open now"
+   ],
+   [
+    "For work",
+    "uber car inspection chicago"
+   ]
+  ]
+ },
+ "auto-repair-miami": {
+  "kind": "pairs",
+  "eyebrow": "Auto repair · Miami",
+  "title": "A South Florida driver, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Cold air, nearby",
+    "car ac repair north miami"
+   ],
+   [
+    "At my door",
+    "mobile car ac repair miami"
+   ],
+   [
+    "The rules",
+    "does florida have smog checks"
+   ],
+   [
+    "A rebuilt title",
+    "rebuilt car inspection miami"
+   ],
+   [
+    "The small job",
+    "oil change miami prices"
+   ]
+  ]
+ },
+ "auto-repair-atlanta": {
+  "kind": "pairs",
+  "eyebrow": "Auto repair · Atlanta",
+  "title": "A Georgia driver, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Do I need it?",
+    "how do i know if i need an emissions test in georgia"
+   ],
+   [
+    "Before buying",
+    "pre purchase car inspection atlanta"
+   ],
+   [
+    "A salvage title",
+    "salvage car inspection in atlanta ga"
+   ],
+   [
+    "The costly repair",
+    "transmission repair atlanta cost"
+   ],
+   [
+    "Close and open",
+    "mobile mechanic atlanta within 5 mi"
+   ]
+  ]
+ },
+ "auto-repair-phoenix": {
+  "kind": "pairs",
+  "eyebrow": "Auto repair · Phoenix",
+  "title": "A desert driver, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Cold air, affordably",
+    "cheap car ac repair phoenix"
+   ],
+   [
+    "The law",
+    "phoenix smog laws"
+   ],
+   [
+    "Before buying",
+    "pre purchase car inspection phoenix"
+   ],
+   [
+    "Old cars",
+    "classic car inspection phoenix az"
+   ],
+   [
+    "The gearbox",
+    "transmission rebuild phoenix az"
+   ]
+  ]
+ },
+ "auto-repair-denver": {
+  "kind": "pairs",
+  "eyebrow": "Auto repair · Denver",
+  "title": "A Front Range driver, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Where to test",
+    "denver smog check locations"
+   ],
+   [
+    "Brakes",
+    "brake repair denver colorado"
+   ],
+   [
+    "At the curb",
+    "mobile mechanic denver prices"
+   ],
+   [
+    "Open now",
+    "auto repair denver open now"
+   ],
+   [
+    "Cold air",
+    "how to fix car ac not blowing cold air"
+   ]
+  ]
+ },
+ "auto-repair-fresno": {
+  "kind": "pairs",
+  "eyebrow": "Auto repair · Fresno",
+  "title": "A Central Valley driver, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Where to test",
+    "fresno smog check stations"
+   ],
+   [
+    "For free?",
+    "fresno free smog check"
+   ],
+   [
+    "Oil change",
+    "oil change fresno prices"
+   ],
+   [
+    "State fee",
+    "california car inspection cost"
+   ],
+   [
+    "Cold air",
+    "fresno car ac repair shop"
+   ]
+  ]
  }
 }
