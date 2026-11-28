@@ -684,5 +684,75 @@
 "example": "hvac company in clovis",
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "ac;maintenance;heater"
+},
+"/industries/electricians/dallas/": {
+"kw": "seo for electricians in dallas;dallas electrician seo;electrician marketing in dallas",
+"type": "service",
+"example": "electrician in garland",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "generator;permit;charger"
+},
+"/industries/electricians/houston/": {
+"kw": "seo for electricians in houston;houston electrician seo;electrician marketing in houston",
+"type": "service",
+"example": "electrician in pearland",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "generator;outage;inspection"
+},
+"/industries/electricians/new-york/": {
+"kw": "seo for electricians in new york;nyc electrician seo;electrician marketing in new york",
+"type": "service",
+"example": "electrician in park slope",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "rate;permit;wiring"
+},
+"/industries/electricians/los-angeles/": {
+"kw": "seo for electricians in los angeles;los angeles electrician seo;electrician marketing in los angeles",
+"type": "service",
+"example": "electrician in glendale",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "panel;charger;permit"
+},
+"/industries/electricians/chicago/": {
+"kw": "seo for electricians in chicago;chicago electrician seo;electrician marketing in chicago",
+"type": "service",
+"example": "electrician in bridgeport",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "conduit;permit;code"
+},
+"/industries/electricians/miami/": {
+"kw": "seo for electricians in miami;miami electrician seo;electrician marketing in miami",
+"type": "service",
+"example": "electrician in coral gables",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "generator;inspection;condo"
+},
+"/industries/electricians/atlanta/": {
+"kw": "seo for electricians in atlanta;atlanta electrician seo;electrician marketing in atlanta",
+"type": "service",
+"example": "electrician in roswell",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "generator;charger;permit"
+},
+"/industries/electricians/phoenix/": {
+"kw": "seo for electricians in phoenix;phoenix electrician seo;electrician marketing in phoenix",
+"type": "service",
+"example": "electrician in gilbert",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "panel;solar;load"
+},
+"/industries/electricians/denver/": {
+"kw": "seo for electricians in denver;denver electrician seo;electrician marketing in denver",
+"type": "service",
+"example": "electrician in littleton",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "panel;permit;charger"
+},
+"/industries/electricians/fresno/": {
+"kw": "seo for electricians in fresno;fresno electrician seo;electrician marketing in fresno",
+"type": "service",
+"example": "electrician in clovis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "generator;solar;permit"
 }
 }
