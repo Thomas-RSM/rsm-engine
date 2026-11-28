@@ -1443,7 +1443,7 @@
  "plumbers-houston": {
   "kind": "pairs",
   "eyebrow": "Plumbers · Houston",
-  "title": "Houston plumbing, in five real searches",
+  "title": "Gulf Coast plumbing, in five real searches",
   "heads": [
    "The customer wants",
    "So they type"
@@ -1505,7 +1505,7 @@
  "plumbers-los-angeles": {
   "kind": "pairs",
   "eyebrow": "Plumbers · Los Angeles",
-  "title": "Los Angeles plumbing, in five real searches",
+  "title": "Southern California plumbing, in five real searches",
   "heads": [
    "The customer wants",
    "So they type"
@@ -1536,7 +1536,7 @@
  "plumbers-chicago": {
   "kind": "pairs",
   "eyebrow": "Plumbers · Chicago",
-  "title": "Chicago plumbing, in five real searches",
+  "title": "Midwest plumbing, in five real searches",
   "heads": [
    "The customer wants",
    "So they type"
@@ -1567,7 +1567,7 @@
  "plumbers-miami": {
   "kind": "pairs",
   "eyebrow": "Plumbers · Miami",
-  "title": "Miami plumbing, in five real searches",
+  "title": "South Florida plumbing, in five real searches",
   "heads": [
    "The customer wants",
    "So they type"
@@ -1598,7 +1598,7 @@
  "plumbers-atlanta": {
   "kind": "pairs",
   "eyebrow": "Plumbers · Atlanta",
-  "title": "Atlanta plumbing, in five real searches",
+  "title": "Georgia plumbing, in five real searches",
   "heads": [
    "The customer wants",
    "So they type"
@@ -1629,7 +1629,7 @@
  "plumbers-phoenix": {
   "kind": "pairs",
   "eyebrow": "Plumbers · Phoenix",
-  "title": "Phoenix plumbing, in five real searches",
+  "title": "Desert plumbing, in five real searches",
   "heads": [
    "The customer wants",
    "So they type"
@@ -1660,7 +1660,7 @@
  "plumbers-denver": {
   "kind": "pairs",
   "eyebrow": "Plumbers · Denver",
-  "title": "Denver plumbing, in five real searches",
+  "title": "Front Range plumbing, in five real searches",
   "heads": [
    "The customer wants",
    "So they type"
@@ -1691,7 +1691,7 @@
  "plumbers-fresno": {
   "kind": "pairs",
   "eyebrow": "Plumbers · Fresno",
-  "title": "Fresno plumbing, in five real searches",
+  "title": "Central Valley plumbing, in five real searches",
   "heads": [
    "The customer wants",
    "So they type"
