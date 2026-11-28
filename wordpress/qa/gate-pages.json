@@ -754,5 +754,75 @@
 "example": "electrician in clovis",
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "generator;solar;permit"
+},
+"/industries/roofers/dallas/": {
+"kw": "roofing seo in dallas;dallas roofing seo;seo for roofers in dallas",
+"type": "service",
+"example": "roofer in mckinney",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "hail;insurance;claim"
+},
+"/industries/roofers/houston/": {
+"kw": "roofing seo in houston;houston roofing seo;seo for roofers in houston",
+"type": "service",
+"example": "roofer in cypress",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "wind;estimate;leak"
+},
+"/industries/roofers/new-york/": {
+"kw": "roofing seo in new york;nyc roofing seo;seo for roofers in new york",
+"type": "service",
+"example": "roofer in bay ridge",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "flat roof;leak;building"
+},
+"/industries/roofers/los-angeles/": {
+"kw": "roofing seo in los angeles;los angeles roofing seo;seo for roofers in los angeles",
+"type": "service",
+"example": "roofer in pasadena",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "tile;fire;permit"
+},
+"/industries/roofers/chicago/": {
+"kw": "roofing seo in chicago;chicago roofing seo;seo for roofers in chicago",
+"type": "service",
+"example": "roofer in pilsen",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "flat roof;permit;winter"
+},
+"/industries/roofers/miami/": {
+"kw": "roofing seo in miami;miami roofing seo;seo for roofers in miami",
+"type": "service",
+"example": "roofer in miami springs",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "hurricane;approved;permit"
+},
+"/industries/roofers/atlanta/": {
+"kw": "roofing seo in atlanta;atlanta roofing seo;seo for roofers in atlanta",
+"type": "service",
+"example": "roofer in alpharetta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "insurance;storm;shingle"
+},
+"/industries/roofers/phoenix/": {
+"kw": "roofing seo in phoenix;phoenix roofing seo;seo for roofers in phoenix",
+"type": "service",
+"example": "roofer in scottsdale",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "tile;underlayment;monsoon"
+},
+"/industries/roofers/denver/": {
+"kw": "roofing seo in denver;denver roofing seo;seo for roofers in denver",
+"type": "service",
+"example": "roofer in aurora",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "hail;permit;license"
+},
+"/industries/roofers/fresno/": {
+"kw": "roofing seo in fresno;fresno roofing seo;seo for roofers in fresno",
+"type": "service",
+"example": "roofer in clovis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "prices;heat;permit"
 }
 }
