@@ -9526,7 +9526,7 @@ def make(h):
                   ('A cash sale', '“sell my house cash phoenix”', 'Sellers considering investors')],
         fig_title='A Valley move, in five searches', fig_alt='Diagram: what five people weighing a move to the Valley want to know, with each search', fig_cap='Out of Google’s suggestions, Nov 28, 2026.',
         local_h2='What shapes real estate searches in the Valley?',
-        local_p=['In-migration. People arrive from California, the Midwest and Colorado, and they compare costs carefully before choosing.',
+        local_p=['Relocation. People arrive from California, the Midwest and Colorado, and they compare costs carefully before choosing.',
                  'The heat is part of the decision. Honest guides mention summer, utility bills and what a home needs to stay comfortable.',
                  'The Valley is many cities, each with its own prices and character. Arizona licenses agents through its Department of Real Estate, and fair housing rules apply to every area description.'],
         rank_h2='How do I rank my real estate business in Phoenix?',
