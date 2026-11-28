@@ -544,5 +544,75 @@
 "example": "accountant in seattle",
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "tax;clients;deadline"
+},
+"/industries/plumbers/dallas/": {
+"kw": "seo for plumbers in dallas;dallas plumber seo;plumbing seo in dallas",
+"type": "service",
+"example": "plumber in plano",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "slab leak;water heater;drain"
+},
+"/industries/plumbers/houston/": {
+"kw": "seo for plumbers in houston;houston plumber seo;plumbing seo in houston",
+"type": "service",
+"example": "plumber in katy",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "flood;water heater;sewer"
+},
+"/industries/plumbers/new-york/": {
+"kw": "seo for plumbers in new york;nyc plumber seo;plumbing seo in new york",
+"type": "service",
+"example": "plumber in astoria",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "apartment;borough;license"
+},
+"/industries/plumbers/los-angeles/": {
+"kw": "seo for plumbers in los angeles;los angeles plumber seo;plumbing seo in los angeles",
+"type": "service",
+"example": "plumber in pasadena",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "permit;rebate;sewer"
+},
+"/industries/plumbers/chicago/": {
+"kw": "seo for plumbers in chicago;chicago plumber seo;plumbing seo in chicago",
+"type": "service",
+"example": "plumber in lakeview",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "basement;sewer;frozen"
+},
+"/industries/plumbers/miami/": {
+"kw": "seo for plumbers in miami;miami plumber seo;plumbing seo in miami",
+"type": "service",
+"example": "plumber in miami lakes",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "cast iron;condo;storm"
+},
+"/industries/plumbers/atlanta/": {
+"kw": "seo for plumbers in atlanta;atlanta plumber seo;plumbing seo in atlanta",
+"type": "service",
+"example": "plumber in decatur",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "roots;water bill;leak"
+},
+"/industries/plumbers/phoenix/": {
+"kw": "seo for plumbers in phoenix;phoenix plumber seo;plumbing seo in phoenix",
+"type": "service",
+"example": "plumber in chandler",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "hard water;slab leak;softener"
+},
+"/industries/plumbers/denver/": {
+"kw": "seo for plumbers in denver;denver plumber seo;plumbing seo in denver",
+"type": "service",
+"example": "plumber in lakewood",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "sewer;freeze;lead"
+},
+"/industries/plumbers/fresno/": {
+"kw": "seo for plumbers in fresno;fresno plumber seo;plumbing seo in fresno",
+"type": "service",
+"example": "plumber in clovis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "parts;water heater;valley"
 }
 }
