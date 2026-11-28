@@ -1034,5 +1034,75 @@
 "example": "contractor in clovis",
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "adu;license;renovation"
+},
+"/industries/landscapers/dallas/": {
+"kw": "landscaping seo in dallas;dallas landscaping seo;seo for landscapers in dallas",
+"type": "service",
+"example": "landscaper in plano",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "watering;sprinkler;turf"
+},
+"/industries/landscapers/houston/": {
+"kw": "landscaping seo in houston;houston landscaping seo;seo for landscapers in houston",
+"type": "service",
+"example": "landscaper in the heights",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "drainage;tree trimming;sod"
+},
+"/industries/landscapers/new-york/": {
+"kw": "landscaping seo in new york;nyc landscaping seo;seo for landscapers in new york",
+"type": "service",
+"example": "garden designer in park slope",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "garden;terrace;pruning"
+},
+"/industries/landscapers/los-angeles/": {
+"kw": "landscaping seo in los angeles;los angeles landscaping seo;seo for landscapers in los angeles",
+"type": "service",
+"example": "landscaper in studio city",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "drought;watering;turf"
+},
+"/industries/landscapers/chicago/": {
+"kw": "landscaping seo in chicago;chicago landscaping seo;seo for landscapers in chicago",
+"type": "service",
+"example": "landscaper in beverly",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "season;cleanup;tree removal"
+},
+"/industries/landscapers/miami/": {
+"kw": "landscaping seo in miami;miami landscaping seo;seo for landscapers in miami",
+"type": "service",
+"example": "landscaper in miami shores",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "prices;palms;pump"
+},
+"/industries/landscapers/atlanta/": {
+"kw": "landscaping seo in atlanta;atlanta landscaping seo;seo for landscapers in atlanta",
+"type": "service",
+"example": "landscaper in brookhaven",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "backyard;tree removal;irrigation"
+},
+"/industries/landscapers/phoenix/": {
+"kw": "landscaping seo in phoenix;phoenix landscaping seo;seo for landscapers in phoenix",
+"type": "service",
+"example": "landscaper in gilbert",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "xeriscape;desert;irrigation"
+},
+"/industries/landscapers/denver/": {
+"kw": "landscaping seo in denver;denver landscaping seo;seo for landscapers in denver",
+"type": "service",
+"example": "landscaper in littleton",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "xeriscape;rebate;sprinkler"
+},
+"/industries/landscapers/fresno/": {
+"kw": "landscaping seo in fresno;fresno landscaping seo;seo for landscapers in fresno",
+"type": "service",
+"example": "landscaper in clovis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "watering;prices;tree trimming"
 }
 }
