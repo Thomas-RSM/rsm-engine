@@ -1314,5 +1314,75 @@
 "example": "cpa in clovis",
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "cpa firm;county;agriculture"
+},
+"/industries/realtors/dallas/": {
+"kw": "real estate seo in dallas;dallas real estate seo;seo for realtors in dallas",
+"type": "service",
+"example": "agent in frisco",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "relocation;property tax;listing"
+},
+"/industries/realtors/houston/": {
+"kw": "real estate seo in houston;houston real estate seo;seo for realtors in houston",
+"type": "service",
+"example": "agent in the heights",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "flood;property tax;first-time buyer"
+},
+"/industries/realtors/new-york/": {
+"kw": "real estate seo in new york;nyc real estate seo;seo for realtors in new york",
+"type": "service",
+"example": "agent on the upper west side",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "rental;co-op;first-time buyer"
+},
+"/industries/realtors/los-angeles/": {
+"kw": "real estate seo in los angeles;los angeles real estate seo;seo for realtors in los angeles",
+"type": "service",
+"example": "agent in silver lake",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "forecast;rental;first-time buyer"
+},
+"/industries/realtors/chicago/": {
+"kw": "real estate seo in chicago;chicago real estate seo;seo for realtors in chicago",
+"type": "service",
+"example": "agent in lincoln park",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "property tax;suburbs;first-time buyer"
+},
+"/industries/realtors/miami/": {
+"kw": "real estate seo in miami;miami real estate seo;seo for realtors in miami",
+"type": "service",
+"example": "agent in coral gables",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "foreign buyer;condo;relocation"
+},
+"/industries/realtors/atlanta/": {
+"kw": "real estate seo in atlanta;atlanta real estate seo;seo for realtors in atlanta",
+"type": "service",
+"example": "agent in east atlanta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "relocation;first-time buyer;property tax"
+},
+"/industries/realtors/phoenix/": {
+"kw": "real estate seo in phoenix;phoenix real estate seo;seo for realtors in phoenix",
+"type": "service",
+"example": "agent in peoria",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "relocation;cost of living;first-time buyer"
+},
+"/industries/realtors/denver/": {
+"kw": "real estate seo in denver;denver real estate seo;seo for realtors in denver",
+"type": "service",
+"example": "agent in wheat ridge",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "budget;property tax;first-time buyer"
+},
+"/industries/realtors/fresno/": {
+"kw": "real estate seo in fresno;fresno real estate seo;seo for realtors in fresno",
+"type": "service",
+"example": "agent in clovis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "first-time buyer;cost of living;zip code"
 }
 }
