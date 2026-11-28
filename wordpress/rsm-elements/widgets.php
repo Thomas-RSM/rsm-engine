@@ -642,7 +642,8 @@ class RSM_W_FAQ extends RSM_Widget {
 	}
 }
 
-/** Every question answered on the site, searchable in the page. Reads the questions straight from the published pages. */
+/** Every question answered on the site, searchable in the page. Reads the questions straight from the published pages.
+ * Third-level pages (a trade in one city) are reached through their trade page and are not listed one by one. */
 class RSM_W_Ask extends RSM_Widget {
 	public function get_name() { return 'rsm-ask'; }
 	public function get_title() { return __( 'RSM Ask: find the answer', 'rsm-elements' ); }
@@ -661,7 +662,7 @@ class RSM_W_Ask extends RSM_Widget {
 	private function walk( $els, &$out ) { foreach ( (array) $els as $e ) { if ( isset( $e['widgetType'] ) && 'rsm-faq' === $e['widgetType'] ) { foreach ( (array) ( $e['settings']['items'] ?? array() ) as $it ) { if ( ! empty( $it['q'] ) ) { $out[] = (string) $it['q']; } } } if ( ! empty( $e['elements'] ) ) { $this->walk( $e['elements'], $out ); } } }
 	protected function render() { $s = $this->s(); $groups = array(); $n = 0; $self = get_the_ID();
 		foreach ( get_posts( array( 'post_type' => 'page', 'post_status' => 'publish', 'posts_per_page' => 500, 'orderby' => 'menu_order title', 'order' => 'ASC' ) ) as $p ) {
-			if ( $p->ID === $self || get_post_meta( $p->ID, '_rsm_noindex', true ) || in_array( $p->post_name, array_map( 'trim', explode( ',', (string) $s['skip'] ) ), true ) ) { continue; }
+			if ( $p->ID === $self || ( $p->post_parent && wp_get_post_parent_id( $p->post_parent ) ) || get_post_meta( $p->ID, '_rsm_noindex', true ) || in_array( $p->post_name, array_map( 'trim', explode( ',', (string) $s['skip'] ) ), true ) ) { continue; }
 			$qs = array(); $data = json_decode( (string) get_post_meta( $p->ID, '_elementor_data', true ), true ); if ( is_array( $data ) ) { $this->walk( $data, $qs ); }
 			$h1 = wp_strip_all_tags( get_the_title( $p ) ); $groups[] = array( 'title' => $h1, 'url' => get_permalink( $p ), 'desc' => (string) get_post_meta( $p->ID, '_rsm_description', true ), 'qs' => $qs ); $n += count( $qs ) + 1; }
 		$id = 'ask-' . $this->get_id(); ?>

@@ -614,5 +614,75 @@
 "example": "plumber in clovis",
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "parts;water heater;valley"
+},
+"/industries/hvac/dallas/": {
+"kw": "hvac seo in dallas;dallas hvac seo;seo for hvac companies in dallas",
+"type": "service",
+"example": "hvac company in frisco",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "ac;furnace;heat pump"
+},
+"/industries/hvac/houston/": {
+"kw": "hvac seo in houston;houston hvac seo;seo for hvac companies in houston",
+"type": "service",
+"example": "hvac company in sugar land",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "humidity;ac;estimate"
+},
+"/industries/hvac/new-york/": {
+"kw": "hvac seo in new york;nyc hvac seo;seo for hvac companies in new york",
+"type": "service",
+"example": "hvac company in brooklyn",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "apartment;rebate;window"
+},
+"/industries/hvac/los-angeles/": {
+"kw": "hvac seo in los angeles;los angeles hvac seo;seo for hvac companies in los angeles",
+"type": "service",
+"example": "hvac company in burbank",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "rebate;heat pump;furnace"
+},
+"/industries/hvac/chicago/": {
+"kw": "hvac seo in chicago;chicago hvac seo;seo for hvac companies in chicago",
+"type": "service",
+"example": "hvac company in logan square",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "furnace;boiler;winter"
+},
+"/industries/hvac/miami/": {
+"kw": "hvac seo in miami;miami hvac seo;seo for hvac companies in miami",
+"type": "service",
+"example": "hvac company in hialeah",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "condo;salt;humidity"
+},
+"/industries/hvac/atlanta/": {
+"kw": "hvac seo in atlanta;atlanta hvac seo;seo for hvac companies in atlanta",
+"type": "service",
+"example": "hvac company in marietta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "heat pump;pollen;insurance"
+},
+"/industries/hvac/phoenix/": {
+"kw": "hvac seo in phoenix;phoenix hvac seo;seo for hvac companies in phoenix",
+"type": "service",
+"example": "hvac company in mesa",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "ac;heat;rooftop"
+},
+"/industries/hvac/denver/": {
+"kw": "hvac seo in denver;denver hvac seo;seo for hvac companies in denver",
+"type": "service",
+"example": "hvac company in arvada",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "rebate;furnace;heat pump"
+},
+"/industries/hvac/fresno/": {
+"kw": "hvac seo in fresno;fresno hvac seo;seo for hvac companies in fresno",
+"type": "service",
+"example": "hvac company in clovis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "ac;maintenance;heater"
 }
 }

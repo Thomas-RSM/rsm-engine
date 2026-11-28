@@ -1718,5 +1718,315 @@
     "slab leak detection cost"
    ]
   ]
+ },
+ "hvac-dallas": {
+  "kind": "pairs",
+  "eyebrow": "HVAC · Dallas",
+  "title": "North Texas cooling, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Cool air tonight",
+    "24 hour ac repair dallas"
+   ],
+   [
+    "Across the metroplex",
+    "ac repair dallas fort worth"
+   ],
+   [
+    "The big bill",
+    "hvac replacement cost dallas"
+   ],
+   [
+    "Is a heat pump right here?",
+    "are heat pumps good in texas"
+   ],
+   [
+    "Heat, sometimes",
+    "furnace repair dallas tx"
+   ]
+  ]
+ },
+ "hvac-houston": {
+  "kind": "pairs",
+  "eyebrow": "HVAC · Houston",
+  "title": "Gulf Coast cooling, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "By neighborhood, at night",
+    "24 hour ac repair heights houston"
+   ],
+   [
+    "No charge to look",
+    "ac repair houston free estimate"
+   ],
+   [
+    "The average",
+    "average ac replacement cost in houston"
+   ],
+   [
+    "Which system?",
+    "heat pump vs ac in houston"
+   ],
+   [
+    "Does it work here?",
+    "do heat pumps work in houston"
+   ]
+  ]
+ },
+ "hvac-new-york": {
+  "kind": "pairs",
+  "eyebrow": "HVAC · New York",
+  "title": "New York heating and cooling, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The window unit",
+    "window ac installation cost nyc"
+   ],
+   [
+    "What is allowed",
+    "air conditioning nyc law"
+   ],
+   [
+    "A heat pump in a flat",
+    "heat pump nyc apartment"
+   ],
+   [
+    "Money back",
+    "nyc hvac rebate"
+   ],
+   [
+    "It stopped",
+    "emergency hvac repair nyc"
+   ]
+  ]
+ },
+ "hvac-los-angeles": {
+  "kind": "pairs",
+  "eyebrow": "HVAC · Los Angeles",
+  "title": "Southern California heating and cooling, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The rebate",
+    "los angeles hvac rebate"
+   ],
+   [
+    "What a heat pump costs",
+    "heat pump los angeles cost"
+   ],
+   [
+    "The old heater",
+    "floor furnace repair los angeles"
+   ],
+   [
+    "Open today",
+    "ac repair los angeles open now"
+   ],
+   [
+    "The rules",
+    "air conditioning los angeles law"
+   ]
+  ]
+ },
+ "hvac-chicago": {
+  "kind": "pairs",
+  "eyebrow": "HVAC · Chicago",
+  "title": "Midwest heating and cooling, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Both at once",
+    "furnace and ac replacement cost chicago"
+   ],
+   [
+    "Which to choose",
+    "heat pump vs furnace chicago"
+   ],
+   [
+    "Before it breaks",
+    "furnace maintenance chicago"
+   ],
+   [
+    "It broke",
+    "emergency hvac repair chicago"
+   ],
+   [
+    "The rules",
+    "air conditioning ordinance chicago"
+   ]
+  ]
+ },
+ "hvac-miami": {
+  "kind": "pairs",
+  "eyebrow": "HVAC · Miami",
+  "title": "South Florida cooling, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The city next door",
+    "ac repair miami beach"
+   ],
+   [
+    "The county",
+    "ac repair miami dade"
+   ],
+   [
+    "At any hour",
+    "24 hour ac repair miami"
+   ],
+   [
+    "A renter’s question",
+    "is broken ac a maintenance emergency"
+   ],
+   [
+    "Upkeep",
+    "hvac maintenance miami"
+   ]
+  ]
+ },
+ "hvac-atlanta": {
+  "kind": "pairs",
+  "eyebrow": "HVAC · Atlanta",
+  "title": "Georgia heating and cooling, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "What a new system costs",
+    "hvac replacement cost atlanta"
+   ],
+   [
+    "Will insurance pay?",
+    "is ac replacement covered by insurance"
+   ],
+   [
+    "A heat pump",
+    "heat pump installation atlanta"
+   ],
+   [
+    "It stopped",
+    "emergency hvac repair atlanta"
+   ],
+   [
+    "Keep it running",
+    "hvac service atlanta"
+   ]
+  ]
+ },
+ "hvac-phoenix": {
+  "kind": "pairs",
+  "eyebrow": "HVAC · Phoenix",
+  "title": "Desert cooling, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Now",
+    "emergency ac service phoenix"
+   ],
+   [
+    "The price of a new one",
+    "ac replacement cost phoenix az"
+   ],
+   [
+    "Statewide price",
+    "how much is a new ac unit in az"
+   ],
+   [
+    "The pool",
+    "pool heat pump phoenix"
+   ],
+   [
+    "Heat, briefly",
+    "heating repair phoenix az"
+   ]
+  ]
+ },
+ "hvac-denver": {
+  "kind": "pairs",
+  "eyebrow": "HVAC · Denver",
+  "title": "Front Range heating and cooling, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The rebate",
+    "heat pump denver rebate"
+   ],
+   [
+    "The cost",
+    "heat pump cost denver"
+   ],
+   [
+    "No heat",
+    "furnace repair denver co"
+   ],
+   [
+    "Adding cooling",
+    "denver air conditioning installation"
+   ],
+   [
+    "Replacing it all",
+    "hvac replacement cost denver"
+   ]
+  ]
+ },
+ "hvac-fresno": {
+  "kind": "pairs",
+  "eyebrow": "HVAC · Fresno",
+  "title": "Central Valley heating and cooling, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Fix it",
+    "ac repair fresno ca"
+   ],
+   [
+    "Keep it going",
+    "ac maintenance fresno"
+   ],
+   [
+    "Compare them",
+    "fresno hvac companies"
+   ],
+   [
+    "Winter",
+    "heater repair fresno"
+   ],
+   [
+    "A new system",
+    "ac system replacement cost"
+   ]
+  ]
  }
 }
