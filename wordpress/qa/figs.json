@@ -2648,5 +2648,160 @@
     "how long does it take to get a roofing permit"
    ]
   ]
+ },
+ "dentists-dallas": {
+  "kind": "pairs",
+  "eyebrow": "Dentists · Dallas",
+  "title": "A new dental patient in North Texas, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "In pain, uninsured",
+    "emergency dentist dallas no insurance"
+   ],
+   [
+    "Open at this hour",
+    "emergency dentist dallas open now"
+   ],
+   [
+    "Spreading the cost",
+    "affordable dentist dallas accepting payment plans"
+   ],
+   [
+    "Implants",
+    "dental implants dallas cost"
+   ],
+   [
+    "Aligners",
+    "invisalign cost dallas with insurance"
+   ]
+  ]
+ },
+ "dentists-houston": {
+  "kind": "pairs",
+  "eyebrow": "Dentists · Houston",
+  "title": "A Gulf Coast dental patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Any hour",
+    "emergency dentist houston 24/7"
+   ],
+   [
+    "For the children",
+    "pediatric dentist houston that accept medicaid"
+   ],
+   [
+    "On a budget",
+    "cheap dentist in houston no insurance accepting payment plans"
+   ],
+   [
+    "By neighborhood",
+    "invisalign houston heights"
+   ],
+   [
+    "Another route",
+    "dental schools in houston that take patients"
+   ]
+  ]
+ },
+ "dentists-new-york": {
+  "kind": "pairs",
+  "eyebrow": "Dentists · New York",
+  "title": "A New York dental patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The borough",
+    "dentist nyc bronx"
+   ],
+   [
+    "Medicaid",
+    "nyc dentist that accept medicaid"
+   ],
+   [
+    "Does it cover it?",
+    "does nyc medicaid cover dental"
+   ],
+   [
+    "Paying over time",
+    "invisalign nyc payment plan"
+   ],
+   [
+    "Without cover",
+    "teeth whitening nyc cost without insurance"
+   ]
+  ]
+ },
+ "dentists-los-angeles": {
+  "kind": "pairs",
+  "eyebrow": "Dentists · Los Angeles",
+  "title": "A Southern California dental patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "State coverage",
+    "dentist los angeles that take medical"
+   ],
+   [
+    "Paying monthly",
+    "dentist los angeles accepting payment plans"
+   ],
+   [
+    "A whiter smile",
+    "teeth whitening los angeles prices"
+   ],
+   [
+    "Implants",
+    "average cost of dental implants in los angeles"
+   ],
+   [
+    "For children",
+    "kids dentist los angeles"
+   ]
+  ]
+ },
+ "dentists-chicago": {
+  "kind": "pairs",
+  "eyebrow": "Dentists · Chicago",
+  "title": "A Midwest dental patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "On a Sunday",
+    "emergency dentist chicago open sunday"
+   ],
+   [
+    "Uninsured",
+    "emergency dentist chicago no insurance"
+   ],
+   [
+    "By neighborhood",
+    "pediatric dentist chicago south loop"
+   ],
+   [
+    "Monthly payments",
+    "invisalign chicago payment plan"
+   ],
+   [
+    "State coverage",
+    "chicago dentist that accepts medicaid"
+   ]
+  ]
  }
 }

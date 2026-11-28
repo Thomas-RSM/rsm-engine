@@ -824,5 +824,40 @@
 "example": "roofer in clovis",
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "prices;heat;permit"
+},
+"/industries/dentists/dallas/": {
+"kw": "dental seo in dallas;dallas dental seo;seo for dentists in dallas",
+"type": "service",
+"example": "dentist in richardson",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;insurance;payment plans"
+},
+"/industries/dentists/houston/": {
+"kw": "dental seo in houston;houston dental seo;seo for dentists in houston",
+"type": "service",
+"example": "dentist in the heights",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;medicaid;appointment"
+},
+"/industries/dentists/new-york/": {
+"kw": "dental seo in new york;nyc dental seo;seo for dentists in new york",
+"type": "service",
+"example": "dentist in astoria",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;medicaid;borough"
+},
+"/industries/dentists/los-angeles/": {
+"kw": "dental seo in los angeles;los angeles dental seo;seo for dentists in los angeles",
+"type": "service",
+"example": "dentist in glendale",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;medi-cal;cosmetic"
+},
+"/industries/dentists/chicago/": {
+"kw": "dental seo in chicago;chicago dental seo;seo for dentists in chicago",
+"type": "service",
+"example": "dentist in the south loop",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;sunday;payment plan"
 }
 }
