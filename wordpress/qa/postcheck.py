@@ -28,6 +28,7 @@ for d in POSTS:
     if not any(lead in x.lower() for x in h2s): e.append('lead keyword in no H2')
     for k in kws[1:]:
         if k not in low: e.append('support keyword missing: ' + k)
+        if not any(k in x.lower() for x in h2s + [q for q, _ in d['faqs']]): e.append('support keyword in no heading or FAQ question: ' + k)
     if d['example'] not in low: e.append('example missing: ' + d['example'])
     for t in d['trade'].split(';'):
         if t not in low: e.append('trade word missing: ' + t)

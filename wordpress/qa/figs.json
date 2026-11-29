@@ -897,6 +897,53 @@
    ]
   ]
  },
+ "schema-markup-for-local-business": {
+  "kind": "pairs",
+  "eyebrow": "Answer engines",
+  "title": "What a local business tells engines in code",
+  "heads": [
+   "The fact",
+   "The property that carries it"
+  ],
+  "items": [
+   [
+    "What kind of business",
+    "A type, such as Dentist or Plumber"
+   ],
+   [
+    "Where it is",
+    "address and geo"
+   ],
+   [
+    "When it is open",
+    "openingHoursSpecification"
+   ],
+   [
+    "Where else it appears",
+    "sameAs"
+   ]
+  ]
+ },
+ "brand-mentions-seo": {
+  "kind": "pillars",
+  "eyebrow": "Answer engines",
+  "title": "Three places a local name gets mentioned",
+  "items": [
+   [
+    "Local press",
+    "News and community sites"
+   ],
+   [
+    "Trade bodies",
+    "Associations and licensing lists"
+   ],
+   [
+    "Other businesses",
+    "Suppliers, partners, sponsors"
+   ]
+  ],
+  "base": "The same name, address and trade every time"
+ },
  "what-is-eeat": {
   "kind": "pillars",
   "eyebrow": "Guide",

@@ -356,6 +356,20 @@
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "passage;heading;source"
 },
+"/blog/schema-markup-for-local-business/": {
+"kw": "schema markup for local business;what is schema markup;how does schema markup work",
+"type": "pillar",
+"example": "dentist in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "address;hours;profile"
+},
+"/blog/brand-mentions-seo/": {
+"kw": "brand mentions seo;unlinked brand mentions;what is brand mentions",
+"type": "pillar",
+"example": "landscaper in atlanta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "mention;link;name"
+},
 "/guides/": {
 "kw": "seo guide;seo for beginners;how to do seo",
 "type": "hub",
