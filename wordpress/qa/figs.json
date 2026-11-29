@@ -874,6 +874,29 @@
    ]
   ]
  },
+ "how-to-write-for-ai-search": {
+  "kind": "timeline",
+  "eyebrow": "Answer engines",
+  "title": "The order of a page an assistant can quote",
+  "items": [
+   [
+    "Heading",
+    "The question, as asked"
+   ],
+   [
+    "First lines",
+    "The answer, complete"
+   ],
+   [
+    "Then",
+    "Detail, steps, a table"
+   ],
+   [
+    "Last",
+    "Who wrote it, and when"
+   ]
+  ]
+ },
  "what-is-eeat": {
   "kind": "pillars",
   "eyebrow": "Guide",
@@ -5392,6 +5415,137 @@
    [
     "A fair price",
     "affordable seo services chicago"
+   ]
+  ]
+ },
+ "city-miami": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Miami",
+  "title": "What South Florida owners search for",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The job",
+    "seo services miami"
+   ],
+   [
+    "Neighbors as customers",
+    "local seo services miami"
+   ],
+   [
+    "A firm",
+    "miami seo company"
+   ],
+   [
+    "Specialists",
+    "miami seo experts"
+   ]
+  ]
+ },
+ "city-atlanta": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Atlanta",
+  "title": "Three things metro owners want",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Local reach",
+    "local seo company atlanta"
+   ],
+   [
+    "A team to hire",
+    "atlanta seo agency"
+   ],
+   [
+    "Work for their kind",
+    "seo services for atlanta businesses"
+   ]
+  ]
+ },
+ "city-phoenix": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Phoenix",
+  "title": "How Valley owners ask for help",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The service, with state",
+    "seo services phoenix az"
+   ],
+   [
+    "Close customers",
+    "local seo services phoenix"
+   ],
+   [
+    "A company",
+    "phoenix seo company"
+   ],
+   [
+    "One person",
+    "phoenix seo expert"
+   ]
+  ]
+ },
+ "city-denver": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Denver",
+  "title": "What Front Range owners want",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The service",
+    "seo services denver"
+   ],
+   [
+    "An agency",
+    "denver seo agency"
+   ],
+   [
+    "A check-up",
+    "seo audit service denver"
+   ],
+   [
+    "An adviser",
+    "denver seo consultant"
+   ]
+  ]
+ },
+ "city-fresno": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Fresno",
+  "title": "How Central Valley owners search for help",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company",
+    "fresno seo company"
+   ],
+   [
+    "The service",
+    "fresno seo services"
+   ],
+   [
+    "An agency",
+    "fresno seo agency"
+   ],
+   [
+    "Reversed wording",
+    "seo services fresno"
    ]
   ]
  }

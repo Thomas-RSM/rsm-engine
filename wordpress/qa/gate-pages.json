@@ -349,6 +349,13 @@
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "click;answer;listing"
 },
+"/blog/how-to-write-for-ai-search/": {
+"kw": "how to write for ai search;how to write content for ai search;how to make website ai searchable",
+"type": "pillar",
+"example": "accountant in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "passage;heading;source"
+},
 "/guides/": {
 "kw": "seo guide;seo for beginners;how to do seo",
 "type": "hub",
@@ -1461,5 +1468,40 @@
 "example": "plumber in naperville",
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "neighborhood;winter;suburbs"
+},
+"/cities/miami/": {
+"kw": "seo company in miami;seo services miami;miami seo agency",
+"type": "service",
+"example": "roofer in hialeah",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "bilingual;hurricane;municipalities"
+},
+"/cities/atlanta/": {
+"kw": "seo company in atlanta;atlanta seo agency;local seo company atlanta",
+"type": "service",
+"example": "electrician in marietta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "perimeter;metro;address"
+},
+"/cities/phoenix/": {
+"kw": "seo company in phoenix;seo services phoenix az;local seo services phoenix",
+"type": "service",
+"example": "pool service in chandler",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "valley;heat;visitors"
+},
+"/cities/denver/": {
+"kw": "seo company in denver;denver seo agency;seo services denver",
+"type": "service",
+"example": "roofer in aurora",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "front range;hail;newcomers"
+},
+"/cities/fresno/": {
+"kw": "seo company in fresno;fresno seo agency;seo services fresno",
+"type": "service",
+"example": "hvac company in clovis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "valley;clovis;towns"
 }
 }

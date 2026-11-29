@@ -34,6 +34,11 @@ add_action( 'wp_head', function () {
 	foreach ( array( 'sora.woff2', 'jakarta.woff2' ) as $f ) { printf( "<link rel=\"preload\" href=\"%s\" as=\"font\" type=\"font/woff2\" crossorigin>\n", esc_url( $uri . $f ) ); }
 	echo "<meta name=\"theme-color\" content=\"#0B1033\">\n";
 }, 1 );
+/* jQuery is the one script that held up the first paint. Every script that needs it is already deferred and runs after it, in order, so it can be deferred too. Signed-in editors keep the default. */
+add_filter( 'script_loader_tag', function ( $tag, $handle ) {
+	if ( 'jquery-core' !== $handle || is_admin() || is_user_logged_in() || false !== strpos( $tag, ' defer' ) ) { return $tag; }
+	return str_replace( ' src=', ' defer src=', $tag );
+}, 10, 2 );
 add_filter( 'body_class', function ( $c ) { $c[] = 'rsm'; return $c; } );
 add_action( 'elementor/theme/register_locations', '__return_false' );
 

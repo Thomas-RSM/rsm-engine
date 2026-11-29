@@ -4,7 +4,7 @@ Page,Status,Title length,Description length,Canonical,H1 count,Breadcrumb on scr
 /services/ai-seo/,200,39,140,self,1,Home > Services > AI SEO,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2261,none
 /services/answer-engine-optimization/,200,50,139,self,1,Home > Services > Answer engine optimization,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2252,none
 /services/app-development/,200,48,142,self,1,Home > Services > App development,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2162,none
-/ask/,200,39,129,self,1,Home > Ask a question,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,7076,none
+/ask/,200,39,129,self,1,Home > Ask a question,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,8017,none
 /industries/auto-repair/,200,39,148,self,1,Home > Industries > Auto repair,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2072,none
 /industries/auto-repair/atlanta/,200,50,138,self,1,Home > Industries > Auto repair > Atlanta,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2110,none
 /industries/auto-repair/chicago/,200,50,149,self,1,Home > Industries > Auto repair > Chicago,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2106,none
@@ -49,6 +49,7 @@ Page,Status,Title length,Description length,Canonical,H1 count,Breadcrumb on scr
 /industries/dentists/phoenix/,200,45,142,self,1,Home > Industries > Dentists > Phoenix,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2083,none
 /services/digital-marketing/,200,50,151,self,1,Home > Services > Digital marketing,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2163,none
 /services/ecommerce-seo/,200,37,139,self,1,Home > Services > Ecommerce SEO,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2152,none
+/blog/faq-schema/,200,46,151,self,1,Home > Blog > FAQ schema,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2220,none
 /blog/featured-snippets/,200,52,142,self,1,Home > Blog > Featured snippets,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2260,none
 /services/generative-engine-optimization/,200,54,138,self,1,Home > Services > Generative engine optimization,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2224,none
 /services/google-business-profile-optimization/,200,45,147,self,1,Home > Services > Google Business Profile optimization,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2220,none
@@ -62,6 +63,7 @@ Page,Status,Title length,Description length,Canonical,H1 count,Breadcrumb on scr
 /guides/how-to-choose-an-seo-company/,200,52,133,self,1,Home > Guides > Choosing a company,Article BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2179,none
 /problems/not-getting-leads/,200,37,144,self,1,"Home > What’s wrong? > Found, not picked",BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2188,none
 /problems/not-recommended-by-chatgpt/,200,45,142,self,1,"Home > What’s wrong? > Google shows me, AI doesn’t",BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2150,none
+/blog/how-to-write-for-ai-search/,200,52,147,self,1,Home > Blog > Writing for AI search,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2231,none
 /about/editorial-policy/,200,46,136,self,1,Home > About > Editorial policy,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,1996,none
 /industries/hvac/,200,32,139,self,1,Home > Industries > HVAC,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2043,none
 /industries/hvac/atlanta/,200,43,139,self,1,Home > Industries > HVAC > Atlanta,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2137,none
@@ -115,6 +117,7 @@ Page,Status,Title length,Description length,Canonical,H1 count,Breadcrumb on scr
 /dsouza-equation/read/,200,39,129,self,1,Home > The Equation > Read,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2267,none
 /open-board/,200,44,142,self,1,Home > Open Board,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,1883,none
 /open-log/,200,59,145,self,1,Home > Open Log,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,1966,none
+/blog/people-also-ask/,200,48,142,self,1,Home > Blog > People also ask,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2216,none
 /searches/,200,48,139,self,1,Home > Searches,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,1920,none
 /privacy/,200,38,136,self,1,Home > Privacy policy,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,1796,none
 /industries/realtors/,200,39,138,self,1,Home > Industries > Realtors,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2025,none
@@ -142,8 +145,18 @@ Page,Status,Title length,Description length,Canonical,H1 count,Breadcrumb on scr
 /industries/roofers/new-york/,200,47,140,self,1,Home > Industries > Roofers > New York,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2117,none
 /industries/roofers/phoenix/,200,46,134,self,1,Home > Industries > Roofers > Phoenix,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2100,none
 /dsouza-equation/standard/,200,43,130,self,1,Home > The Equation > The Standard,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,7630,none
-/blog/,200,52,151,self,1,Home > Blog,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,1971,none
+/blog/,200,52,151,self,1,Home > Blog,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2048,none
 /industries/,200,39,137,self,1,Home > Industries,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2084,none
+/cities/atlanta/,200,46,150,self,1,Home > Cities > Atlanta,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2345,none
+/cities/chicago/,200,46,148,self,1,Home > Cities > Chicago,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2366,none
+/cities/dallas/,200,45,147,self,1,Home > Cities > Dallas,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2463,none
+/cities/denver/,200,45,153,self,1,Home > Cities > Denver,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2314,none
+/cities/fresno/,200,45,146,self,1,Home > Cities > Fresno,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2340,none
+/cities/houston/,200,46,151,self,1,Home > Cities > Houston,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2410,none
+/cities/los-angeles/,200,50,151,self,1,Home > Cities > Los Angeles,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2387,none
+/cities/miami/,200,44,149,self,1,Home > Cities > Miami,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2315,none
+/cities/new-york/,200,47,152,self,1,Home > Cities > New York,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2423,none
+/cities/phoenix/,200,46,153,self,1,Home > Cities > Phoenix,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2336,none
 /cities/,200,60,133,self,1,Home > Cities,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2302,none
 /industries/accountants/,200,43,143,self,1,Home > Industries > Accountants,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2042,none
 /industries/accountants/atlanta/,200,54,144,self,1,Home > Industries > Accountants > Atlanta,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2095,none
@@ -201,3 +214,4 @@ Page,Status,Title length,Description length,Canonical,H1 count,Breadcrumb on scr
 /guides/what-is-eeat/,200,47,147,self,1,"Home > Guides > E-E-A-T, explained",Article BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2129,none
 /problems/not-showing-up-on-google/,200,44,122,self,1,Home > What’s wrong? > Not showing up on Google,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2235,none
 /your-plan/,200,49,128,self,1,Home > Your plan,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,1963,none
+/blog/zero-click-searches/,200,50,154,self,1,Home > Blog > Zero click search,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2219,none
