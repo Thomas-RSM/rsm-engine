@@ -181,10 +181,10 @@ page,closest other page,shared 8-word runs %
 /problems/traffic-dropped/,/services/local-seo/,1.9
 /about/,/cities/,1.9
 /dsouza-equation/confirm/,/dsouza-equation/choose/,1.8
+/industries/,/services/local-seo/,1.8
 /dsouza-equation/choose/,/dsouza-equation/confirm/,1.7
 /guides/how-long-does-seo-take/,/guides/service-vs-ecommerce-vs-b2b-seo/,1.7
 /guides/service-vs-ecommerce-vs-b2b-seo/,/guides/how-long-does-seo-take/,1.7
-/industries/,/services/local-seo/,1.7
 /dsouza-equation/read/,/problems/not-showing-up-on-google/,1.6
 /dsouza-equation/law-of-search/,/dsouza-equation/seo-vs-aeo-vs-geo/,1.6
 /about/editorial-policy/,/ask/,1.4
@@ -194,7 +194,9 @@ page,closest other page,shared 8-word runs %
 /privacy/,/terms/,1.2
 /terms/,/privacy/,1.1
 /results/,/ask/,1.0
+/blog/keyword-cannibalization/,/guides/how-long-does-seo-take/,1.0
 /dsouza-equation/standard/,/ask/,0.9
 /elements/,/ask/,0.9
+/blog/,/guides/,0.8
 /ask/,/,0.7
 /dsouza-equation/engines/,/ask/,0.5

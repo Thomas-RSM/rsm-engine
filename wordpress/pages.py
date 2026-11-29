@@ -2170,6 +2170,111 @@ def make(h):
               ('Can you work with the logo I already have?', 'Yes. Often the mark is sound and only its use has drifted. We clean up the files, fix the colors and build the kit around it.\nA full redesign is worth it only when the existing mark cannot be read small or no longer fits the business.')],
         closing_h2='Customers should know you at a glance. <span class="gold">See whether they can.</span>',
         closing_p='A discovery call is 20 to 30 minutes with Thomas. He lines up your website, profiles and listings side by side, shows you where the look changes, and tells you what a consistent kit would involve.'))
+    # ------------------------------------------------------------------ /blog/
+    # Plan and keyword map: plan/13-blog/ (one primary keyword per post, checked against every live page before a post is written).
+    BLOG = [  # (name, path, one line, topic) in publishing order, newest last
+        ('Keyword cannibalization', '/blog/keyword-cannibalization/', 'Two of your own pages chasing one search, and how to settle it.', 'SEO basics'),
+    ]
+    def _blog_cards():
+        I = h['ICONS']; ic = I.get('All services', I.get('SEO', ''))
+        return G([card('service', svg=ic, tag=t, title=n, text=x, link=link(u)) for n, u, x, t in reversed(BLOG)], 3, 2, 1, g=(16, 16))
+    P.append(page('blog', '/blog/', 'SEO Blog for Business Owners | Relevant Search Media',
+        'An SEO blog for business owners, one question per post. Each post has one search behind it and is checked against every other page before it goes live.', [
+        hero([('Home', '/'), ('Blog', '')], 'Blog', 'The SEO blog with one question per post',
+             'This SEO blog answers one narrow question in each post, in plain words, for people who run a business. Posts cover answer engines, Google’s AI Overviews, trust and the basics that still decide results. Nothing is posted to fill a calendar, and every post is checked so that it never repeats another page here.',
+             'One question, one post, one search behind it.', ctas=(('Book a discovery call', '/book/'), ('Ask a question', '/ask/'))),
+        sec('Posts', 'What is new on the SEO blog?', ['Newest first. Each card names its topic, so you can skip to what you are dealing with this week.'],
+            _blog_cards(), more=('Read the longer guides', '/guides/'), eid='posts'),
+        sec('Topics', 'What does this blog write about?', ['Four topics, chosen because owners ask about them and because each has a fuller page behind it here. The table shows where each topic leads.'],
+            table('The four topics on this blog and the page each one supports', ('Topic', 'What the posts answer', 'The fuller page'), [
+                ('Answer engines', 'How a page gets quoted as the direct answer', '<a href="/services/answer-engine-optimization/">Answer engine optimization</a>'),
+                ('AI Overviews', 'How Google’s AI summaries and the assistants pick sources', '<a href="/services/ai-overview-optimization/">AI Overview optimization</a>'),
+                ('Trust', 'How a business shows experience, expertise and proof', '<a href="/guides/what-is-eeat/">E-E-A-T, explained</a>'),
+                ('SEO basics', 'The single terms and tasks owners keep running into', '<a href="/dsouza-equation/read/">On page SEO</a>'),
+            ]), more=('SEO vs GEO vs AEO: what each one means', '/dsouza-equation/seo-vs-aeo-vs-geo/'), eid='topics'),
+        sec('Where to start', 'Which SEO tips should an owner act on first?', ['Most SEO tips are sound and badly ordered. These four come first because everything else depends on them.'],
+            steps([('Step 1', 'One page per search', 'Decide which page answers each customer search, and let no second page chase it.'),
+                   ('Step 2', 'Answer in the first lines', 'Put the plain answer at the top, then the detail. People and engines both read the top first.'),
+                   ('Step 3', 'Say who you are', 'Name the owner, show the license and give a real phone number on every page.'),
+                   ('Step 4', 'Count inquiries', 'Measure calls and forms by page. Visits alone tell you little.')]),
+            T('<p>For example, a roofer in Denver with three posts about hail damage would do better with one page that answers the question fully.</p>', 'small rs-note', mt=22, mb=18),
+            B('Find which of the five problems is yours', '/problems/', 'rs-more', mb=0), eid='tips'),
+        sec('For small firms', 'Do these SEO tips for small business differ from the rest?', ['SEO tips for small business are the same rules applied to fewer pages. A local firm needs a page per service, a complete Google profile and steady reviews before it needs a single post.', 'That is why this blog stays narrow. A post earns its place only when a real search has no page answering it yet.'],
+            more=('Small business SEO services', '/services/small-business-seo/'), eid='small'),
+        sec('How posts are made', 'How is a post written and checked?', ['Each post starts from one search that people really type, taken from Google’s own suggestions. That search is checked against the keyword of every live page, and the post is dropped if another page already answers it.', 'The finished post is run through the 413 checks of the D’Souza Standard and reviewed by Thomas D’Souza, the founder. If an address ever changes, the old one is redirected to the new one.'],
+            more=('How we write and check everything we publish', '/about/editorial-policy/'), eid='how'),
+        faq('Questions about the blog', 'What do readers ask about this blog?', 'Short answers. For anything else, use the <a href="/ask/">Ask page</a>.', [
+            ('How often is the blog updated?', 'When there is a question worth answering, not on a fixed schedule. A post is added only after its search has been checked against every page already on the site.\nThat keeps the count lower than on most company blogs, and it means two posts here never compete for the same search.'),
+            ('How is a post different from a guide?', 'A guide settles a broad question an owner faces before spending money, and takes about ten minutes to read. A post answers one narrow term or task.\nPosts link up to the guide or service page that covers the wider subject, so you can go further when you need to.'),
+            ('Who writes the posts?', 'Posts are written from the same signed fact register as the rest of the site and reviewed by Thomas D’Souza, the founder, before they are published.\nEach one shows the date it was last reviewed. Corrections are listed publicly, with their dates, on the corrections page of this site.'),
+            ('Can I suggest a question?', 'Yes. Use the Ask page and write the question in your own words, with your trade and city if they matter to the answer.\nIf an existing page already answers it, we point you there. If none does and others are searching for it too, it may become a post.'),
+            ('Do the posts cover AI search as well as Google?', 'Yes. Posts cover Google, Bing and the AI assistants together, since the same evidence decides all of them.\nWhere one engine behaves differently from the others, the post says so and names it. Nothing here is written for a single engine at the cost of the rest.'),
+        ]),
+        trust(),
+        closing('Read the post, then check your own site. <span class="gold">Or ask Thomas.</span>', 'A discovery call is 20 to 30 minutes with Thomas. He shows you who AI names for your trade in your city, which customer searches you are missing, and whether your trade is still open.', 'No audit to buy first, no trial. One business per trade per city.'),
+    ]))
+    GATE['/blog/'] = {'kw': 'seo blog;seo tips;seo tips for small business', 'type': 'hub', 'example': 'roofer in denver', 'original': '413;v1.0, Nov 23, 2026', 'trade': 'post;search;owner'}
+
+    def post(d):
+        """One blog post. Same order as a guide: question, answer, key points, explain, check, verdict, how we handle it, FAQ. Marked up as a BlogPosting."""
+        crumbs = [('Home', '/'), ('Blog', '/blog/'), (d['name'], '')]
+        body = [hero(crumbs, d['topic'], d['h1'], d['answer'], d['subline'], ctas=(('Book a discovery call', '/book/'), d.get('lighter', ('Ask a question', '/ask/')))),
+                sec('Key points', d['keys_h2'], d['keys_p'], table(d['keys_caption'], d['keys_heads'], d['keys']), figure(d['key'], d['fig'][0], d['fig'][1], d['fig'][2]) if d.get('fig') else None, more=d.get('keys_more'), eid='keys')]
+        for i, x in enumerate(d['explain']):
+            body.append(sec(x[0], x[1], x[2], more=x[3] if len(x) > 3 else None, eid='explain-%d' % (i + 1)))
+        body += [
+            sec('Check yourself', d['check_h2'], d['check_p'], steps(d['checks']), T('<p>%s</p>' % d['example_p'], 'small rs-note', mt=22, mb=18), B(d['check_more'][0], d['check_more'][1], 'rs-more', mb=0), eid='check'),
+            sec('Verdict', d['verdict_h2'], d['verdict_p'], more=d['up'], eid='verdict'),
+            sec('How we handle it', d['rsm_h2'], d['rsm_p'], more=d['rsm_more'], eid='rsm'),
+            faq('Questions about ' + d['faq_about'], d['faq_h2'], 'Short answers. For anything else, use the <a href="/ask/">Ask page</a>.', d['faqs']),
+            S([C([B('All posts on the blog', '/blog/', 'rs-more', mb=0)], 'rv')], 'rs-sec rs-related rs-boiler'),
+            trust(),
+            closing(d['closing_h2'], d['closing_p'], 'No audit to buy first, no trial. One business per trade per city.'),
+        ]
+        P.append(page(d['key'], d['path'], d['title'], d['desc'], body, parent='blog', kind='post'))
+        GATE[d['path']] = {'kw': d['kw'], 'type': 'pillar', 'example': d['example'], 'original': '413;v1.0, Nov 23, 2026', 'trade': d['trade']}
+
+    post(dict(key='keyword-cannibalization', topic='SEO basics', path='/blog/keyword-cannibalization/', name='Keyword cannibalization', title='Keyword Cannibalization: What It Is and How to Fix It',
+        fig=({'kind': 'pairs', 'eyebrow': 'SEO basics', 'title': 'One search, two pages: the fault and the fix', 'heads': ['Before: pages chasing the search', 'After: one page owns it'], 'items': [['Service page + two posts', 'Service page, posts merged in'], ['Two city pages, same wording', 'One page per city, own facts'], ['Old guide + new guide', 'New guide, old one redirected'], ['Home page + service page', 'Service page; home links to it']]}, 'Diagram: four cases of two pages competing for one search, each shown with the single page that should own it', 'Each row is one search. The fix is always the same: one page owns it, the others merge, move or redirect.'),
+        desc='Keyword cannibalization is two of your own pages competing for one search. Here is how to find it, when it matters and how to fix it for good.',
+        kw='keyword cannibalization;keyword cannibalization meaning;keyword cannibalization example', example='plumber in miami', trade='pages;search;redirect',
+        h1='Keyword cannibalization: when your own pages compete',
+        answer='Keyword cannibalization is when two or more pages on one website answer the same search, so the engine has to pick between them. The usual result is that neither page does as well as one clear page would. The fix is to choose one page per search, then merge or redirect the others.',
+        subline='Two pages, one search. Here is how to spot it and settle it.',
+        keys_h2='Keyword cannibalization meaning: what is it, exactly?', keys_caption='What the fault is, what it is not, and what it costs',
+        keys_p=['The keyword cannibalization meaning is simple: a site competing with itself. The table separates the real fault from the things often mistaken for it.'],
+        keys_heads=('The point', 'What is true', 'What follows'),
+        keys=[('The fault', 'Two pages aim at the same search with the same intent', 'The engine swaps between them, or shows the weaker one'),
+              ('Not the fault', 'Two pages mention the same words for different needs', 'Nothing to fix. A price page and a how-to page can share a term'),
+              ('The cost', 'Links, clicks and reviews of the topic are split in two', 'Each page looks half as strong as one would'),
+              ('The penalty', 'There is none. Google does not punish a site for this', 'You lose position by dilution, not by a mark against you')],
+        keys_more=('SEO keyword research: how we choose keywords', '/guides/seo-keyword-research/'),
+        explain=[('How it happens', 'How do two pages end up chasing one search?', ['Almost never on purpose. A site grows for years, and nobody keeps a list of which page was meant to answer which search.', 'A weekly posting habit is the usual cause. The fourth article on one subject repeats the first, and now the site has four weak answers.'], ('Does content marketing mean posting every week?', '/services/content-marketing/')),
+                 ('An example', 'What does a keyword cannibalization example look like?', ['Here is a keyword cannibalization example from a local trade. A plumber has a water heater repair service page and two older articles on fixing a water heater.', 'All three aim at the same customer. Google shows an article one week and the service page the next, and the page with the phone number is the one that keeps losing.'], ('See the searches a plumber’s customers make', '/searches/')),
+                 ('When it matters', 'When is overlap harmless?', ['When the intent differs. Someone searching a price wants a number, and someone searching a fault wants a cause, even if the words overlap.', 'It is also harmless when both pages sit near the top together. Two results for one search is a good position, not a fault.'], ('How does Google search work now?', '/dsouza-equation/how-search-works/')),
+                 ('The fix', 'How do I fix it?', ['Pick the page that should own the search, usually the one a customer can act on. Move anything useful from the other pages into it.', 'Then send each retired address to the kept page with a permanent 301 redirect, and point your internal links at the kept page. Where both pages must stay, a canonical tag names the one to index.'], ('Technical SEO: what gets fixed and how', '/services/technical-seo/'))],
+        check_h2='How do I check my own site for it?', check_p=['Four checks, about fifteen minutes. You need a browser and, for the third, free access to Google Search Console.'],
+        checks=[('Check 1', 'Search your own site', 'In Google, type site:yourdomain.com and then the search term. Count the pages that come back.'),
+                ('Check 2', 'Read the titles', 'If two results could swap titles and nobody would notice, they are competing.'),
+                ('Check 3', 'Open Search Console', 'In Performance, filter by the query, then open the Pages tab. More than one page is the evidence.'),
+                ('Check 4', 'Write the map', 'List each search and the one page that owns it. Any search with two pages is your work list.')],
+        example_p='For example, a plumber in Miami who runs these checks for “water heater repair” and finds three pages has found the reason none of them holds its place.',
+        check_more=('Website traffic dropped suddenly? Find the cause', '/problems/traffic-dropped/'),
+        verdict_h2='What is the verdict?',
+        verdict_p=['It is a filing fault, not a mystery. One search belongs to one page, and a site that keeps that rule does not have this problem.', 'Fixing it costs nothing but care. Of all the repairs on an older site, it is among the quickest to show a result.'],
+        up=('SEO keyword research: how we choose keywords', '/guides/seo-keyword-research/'),
+        rsm_h2='How does Relevant Search Media handle it?',
+        rsm_p=['Every search in a client’s map is given to exactly one page before anything is written. A new page is checked against the lead search of every existing page, and it is not published if another page already answers it.', 'This site is held to the same rule. No lead search here is used by two pages, and the wording of every page is compared with every other before it goes live.'],
+        rsm_more=('See all 413 checks', '/dsouza-equation/standard/'),
+        faq_about='competing pages', faq_h2='What do owners ask about competing pages?',
+        faqs=[('Is keyword cannibalization bad for SEO?', 'It can be. When two pages chase one search with the same intent, the links and clicks that topic earns are divided, and each page looks weaker than a single one would.\nIt does no harm when the pages serve different needs, or when both already appear near the top together.'),
+              ('Does Google penalize a site for it?', 'No. There is no penalty and no manual action for having overlapping pages. Google simply has to choose which of your pages to show, and may choose differently from week to week.\nThe loss comes from diluted signals and a confused choice, which is why merging usually helps.'),
+              ('Should I delete the extra page?', 'Do not just delete it. First move anything useful into the page you are keeping, then redirect the old address to that page with a 301.\nA deleted page with no redirect throws away any links it earned and leaves visitors on an error page. A redirect passes both along.'),
+              ('How do I find it without paid tools?', 'Use two free checks. Search Google for site:yourdomain.com followed by the term, and see how many of your pages return.\nThen open the Performance report in Google Search Console, filter by that query and look at the Pages tab. More than one page with impressions confirms the overlap.'),
+              ('Can a blog cause this problem?', 'Yes, and it is the commonest cause. Posting to a schedule leads to several articles on one subject, each a little different and all aimed at the same reader.\nA blog avoids it by giving every post one search of its own and checking that no existing page already answers it.')],
+        closing_h2='One search, one page. <span class="gold">See where yours overlap.</span>',
+        closing_p='A discovery call is 20 to 30 minutes with Thomas. He shows you which of your pages compete with each other, which customer searches have no page at all, and whether your trade is still open in your city.'))
+
     # ------------------------------------------------------------------ /guides/
     GUIDES = [  # (name, path, one line)
         ('E-E-A-T, explained', '/guides/what-is-eeat/', 'Google’s trust test, and how a small business passes it.'),
@@ -2197,10 +2302,11 @@ def make(h):
                    ('Step 4', 'Measure inquiries', 'Count calls and forms, not visits, and note which page each came from.')]),
             T('<p>For example, a plumber in Miami who lists thirty real customer searches often finds the website mentions only six of them.</p>', 'small rs-note', mt=22, mb=18),
             B('SEO keyword research: how we choose keywords', '/guides/seo-keyword-research/', 'rs-more', mb=0), eid='diy'),
-        sec('Guides and the rest', 'How do the guides fit with the rest of the site?', ['The site has four kinds of page. The table shows what each is for, so you can go straight to the right one.'],
-            table('The four kinds of page on this site and when to use each', ('Kind of page', 'What it answers', 'Start here'), [
+        sec('Guides and the rest', 'How do the guides fit with the rest of the site?', ['The site has five kinds of page. The table shows what each is for, so you can go straight to the right one.'],
+            table('The five kinds of page on this site and when to use each', ('Kind of page', 'What it answers', 'Start here'), [
                 ('Problems', 'Something is wrong and you want the cause', '<a href="/problems/">SEO problems, explained</a>'),
                 ('Guides', 'A question to settle before you spend', 'This page'),
+                ('Blog', 'One narrow term or task, in a short post', '<a href="/blog/">The SEO blog</a>'),
                 ('The equation', 'How search and AI answers decide', '<a href="/dsouza-equation/">The D’Souza Equation</a>'),
                 ('Services', 'What we do, by its common name', '<a href="/services/">All services</a>'),
             ]), more=('Ask a question', '/ask/'), eid='fit'),
@@ -2290,7 +2396,7 @@ def make(h):
         keys_more=('Our SEO strategy, day by day', '/dsouza-equation/method/'),
         explain=[('Why all of them', 'Why map every search and not the top ten?', ['Because customers do not search the way owners expect. One service is typed dozens of ways: by problem, by price, by place, by urgency.', 'The ten largest searches are also the most contested. Much of the business comes from the many smaller ones, which rivals ignore.'], ('SEO services', '/services/seo/')),
                  ('Where the searches come from', 'Where do the searches come from?', ['From Google itself. Autocomplete, “People also ask” and related searches show what people really type, and Search Console shows what your own site already appears for.', 'We use no paid keyword tools. Their volumes are estimates, and they miss most local searches.'], ('How does Google search work now?', '/dsouza-equation/how-search-works/')),
-                 ('One page each', 'Why does each search get only one page?', ['When two pages aim at the same search, Google has to choose between them, and often ranks neither well. The trade name for this is cannibalization.', 'So searches with the same intent are grouped, and each group is given to a single page.'], ('On page SEO: can every engine read you?', '/dsouza-equation/read/')),
+                 ('One page each', 'Why does each search get only one page?', ['When two pages aim at the same search, Google has to choose between them, and often ranks neither well. The trade name for this is cannibalization.', 'So searches with the same intent are grouped, and each group is given to a single page.'], ('Keyword cannibalization: when your own pages compete', '/blog/keyword-cannibalization/')),
                  ('In the equation', 'Where does the map sit in the D’Souza Equation?', ['At the start of Read. The D’Souza Equation is Relevance = Read × Confirm × Choose, and an engine can only read you as relevant to a search your pages address.', 'The map is also how Choose is measured, since it lists the searches that should bring inquiries.'], ('How the equation works', '/dsouza-equation/'))],
         check_h2='How to do keyword research yourself, in ten minutes?', check_p=['Anyone asking how to do keyword research can make a useful start with a browser and a notepad.'],
         checks=[('Step 1', 'Type your trade slowly', 'In Google, type your trade and city one letter at a time. Write down each suggestion.'),

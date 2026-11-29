@@ -743,6 +743,33 @@
    ]
   ]
  },
+ "keyword-cannibalization": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "One search, two pages: the fault and the fix",
+  "heads": [
+   "Before: pages chasing the search",
+   "After: one page owns it"
+  ],
+  "items": [
+   [
+    "Service page + two posts",
+    "Service page, posts merged in"
+   ],
+   [
+    "Two city pages, same wording",
+    "One page per city, own facts"
+   ],
+   [
+    "Old guide + new guide",
+    "New guide, old one redirected"
+   ],
+   [
+    "Home page + service page",
+    "Service page; home links to it"
+   ]
+  ]
+ },
  "what-is-eeat": {
   "kind": "pillars",
   "eyebrow": "Guide",

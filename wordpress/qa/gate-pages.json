@@ -307,6 +307,20 @@
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "logo;colors;brand"
 },
+"/blog/": {
+"kw": "seo blog;seo tips;seo tips for small business",
+"type": "hub",
+"example": "roofer in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "post;search;owner"
+},
+"/blog/keyword-cannibalization/": {
+"kw": "keyword cannibalization;keyword cannibalization meaning;keyword cannibalization example",
+"type": "pillar",
+"example": "plumber in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "pages;search;redirect"
+},
 "/guides/": {
 "kw": "seo guide;seo for beginners;how to do seo",
 "type": "hub",

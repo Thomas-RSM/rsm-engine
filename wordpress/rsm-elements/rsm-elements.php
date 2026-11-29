@@ -2,7 +2,7 @@
 /**
  * Plugin Name: RSM Elements
  * Description: Elementor widgets, editable header and footer templates, and search basics for the Relevant Search Media theme. Works with Elementor Free.
- * Version: 1.7.3
+ * Version: 1.7.5
  * Author: Relevant Search Media
  * Requires at least: 6.4
  * Requires PHP: 7.4
@@ -10,7 +10,7 @@
  * License: GPL-2.0-or-later
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
-define( 'RSM_EL_VERSION', '1.7.3' );
+define( 'RSM_EL_VERSION', '1.7.5' );
 require_once plugin_dir_path( __FILE__ ) . 'push.php';
 define( 'RSM_EL_DIR', plugin_dir_path( __FILE__ ) );
 
@@ -100,7 +100,7 @@ add_action( 'wp_footer', function () {
 		if ( $person ) { $node['author'] = array( '@id' => $person ); $node['reviewedBy'] = array( '@id' => $person ); }
 		$kind = (string) get_post_meta( get_the_ID(), '_rsm_kind', true ); $label = (string) get_post_meta( get_the_ID(), '_rsm_label', true );
 		if ( 'service' === $kind && $label ) { $svc = array( '@type' => 'Service', '@id' => get_permalink() . '#service', 'name' => $label, 'serviceType' => $label, 'url' => get_permalink(), 'provider' => array( '@id' => $home . '#organization' ), 'areaServed' => array( '@type' => 'Country', 'name' => 'United States' ) ); if ( $d ) { $svc['description'] = $d; } $graph[] = $svc; $node['mainEntity'] = array( '@id' => get_permalink() . '#service' ); }
-		if ( 'article' === $kind ) { $art = array( '@type' => 'Article', '@id' => get_permalink() . '#article', 'headline' => html_entity_decode( wp_strip_all_tags( get_the_title() ), ENT_QUOTES, 'UTF-8' ), 'datePublished' => rsm_page_date( 'published' ), 'dateModified' => rsm_page_date( 'reviewed' ), 'inLanguage' => 'en-US', 'mainEntityOfPage' => array( '@id' => get_permalink() . '#webpage' ), 'publisher' => array( '@id' => $home . '#organization' ) ); if ( $person ) { $art['author'] = array( '@id' => $person ); } if ( $img ) { $art['image'] = $img; } if ( $d ) { $art['description'] = $d; } $graph[] = $art; }
+		if ( 'article' === $kind || 'post' === $kind ) { $art = array( '@type' => 'post' === $kind ? 'BlogPosting' : 'Article', '@id' => get_permalink() . '#article', 'headline' => html_entity_decode( wp_strip_all_tags( get_the_title() ), ENT_QUOTES, 'UTF-8' ), 'datePublished' => rsm_page_date( 'published' ), 'dateModified' => rsm_page_date( 'reviewed' ), 'inLanguage' => 'en-US', 'mainEntityOfPage' => array( '@id' => get_permalink() . '#webpage' ), 'publisher' => array( '@id' => $home . '#organization' ) ); if ( $person ) { $art['author'] = array( '@id' => $person ); } if ( $img ) { $art['image'] = $img; } if ( $d ) { $art['description'] = $d; } $graph[] = $art; }
 		if ( ! is_front_page() ) { $items = array( array( '@type' => 'ListItem', 'position' => 1, 'name' => 'Home', 'item' => $home ) ); $pos = 2;
 			foreach ( array_reverse( get_post_ancestors( get_the_ID() ) ) as $aid ) { $items[] = array( '@type' => 'ListItem', 'position' => $pos++, 'name' => get_the_title( $aid ), 'item' => get_permalink( $aid ) ); }
 			$items[] = array( '@type' => 'ListItem', 'position' => $pos, 'name' => get_the_title(), 'item' => get_permalink() );
@@ -111,6 +111,18 @@ add_action( 'wp_footer', function () {
 	$graph = apply_filters( 'rsm_schema_graph', $graph );
 	if ( $graph ) { echo '<script type="application/ld+json">' . wp_json_encode( array( '@context' => 'https://schema.org', '@graph' => array_values( $graph ) ), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE ) . "</script>\n"; }
 }, 5 );
+
+/* ---------- redirects: no thin archive is ever served, and every retired address in data/redirects.json goes to its replacement ---------- */
+function rsm_redirect_map() { static $m = null; if ( null === $m ) { $f = RSM_EL_DIR . 'data/redirects.json'; $m = is_readable( $f ) ? (array) json_decode( (string) file_get_contents( $f ), true ) : array(); } return $m; }
+add_action( 'template_redirect', function () {
+	$path = '/' . trim( (string) wp_parse_url( isset( $_SERVER['REQUEST_URI'] ) ? esc_url_raw( wp_unslash( $_SERVER['REQUEST_URI'] ) ) : '', PHP_URL_PATH ), '/' ) . '/';
+	$map = rsm_redirect_map(); $path = str_replace( '//', '/', $path );
+	if ( isset( $map[ $path ] ) ) { wp_safe_redirect( home_url( $map[ $path ] ), 301 ); exit; }
+	if ( is_author() || is_category() || is_tag() || is_date() || is_attachment() || ( is_home() && ! is_front_page() ) ) {
+		$blog = get_page_by_path( 'blog' ); wp_safe_redirect( $blog ? get_permalink( $blog ) : home_url( '/' ), 301 ); exit;
+	}
+}, 1 );
+add_filter( 'redirect_canonical', function ( $to, $from ) { return ( isset( $_GET['author'] ) ) ? home_url( '/' ) : $to; }, 10, 2 ); // phpcs:ignore
 
 /* ---------- one sitemap, ours: every indexable page, its real review date and its images ---------- */
 add_filter( 'wp_sitemaps_enabled', '__return_false' );

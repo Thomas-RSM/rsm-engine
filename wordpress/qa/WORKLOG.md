@@ -68,3 +68,12 @@ Updated 28 Nov 2026. Read this first when picking the work up.
 - Found by the serial re-gate: two same-city pages of different trades shared 12.9% (limit 12%). Cause: city-specific phrases reused across trades. Fixes: qa/tcheck.py and qa/tshared.py check specs before publishing; the standing "no measured results" paragraph, the other-cities row and the repeated read-next links on city pages are marked rs-boiler (standard blocks); reused passages rewritten.
 - Ask page: third-level pages are no longer listed one by one (they are reached through their trade page), which also keeps the page readable as the site grows.
 - After a theme install the cache is purged; for a short time cached pages can reference script files that are being rebuilt. Gates run in that window fail on 404s and pass when re-run. Worth a proper fix (warm before purge, or purge selectively).
+
+## Nov 29, 2026: blog opened
+
+- Plan first: `plan/13-blog/plan.py` writes `blog-map.csv` (40 posts in four topics: AEO, AI Overviews, E-E-A-T, SEO basics). Each post has one primary keyword and two supports, taken from Google Suggest (evidence: `plan/05-keywords/evidence/google-suggest-blog-2026-11-29.json`). The script fails if any of the 120 keywords matches a lead or supporting keyword of a live page, or repeats inside the plan. Two ideas were dropped by hand because the intent matched a live page although the words differed (how to optimize for voice search; how to get cited by ChatGPT).
+- Posts are WordPress pages under `/blog/`, built by `post()` in `pages.py`, marked up as BlogPosting. They are not WordPress "posts", so no category, tag, author or date archive can copy them.
+- Redirects (plugin 1.7.4): author, category, tag, date and attachment archives 301 to `/blog/`; `rsm-elements/data/redirects.json` is the register for any retired address (old path -> new path). WordPress already 301s a page whose slug or parent changes.
+- Plugin 1.7.5: table cells allow links. Before this, links written into table cells were shown as raw code on /guides/, /contact/, /industries/, /guides/service-vs-ecommerce-vs-b2b-seo/ and /blog/. Found by looking at a screenshot; the gate did not catch it.
+- Live and gated: /blog/ (lead: seo blog) and /blog/keyword-cannibalization/. Blog linked from the footer, the Guides hub and the keyword research guide.
+- Each post is checked three ways: the gate, the site-wide duplication run (`qa/unique.py`), and a full-page screenshot read by eye.

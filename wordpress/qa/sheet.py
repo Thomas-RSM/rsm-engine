@@ -10,7 +10,7 @@ def closest(k):
             o = len(S[k] & S[j]) / len(S[k]) * 100
             if o > b[1]: b = (j, o)
     return b
-sec = lambda u: 'Home' if u == '/' else {'problems': "What's wrong?", 'dsouza-equation': 'The Equation', 'elements': 'The Equation', 'services': 'Services', 'guides': 'Guides', 'industries': 'Industries', 'cities': 'Cities', 'about': "Who's behind this", 'thomas-dsouza': "Who's behind this", 'commitments': "Who's behind this", 'results': "Who's behind this", 'contact': "Who's behind this", 'privacy': 'Legal', 'terms': 'Legal'}.get(u.strip('/').split('/')[0], 'Look yourself up')
+sec = lambda u: 'Home' if u == '/' else {'problems': "What's wrong?", 'dsouza-equation': 'The Equation', 'elements': 'The Equation', 'services': 'Services', 'guides': 'Guides', 'blog': 'Blog', 'industries': 'Industries', 'cities': 'Cities', 'about': "Who's behind this", 'thomas-dsouza': "Who's behind this", 'commitments': "Who's behind this", 'results': "Who's behind this", 'contact': "Who's behind this", 'privacy': 'Legal', 'terms': 'Legal'}.get(u.strip('/').split('/')[0], 'Look yourself up')
 rows = []
 for u in sorted(R, key=lambda x: (sec(x), x)):
     v = R[u]; st = v.get('standard', {}); cp = C['pages'].get(u, {}); cl = closest(u)

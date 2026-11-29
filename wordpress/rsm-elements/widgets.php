@@ -584,7 +584,7 @@ class RSM_W_Table extends RSM_Widget {
 	protected function render() { $s = $this->s(); ?>
 		<div class="record-wrap glass"><div class="table-wrap"><table class="record-table"><?php if ( $s['caption'] ) : ?><caption class="sr-only"><?php echo esc_html( $s['caption'] ); ?></caption><?php endif; ?>
 		<thead><tr><th scope="col"><?php echo esc_html( $s['h1'] ); ?></th><th scope="col"><?php echo esc_html( $s['h2'] ); ?></th><th scope="col"><?php echo esc_html( $s['h3'] ); ?></th></tr></thead><tbody>
-		<?php foreach ( (array) $s['rows'] as $r ) { printf( '<tr><th scope="row"><span class="gold">%s</span></th><td>%s</td><td>%s</td></tr>', esc_html( $r['a'] ), esc_html( $r['b'] ), esc_html( $r['c'] ) ); } ?>
+		<?php $ok = array( 'a' => array( 'href' => array() ), 'b' => array() ); foreach ( (array) $s['rows'] as $r ) { printf( '<tr><th scope="row"><span class="gold">%s</span></th><td>%s</td><td>%s</td></tr>', wp_kses( $r['a'], $ok ), wp_kses( $r['b'], $ok ), wp_kses( $r['c'], $ok ) ); } ?>
 		</tbody></table></div></div>
 	<?php }
 }
