@@ -13,6 +13,7 @@ def check(u):
     if st != 200: return u, {'status': st}, ['status %s' % st]
     if final != u: f.append('redirects to ' + final)
     s = BeautifulSoup(html, 'html.parser'); row = {'status': st}
+    parts = [p for p in path.strip('/').split('/') if p]
     t = s.title.get_text().strip() if s.title else ''; row['title'] = len(t)
     if not 25 <= len(t) <= 65: f.append('title length %d' % len(t))
     m = s.find('meta', attrs={'name': 'description'}); d = m['content'].strip() if m else ''; row['description'] = len(d)
@@ -42,10 +43,45 @@ def check(u):
             ty = n.get('@type'); types += ty if isinstance(ty, list) else [ty]
             if ty == 'BreadcrumbList': bc = n
     row['schema'] = ' '.join(sorted(set(x for x in types if x)))
+    nodes = [n for sc in s.find_all('script', type='application/ld+json') for n in (json.loads(sc.string).get('@graph', []) if sc.string else [])]
+    ids = [n['@id'] for n in nodes if n.get('@id')]
+    if len(ids) != len(set(ids)): f.append('structured data repeats an @id')
+    known = set(ids)
+    def refs(o):
+        if isinstance(o, dict):
+            if list(o.keys()) == ['@id']: yield o['@id']
+            for v in o.values(): yield from refs(v)
+        elif isinstance(o, list):
+            for v in o: yield from refs(v)
+    for r in set(refs(nodes)):
+        if r not in known: f.append('structured data points to a node that is not on the page: ' + r)
+    for n in nodes:
+        ty = n.get('@type')
+        if ty in ('Article', 'BlogPosting'):
+            for k in ('headline', 'datePublished', 'dateModified', 'author', 'publisher', 'image', 'mainEntityOfPage'):
+                if not n.get(k): f.append('%s has no %s' % (ty, k))
+            if len(n.get('headline', '')) > 110: f.append('headline over 110 characters')
+        if ty == 'FAQPage':
+            qs = [q['name'] for q in n['mainEntity']]; shown = s.get_text(' ', strip=True)
+            for q in n['mainEntity']:
+                if q['name'] not in shown: f.append('FAQ question in structured data is not on screen: ' + q['name'][:50])
+                if not q.get('acceptedAnswer', {}).get('text'): f.append('FAQ question with no answer')
+            if len(qs) != len(set(qs)): f.append('FAQ question repeated')
+        if ty == 'Service' and not (n.get('name') and n.get('provider')): f.append('Service has no name or provider')
+        if ty == 'WebPage':
+            if n.get('url') != u: f.append('WebPage url is not this address')
+            if n.get('description') != d: f.append('WebPage description differs from the meta description')
+    if 'FAQPage' not in types and s.select('.faq, .rsm-faq, details'): f.append('FAQ on screen with no FAQPage data')
+    if path.startswith('/blog/') and len(parts) == 2 and 'BlogPosting' not in types: f.append('post with no BlogPosting')
+    if path.startswith('/services/') and len(parts) == 2 and 'Service' not in types: f.append('service page with no Service data')
+    if re.search(r'\{\{[a-z:_-]+\}\}', html): f.append('unfilled placeholder on page')
+    for wd in ('Pranay', 'Handa', 'lorem ipsum'):
+        if wd.lower() in html.lower(): f.append('forbidden text on page: ' + wd)
+    og = s.find('meta', property='og:url')
+    if og and og['content'] != u: f.append('og:url is not this address')
     for need in ('Organization', 'WebSite', 'WebPage'):
         if need not in types: f.append('no %s in structured data' % need)
     # breadcrumbs: on screen and in structured data, and both must match the address
-    parts = [p for p in path.strip('/').split('/') if p]
     if parts:
         nav = s.find('nav', attrs={'aria-label': 'Breadcrumb'})
         want = [D + '/'] + [D + '/' + '/'.join(parts[:i]) + '/' for i in range(1, len(parts) + 1)]
@@ -63,6 +99,10 @@ def check(u):
             if items != want: f.append('BreadcrumbList does not match address: %s' % [str(i)[len(D):] for i in items])
             if [i['position'] for i in bc['itemListElement']] != list(range(1, len(items) + 1)): f.append('BreadcrumbList positions wrong')
             if any(not i.get('name') for i in bc['itemListElement']): f.append('BreadcrumbList item with no name')
+            if nav:
+                seen = [x.get_text(strip=True) for x in nav.find_all(['a', 'span']) if x.get('aria-hidden') != 'true']
+                named = [i['name'] for i in sorted(bc['itemListElement'], key=lambda i: i['position'])]
+                if [x.lower() for x in seen] != [x.lower() for x in named]: f.append('breadcrumb names differ: screen %s, data %s' % (seen, named))
     else: row['crumbs'] = 'home'
     # dates and author
     txt = s.get_text(' ', strip=True)

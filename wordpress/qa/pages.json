@@ -9809,7 +9809,7 @@
 "fail": 0,
 "nt": 271
 },
-"checked": "2026-11-28 18:53",
+"checked": "2026-11-29 20:54",
 "gate": "PASS"
 },
 "/ask/": {
@@ -29431,7 +29431,7 @@
 "fail": 0,
 "nt": 271
 },
-"checked": "2026-11-28 18:58",
+"checked": "2026-11-29 20:51",
 "gate": "PASS"
 },
 "/services/": {
@@ -143040,7 +143040,7 @@
 "fail": 0,
 "nt": 271
 },
-"checked": "2026-11-28 23:49",
+"checked": "2026-11-29 20:53",
 "gate": "PASS"
 },
 "/industries/contractors/dallas/": {

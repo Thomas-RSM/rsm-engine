@@ -34,6 +34,7 @@ def make(h):
 
     NOFORM = ('Ask a question', 'Book a call', 'Contact', 'Privacy policy', 'Terms', 'Corrections', 'Searches', 'Your plan', 'Open Board', 'AI Recommendation Index', 'The Equation')   # pages that carry their own form, or are not lead pages
     def hero(crumbs, eyebrow, h1, answer, after='', ctas=(('Book a discovery call', '/book/'), ('Ask a question', '/ask/')), note='20 to 30 minutes with Thomas. No audit to buy first.'):
+        CRUMB['v'] = crumbs[-1][0]
         trail = ' <span aria-hidden="true">›</span> '.join(('<a href="%s">%s</a>' % (u, t)) if u else '<span aria-current="page">%s</span>' % t for t, u in crumbs)
         els = [T('<nav aria-label="Breadcrumb"><p>%s</p></nav>' % trail, 'rs-crumbs', mb=18), H(eyebrow, 'p', 'eyebrow'), H(h1, 'h1', mb=22), T('<p>%s</p>' % answer, 'lead', mb=0, eid='answer')]
         if after: els.append(T('<p>%s</p>' % after, 'lead-after', mt=18))
@@ -86,9 +87,10 @@ def make(h):
     def table(caption, heads, rows):
         return W('rsm-table', {'caption': caption, 'h1': heads[0], 'h2': heads[1], 'h3': heads[2], 'rows': [{'_id': h['uid'](), 'a': a, 'b': b, 'c': c} for a, b, c in rows]}, 'rv rs-plain-table')
 
-    def page(key, path, title, desc, data, parent='', words_note='', kind='', label=''):
-        slug = path.strip('/').split('/')[-1]
-        return {'key': key, 'slug': slug, 'parent': parent, 'title': title.split(' | ')[0], 'seo': {'title': title, 'description': desc, 'image': ('{{assets}}/fig/%s.png' % key) if key in FIG else '{{media:og}}', 'published': PUB[0], 'reviewed': PUB[0], 'images': (['{{assets}}/fig/%s.png' % key] if key in FIG else ['{{media:og}}']), 'kind': kind, 'label': label}, 'data': data}
+    CRUMB = {}
+    def page(key, path, title, desc, data, parent='', words_note='', kind='', label='', pub=None):
+        slug = path.strip('/').split('/')[-1]; pub = pub or PUB
+        return {'key': key, 'slug': slug, 'parent': parent, 'title': title.split(' | ')[0], 'seo': {'title': title, 'description': desc, 'image': ('{{assets}}/fig/%s.png' % key) if key in FIG else '{{media:og}}', 'published': pub[0], 'reviewed': pub[0], 'crumb': CRUMB.pop('v', ''), 'images': (['{{assets}}/fig/%s.png' % key] if key in FIG else ['{{media:og}}']), 'kind': kind, 'label': label}, 'data': data}
 
     P = []
     # ------------------------------------------------------------------ /problems/
@@ -2228,9 +2230,9 @@ def make(h):
             faq('Questions about ' + d['faq_about'], d['faq_h2'], 'Short answers. For anything else, use the <a href="/ask/">Ask page</a>.', d['faqs']),
             S([C([B('All posts on the blog', '/blog/', 'rs-more', mb=0)], 'rv')], 'rs-sec rs-related rs-boiler'),
             trust(),
-            closing(d['closing_h2'], d['closing_p'], 'No audit to buy first, no trial. One business per trade per city.'),
+            closing(d['closing_h2'], d['closing_p'], 'No audit to buy first, no trial. One business per trade per city.', dates=d.get('date', PUB)),
         ]
-        P.append(page(d['key'], d['path'], d['title'], d['desc'], body, parent='blog', kind='post'))
+        P.append(page(d['key'], d['path'], d['title'], d['desc'], body, parent='blog', kind='post', pub=d.get('date')))
         GATE[d['path']] = {'kw': d['kw'], 'type': 'pillar', 'example': d['example'], 'original': '413;v1.0, Nov 23, 2026', 'trade': d['trade']}
 
     for _d in POSTS: post(_d)
