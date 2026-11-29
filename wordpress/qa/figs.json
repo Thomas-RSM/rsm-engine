@@ -847,6 +847,33 @@
    ]
   ]
  },
+ "zero-click-searches": {
+  "kind": "pairs",
+  "eyebrow": "Answer engines",
+  "title": "No click does not mean no customer",
+  "heads": [
+   "What the searcher did",
+   "What the business got"
+  ],
+  "items": [
+   [
+    "Tapped “Call” on the map listing",
+    "A phone call"
+   ],
+   [
+    "Asked for directions",
+    "A visit"
+   ],
+   [
+    "Read the hours and came in",
+    "A walk-in"
+   ],
+   [
+    "Read an answer naming the firm",
+    "A name remembered"
+   ]
+  ]
+ },
  "what-is-eeat": {
   "kind": "pillars",
   "eyebrow": "Guide",
@@ -5230,6 +5257,141 @@
    [
     "The outlook",
     "fresno housing market predictions"
+   ]
+  ]
+ },
+ "city-dallas": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Dallas",
+  "title": "How North Texas owners look for search help",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A firm to hire",
+    "seo company dallas tx"
+   ],
+   [
+    "The work itself",
+    "seo services dallas"
+   ],
+   [
+    "Nearby customers",
+    "local seo company dallas"
+   ],
+   [
+    "An agency",
+    "dallas seo agency"
+   ]
+  ]
+ },
+ "city-houston": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Houston",
+  "title": "What Gulf Coast owners ask Google for",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company, by state",
+    "seo company houston tx"
+   ],
+   [
+    "Customers close by",
+    "local seo company houston"
+   ],
+   [
+    "A lower price",
+    "affordable seo company houston"
+   ],
+   [
+    "Their own field",
+    "medical seo company houston"
+   ]
+  ]
+ },
+ "city-new-york": {
+  "kind": "pairs",
+  "eyebrow": "Cities · New York",
+  "title": "Four ways the boroughs ask for search help",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The whole city",
+    "seo company new york city"
+   ],
+   [
+    "Walk-in trade",
+    "local seo company new york"
+   ],
+   [
+    "AI answers",
+    "ai seo services new york"
+   ],
+   [
+    "A team",
+    "new york seo agency"
+   ]
+  ]
+ },
+ "city-los-angeles": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Los Angeles",
+  "title": "What owners in the basin want from search",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company",
+    "los angeles seo company"
+   ],
+   [
+    "Local work",
+    "local seo services los angeles"
+   ],
+   [
+    "AI search",
+    "ai seo company los angeles"
+   ],
+   [
+    "Agencies, plural",
+    "seo agencies los angeles"
+   ]
+  ]
+ },
+ "city-chicago": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Chicago",
+  "title": "What Chicagoland owners type into Google",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The service",
+    "seo services chicago"
+   ],
+   [
+    "Several firms",
+    "seo agencies chicago"
+   ],
+   [
+    "AI results",
+    "ai seo services chicago"
+   ],
+   [
+    "A fair price",
+    "affordable seo services chicago"
    ]
   ]
  }

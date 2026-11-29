@@ -2,6 +2,7 @@
 
 Rules every spec follows: one lead keyword (qa/keyword-map.csv), a 40 to 60 word answer under the H1, question H2s,
 facts only from the signed register, one specific example, a dated original figure, FAQs of 40 to 60 words, a clear next step."""
+import re
 PUB = ('2026-11-28', 'Nov 28, 2026')
 
 FIG = {}   # one original figure per page: what build.py hands to qa/figures.py to draw
@@ -2884,6 +2885,9 @@ def make(h):
         closing('One business per trade per city. <span class="gold">Is yours still open?</span>', 'A discovery call is 20 to 30 minutes with Thomas. He shows you who AI names for your trade in your city, which customer searches you are missing, and whether your trade is still open.', SMALL),
     ], kw='seo by industry;industry specific seo;niche seo', example='plumber in miami', trade='trade;customers;reviews', typ='hub')
 
+    from cities import CITY_PAGES
+    _built = {c['city']: c['slug'] for c in CITY_PAGES}
+    def _cl(n): return '<a href="/cities/%s/">%s</a>' % (_built[n], n) if n in _built else n   # a city name links to its page once that page exists
     ident('cities', '/cities/', 'SEO Company Near Me: Cities We Serve | Relevant Search Media',
         'Looking for an SEO company near me? We work for businesses across the United States, one per trade in each city. Find your city here.', [
         hero([('Home', '/'), ('Cities', '')], 'Cities', 'An SEO company near me? The cities we serve',
@@ -2891,8 +2895,8 @@ def make(h):
              'We work for businesses across the United States, one per trade in each city. Find yours.', ctas=(('Book a discovery call', '/book/'), ('Check if your trade is open in your city', '/open-board/'))),
         sec('First cities', 'Want an SEO company near me: which cities come first?', ['Ten cities where our search maps are most complete. A business in any of them can start at once.'],
             table('The first ten cities we serve', ('City', 'State', 'Region'), [
-                ('New York', 'New York', 'Northeast'), ('Los Angeles', 'California', 'West'), ('Chicago', 'Illinois', 'Midwest'), ('Houston', 'Texas', 'South'), ('Dallas', 'Texas', 'South'),
-                ('Miami', 'Florida', 'South'), ('Atlanta', 'Georgia', 'South'), ('Phoenix', 'Arizona', 'West'), ('Denver', 'Colorado', 'West'), ('Fresno', 'California', 'West'),
+                (_cl('New York'), 'New York', 'Northeast'), (_cl('Los Angeles'), 'California', 'West'), (_cl('Chicago'), 'Illinois', 'Midwest'), (_cl('Houston'), 'Texas', 'South'), (_cl('Dallas'), 'Texas', 'South'),
+                (_cl('Miami'), 'Florida', 'South'), (_cl('Atlanta'), 'Georgia', 'South'), (_cl('Phoenix'), 'Arizona', 'West'), (_cl('Denver'), 'Colorado', 'West'), (_cl('Fresno'), 'California', 'West'),
             ]), more=('Check if your trade is open in your city', '/open-board/'), eid='first'),
         sec('By trade', 'Is there a page for my trade in my city?', ['For twelve trades in each of the first ten cities, yes. Each page shows what customers there search and how a business in that trade gets found.'],
             C([T('<p><b>%s:</b> %s</p>' % (cn, ' · '.join('<a href="/industries/%s/%s/">%s</a>' % (tk, cs, tl) for tk, tl in (('plumbers', 'Plumbers'), ('hvac', 'HVAC'), ('electricians', 'Electricians'), ('roofers', 'Roofers'), ('contractors', 'Contractors'), ('landscapers', 'Landscapers'), ('auto-repair', 'Auto repair'), ('dentists', 'Dentists'), ('medical-clinics', 'Medical clinics'), ('law-firms', 'Law firms'), ('accountants', 'Accountants'), ('realtors', 'Real estate')))), 'small', mb=10)
@@ -3684,6 +3688,7 @@ def make(h):
         closing_h2='Someone near you has a deadline and no accountant. <span class="gold">Be the firm they find.</span>',
         closing_p='A discovery call is 20 to 30 minutes with Thomas. He searches for an accountant in your city while you watch, shows you who is named and why, and tells you whether accounting is still open there.'))
     # ------------------------------------------------------------------ /industries/<trade>/<city>/
+    TCD = {}     # (trade key, city slug) -> the page's data, used by the city pages
     TCITY = {}   # trade key -> [(city slug, city name)], filled as pages are added; used for the cross-links
     def tcity(d):
         """One trade-in-one-city page. Its searches table is real Google suggestion data for that city (plan/05-keywords/evidence);
@@ -3715,6 +3720,7 @@ def make(h):
         P.append(page(key, path, d['title'], d['desc'], body, parent='industries/' + tk, kind='service', label=d['title'].split(' | ')[0]))
         GATE[path] = {'kw': d['kw'], 'type': 'service', 'example': d['example'], 'original': '413;v1.0, Nov 23, 2026', 'trade': d['trade']}
         TCITY.setdefault(tk, []).append((d['slug'], city))
+        TCD[(tk, d['slug'])] = d
 
     PL = dict(trade_key='plumbers', trade_name='Plumbers', lead_label='SEO for plumbers', trade_more='SEO for plumbers: how the trade is searched')
     tcity(dict(PL, slug='dallas', city='Dallas', title='SEO for Plumbers in Dallas | Relevant Search Media',
@@ -9727,5 +9733,40 @@ def make(h):
               ('Is real estate open with you in this city?', 'The Open Board has the current answer, and Thomas will confirm it. Our rule is one business per trade per city.\nAfter an agent here signs, no competing agent is taken. For this purpose Clovis belongs to the same market.')],
         closing_h2='Someone on the coast has just worked out that they could own a home here. <span class="gold">Be the agent they find.</span>',
         closing_p='A discovery call is 20 to 30 minutes with Thomas. Together you search for an agent near your office. He points out who appears and why, and confirms whether real estate in Fresno is open.'))
+    # ------------------------------------------------------------------ /cities/<city>/
+    # Plan and keyword map: plan/14-landing/. One page per city, for any business there choosing an SEO company.
+    # Its trade table is drawn from the twelve trade pages for the same city, so the page is the hub that joins them.
+    def citypage(d):
+        slug, city = d['slug'], d['city']; key = 'city-' + slug; path = '/cities/%s/' % slug
+        crumbs = [('Home', '/'), ('Cities', '/cities/'), (city, '')]
+        rows = []
+        for (tk, cs), t in TCD.items():
+            if cs != slug: continue
+            q = re.search(r'“([^”]+)”', t['searches'][1][1]).group(1)
+            rows.append((t['trade_name'], '“%s”' % q, '<a href="/industries/%s/%s/">%s in %s</a>' % (tk, slug, t['lead_label'], city)))
+        others = [B('SEO company in %s' % n, '/cities/%s/' % s_, 'rsm-btn rsm-btn-ghost') for s_, n in d['near'] if any(c['slug'] == s_ for c in CITY_PAGES)]
+        body = [
+            hero(crumbs, 'Cities · ' + city, d['h1'], d['answer'], d['subline'], ctas=(('Book a discovery call', '/book/'), ('Check if your trade is open in your city', '/open-board/'))),
+            sec('What owners search', d['search_h2'], d['search_p'], table(d['search_caption'], ('Kind of search', 'What owners type', 'What it tells you'), d['searches']),
+                figure(key, {'kind': 'pairs', 'eyebrow': 'Cities · ' + city, 'title': d['fig_title'], 'heads': ['The owner wants', 'So they type'], 'items': [[x[0], x[1].split('”')[0].strip('“')] for x in d['searches']]}, d['fig_alt'], d['fig_cap']),
+                more=('What your customers search for, by trade and city', '/searches/'), eid='search'),
+            sec('The market', d['market_h2'], d['market_p'], more=('Local SEO services', '/services/local-seo/'), eid='market'),
+            sec('By trade', d['trades_h2'], d['trades_p'], table(d['trades_caption'], ('Trade', 'A search Google suggests here', 'The page for it'), rows), more=('SEO by industry: every trade we cover', '/industries/'), eid='trades'),
+            sec('What is included', d['work_h2'], d['work_p'], more=('SEO services', '/services/seo/'), eid='work'),
+            sec('From a distance', d['remote_h2'], d['remote_p'][:1], C([T('<p>%s</p>' % x, mb=0) for x in d['remote_p'][1:]], 'rs-boiler', margin=box(0, 0, 0, 0), width={'unit': 'px', 'size': 800, 'sizes': []}), more=('How the equation came about', '/about/'), eid='remote'),   # the second paragraph is the standing statement of where the team works
+            sec('Choosing', d['choose_h2'], d['choose_p'], steps(d['checks']), T('<p>%s</p>' % d['example_p'], 'small rs-note', mt=22, mb=18), B('How to choose an SEO company', '/guides/how-to-choose-an-seo-company/', 'rs-more', mb=0), eid='choose'),
+            sec('One per trade', d['rule_h2'], d['rule_p'], more=('See which trades are open, city by city', '/open-board/'), eid='rule'),
+            S([H('Other cities', 'p', 'eyebrow'), C(others + [B('All cities we serve', '/cities/', 'rs-more')], 'rs-actions', 'row', flex_gap=gap(14), flex_wrap='wrap', flex_align_items='center', margin=box(0, 0, 0, 0))], 'rs-sec rs-related rs-boiler', eid='related', pad=(0, 40), pad_m=(0, 28)),
+            faq('Questions', d['faq_h2'], ASK, d['faqs']),
+            trust(),
+            closing(d['closing_h2'], d['closing_p'], SMALL, dates=d.get('date', PUB)),
+        ]
+        def _nav(els):
+            for e in els:
+                if e.get('widgetType') == 'button' and 'rs-more' in e.get('settings', {}).get('_css_classes', ''): e['settings']['_css_classes'] += ' rs-boiler'
+                _nav(e.get('elements', []))
+        _nav(body)
+        P.append(page(key, path, d['title'], d['desc'], body, parent='cities', kind='service', label=d['title'].split(' | ')[0], pub=d.get('date')))
+        GATE[path] = {'kw': d['kw'], 'type': 'service', 'example': d['example'], 'original': '413;v1.0, Nov 23, 2026', 'trade': d['trade']}
+    for _d in CITY_PAGES: citypage(_d)
     return P
-

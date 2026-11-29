@@ -342,6 +342,13 @@
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "markup;question;visible"
 },
+"/blog/zero-click-searches/": {
+"kw": "zero click search;zero click searches meaning;zero click search statistics",
+"type": "pillar",
+"example": "auto repair shop in atlanta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "click;answer;listing"
+},
 "/guides/": {
 "kw": "seo guide;seo for beginners;how to do seo",
 "type": "hub",
@@ -1419,5 +1426,40 @@
 "example": "agent in clovis",
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "first-time buyer;cost of living;zip code"
+},
+"/cities/dallas/": {
+"kw": "seo company in dallas;seo services dallas;dallas seo agency",
+"type": "service",
+"example": "roofer in plano",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "metroplex;suburb;map"
+},
+"/cities/houston/": {
+"kw": "seo company in houston;seo services houston tx;local seo company houston",
+"type": "service",
+"example": "dentist in katy",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "loop;flood;neighborhood"
+},
+"/cities/new-york/": {
+"kw": "seo company in new york;new york seo agency;seo services new york city",
+"type": "service",
+"example": "locksmith in astoria",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "borough;block;subway"
+},
+"/cities/los-angeles/": {
+"kw": "seo company in los angeles;los angeles seo company;local seo services los angeles",
+"type": "service",
+"example": "hvac company in pasadena",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "county;freeway;spanish"
+},
+"/cities/chicago/": {
+"kw": "seo company in chicago;seo services chicago;chicago seo agencies",
+"type": "service",
+"example": "plumber in naperville",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "neighborhood;winter;suburbs"
 }
 }
