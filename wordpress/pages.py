@@ -355,7 +355,7 @@ def make(h):
     # ------------------------------------------------------------------ /ask/
     P.append(page('ask', '/ask/', 'Ask Anything About Getting Found Online',
         'Ask anything about getting found online, in your own words. This page finds the answer among every question answered on the site.', [
-        hero([('Home', '/'), ('What’s wrong?', '/problems/'), ('Ask a question', '')], 'Ask', 'Ask anything about getting found online',
+        hero([('Home', '/'), ('Ask a question', '')], 'Ask', 'Ask anything about getting found online',
              'Ask anything about getting found online, in your own words, and this page points you to the answer. Every answer on this site is written once, checked against one signed fact register and reviewed by Thomas D’Souza. If no page answers your question yet, send it to us and it gets one.',
              'Type below. Nothing is sent anywhere until you choose to send it.', ctas=(('Book a discovery call', '/book/'), ('Ask a question', '#ask'))),
         sec('Find the answer', 'What do you want to ask about getting found online?', ['Type it the way you would say it. The list narrows as you type, and each line opens the page that answers it.'],
@@ -872,7 +872,7 @@ def make(h):
         return T(out, 'rs-els glass rv', mb=0)
     P.append(page('elements', '/elements/', 'SEO Ranking Factors: Every Element, Explained',
         'SEO ranking factors, set out one by one. These are the 113 elements we analyze or work on, each tied to its part of the D’Souza Equation.', [
-        hero([('Home', '/'), ('The Equation', '/dsouza-equation/'), ('Elements', '')], 'The elements', 'SEO ranking factors: every element of search, explained one by one',
+        hero([('Home', '/'), ('Elements', '')], 'The elements', 'SEO ranking factors: every element of search, explained one by one',
              'SEO ranking factors are the things an engine weighs when it decides which business to name, and they are no secret. This page sets out all 113 elements we work on: on the site, in listings, off the site, on social, in research and in measurement. Each is tied to the part of the D’Souza Equation it serves.',
              'One element, one name, one page.', ctas=(('Book a discovery call', '/book/'), ('See all 413 checks', '/dsouza-equation/standard/'))),
         sec('The count', 'What are the SEO ranking factors, by where the work happens?', ['An element is one thing we analyze or do: a title tag, a Google review, a local citation. The 413 checks of the D’Souza Standard (v1.0, Nov 23, 2026) are the tests; the 113 elements are the things being tested.'],
@@ -2172,9 +2172,8 @@ def make(h):
         closing_p='A discovery call is 20 to 30 minutes with Thomas. He lines up your website, profiles and listings side by side, shows you where the look changes, and tells you what a consistent kit would involve.'))
     # ------------------------------------------------------------------ /blog/
     # Plan and keyword map: plan/13-blog/ (one primary keyword per post, checked against every live page before a post is written).
-    BLOG = [  # (name, path, one line, topic) in publishing order, newest last
-        ('Keyword cannibalization', '/blog/keyword-cannibalization/', 'Two of your own pages chasing one search, and how to settle it.', 'SEO basics'),
-    ]
+    from posts import POSTS
+    BLOG = [(d['name'], d['path'], d['card'], d['topic']) for d in POSTS]  # publishing order, newest last
     def _blog_cards():
         I = h['ICONS']; ic = I.get('All services', I.get('SEO', ''))
         return G([card('service', svg=ic, tag=t, title=n, text=x, link=link(u)) for n, u, x, t in reversed(BLOG)], 3, 2, 1, g=(16, 16))
@@ -2234,46 +2233,7 @@ def make(h):
         P.append(page(d['key'], d['path'], d['title'], d['desc'], body, parent='blog', kind='post'))
         GATE[d['path']] = {'kw': d['kw'], 'type': 'pillar', 'example': d['example'], 'original': '413;v1.0, Nov 23, 2026', 'trade': d['trade']}
 
-    post(dict(key='keyword-cannibalization', topic='SEO basics', path='/blog/keyword-cannibalization/', name='Keyword cannibalization', title='Keyword Cannibalization: What It Is and How to Fix It',
-        fig=({'kind': 'pairs', 'eyebrow': 'SEO basics', 'title': 'One search, two pages: the fault and the fix', 'heads': ['Before: pages chasing the search', 'After: one page owns it'], 'items': [['Service page + two posts', 'Service page, posts merged in'], ['Two city pages, same wording', 'One page per city, own facts'], ['Old guide + new guide', 'New guide, old one redirected'], ['Home page + service page', 'Service page; home links to it']]}, 'Diagram: four cases of two pages competing for one search, each shown with the single page that should own it', 'Each row is one search. The fix is always the same: one page owns it, the others merge, move or redirect.'),
-        desc='Keyword cannibalization is two of your own pages competing for one search. Here is how to find it, when it matters and how to fix it for good.',
-        kw='keyword cannibalization;keyword cannibalization meaning;keyword cannibalization example', example='plumber in miami', trade='pages;search;redirect',
-        h1='Keyword cannibalization: when your own pages compete',
-        answer='Keyword cannibalization is when two or more pages on one website answer the same search, so the engine has to pick between them. The usual result is that neither page does as well as one clear page would. The fix is to choose one page per search, then merge or redirect the others.',
-        subline='Two pages, one search. Here is how to spot it and settle it.',
-        keys_h2='Keyword cannibalization meaning: what is it, exactly?', keys_caption='What the fault is, what it is not, and what it costs',
-        keys_p=['The keyword cannibalization meaning is simple: a site competing with itself. The table separates the real fault from the things often mistaken for it.'],
-        keys_heads=('The point', 'What is true', 'What follows'),
-        keys=[('The fault', 'Two pages aim at the same search with the same intent', 'The engine swaps between them, or shows the weaker one'),
-              ('Not the fault', 'Two pages mention the same words for different needs', 'Nothing to fix. A price page and a how-to page can share a term'),
-              ('The cost', 'Links, clicks and reviews of the topic are split in two', 'Each page looks half as strong as one would'),
-              ('The penalty', 'There is none. Google does not punish a site for this', 'You lose position by dilution, not by a mark against you')],
-        keys_more=('SEO keyword research: how we choose keywords', '/guides/seo-keyword-research/'),
-        explain=[('How it happens', 'How do two pages end up chasing one search?', ['Almost never on purpose. A site grows for years, and nobody keeps a list of which page was meant to answer which search.', 'A weekly posting habit is the usual cause. The fourth article on one subject repeats the first, and now the site has four weak answers.'], ('Does content marketing mean posting every week?', '/services/content-marketing/')),
-                 ('An example', 'What does a keyword cannibalization example look like?', ['Here is a keyword cannibalization example from a local trade. A plumber has a water heater repair service page and two older articles on fixing a water heater.', 'All three aim at the same customer. Google shows an article one week and the service page the next, and the page with the phone number is the one that keeps losing.'], ('See the searches a plumber’s customers make', '/searches/')),
-                 ('When it matters', 'When is overlap harmless?', ['When the intent differs. Someone searching a price wants a number, and someone searching a fault wants a cause, even if the words overlap.', 'It is also harmless when both pages sit near the top together. Two results for one search is a good position, not a fault.'], ('How does Google search work now?', '/dsouza-equation/how-search-works/')),
-                 ('The fix', 'How do I fix it?', ['Pick the page that should own the search, usually the one a customer can act on. Move anything useful from the other pages into it.', 'Then send each retired address to the kept page with a permanent 301 redirect, and point your internal links at the kept page. Where both pages must stay, a canonical tag names the one to index.'], ('Technical SEO: what gets fixed and how', '/services/technical-seo/'))],
-        check_h2='How do I check my own site for it?', check_p=['Four checks, about fifteen minutes. You need a browser and, for the third, free access to Google Search Console.'],
-        checks=[('Check 1', 'Search your own site', 'In Google, type site:yourdomain.com and then the search term. Count the pages that come back.'),
-                ('Check 2', 'Read the titles', 'If two results could swap titles and nobody would notice, they are competing.'),
-                ('Check 3', 'Open Search Console', 'In Performance, filter by the query, then open the Pages tab. More than one page is the evidence.'),
-                ('Check 4', 'Write the map', 'List each search and the one page that owns it. Any search with two pages is your work list.')],
-        example_p='For example, a plumber in Miami who runs these checks for “water heater repair” and finds three pages has found the reason none of them holds its place.',
-        check_more=('Website traffic dropped suddenly? Find the cause', '/problems/traffic-dropped/'),
-        verdict_h2='What is the verdict?',
-        verdict_p=['It is a filing fault, not a mystery. One search belongs to one page, and a site that keeps that rule does not have this problem.', 'Fixing it costs nothing but care. Of all the repairs on an older site, it is among the quickest to show a result.'],
-        up=('SEO keyword research: how we choose keywords', '/guides/seo-keyword-research/'),
-        rsm_h2='How does Relevant Search Media handle it?',
-        rsm_p=['Every search in a client’s map is given to exactly one page before anything is written. A new page is checked against the lead search of every existing page, and it is not published if another page already answers it.', 'This site is held to the same rule. No lead search here is used by two pages, and the wording of every page is compared with every other before it goes live.'],
-        rsm_more=('See all 413 checks', '/dsouza-equation/standard/'),
-        faq_about='competing pages', faq_h2='What do owners ask about competing pages?',
-        faqs=[('Is keyword cannibalization bad for SEO?', 'It can be. When two pages chase one search with the same intent, the links and clicks that topic earns are divided, and each page looks weaker than a single one would.\nIt does no harm when the pages serve different needs, or when both already appear near the top together.'),
-              ('Does Google penalize a site for it?', 'No. There is no penalty and no manual action for having overlapping pages. Google simply has to choose which of your pages to show, and may choose differently from week to week.\nThe loss comes from diluted signals and a confused choice, which is why merging usually helps.'),
-              ('Should I delete the extra page?', 'Do not just delete it. First move anything useful into the page you are keeping, then redirect the old address to that page with a 301.\nA deleted page with no redirect throws away any links it earned and leaves visitors on an error page. A redirect passes both along.'),
-              ('How do I find it without paid tools?', 'Use two free checks. Search Google for site:yourdomain.com followed by the term, and see how many of your pages return.\nThen open the Performance report in Google Search Console, filter by that query and look at the Pages tab. More than one page with impressions confirms the overlap.'),
-              ('Can a blog cause this problem?', 'Yes, and it is the commonest cause. Posting to a schedule leads to several articles on one subject, each a little different and all aimed at the same reader.\nA blog avoids it by giving every post one search of its own and checking that no existing page already answers it.')],
-        closing_h2='One search, one page. <span class="gold">See where yours overlap.</span>',
-        closing_p='A discovery call is 20 to 30 minutes with Thomas. He shows you which of your pages compete with each other, which customer searches have no page at all, and whether your trade is still open in your city.'))
+    for _d in POSTS: post(_d)
 
     # ------------------------------------------------------------------ /guides/
     GUIDES = [  # (name, path, one line)
@@ -2589,7 +2549,7 @@ def make(h):
 
     ident('thomas-dsouza', '/thomas-dsouza/', 'Thomas D’Souza, Founder | Relevant Search Media',
         'Thomas D’Souza is the founder of Relevant Search Media and the author of the D’Souza Equation. He has worked in digital marketing since 2010.', [
-        hero([('Home', '/'), ('About', '/about/'), ('The founder', '')], 'Founder', 'Thomas D’Souza',
+        hero([('Home', '/'), ('The founder', '')], 'Founder', 'Thomas D’Souza',
              'Thomas D’Souza is the founder of Relevant Search Media and the author of the D’Souza Equation, which explains how every search engine and AI assistant decides which business to name. He has worked in digital marketing since 2010. Relevant Search Media, founded in 2020, has served more than 900 businesses.',
              'Founder of Relevant Search Media and author of the D’Souza Equation. In digital marketing since 2010.', ctas=(('Book a discovery call', '/book/'), ('Ask a question', '/ask/'))),
         sec('In brief', 'Who is Thomas D’Souza?', ['The facts below are taken from the company’s signed fact register. Nothing here is estimated or rounded up.'],
@@ -2624,7 +2584,7 @@ def make(h):
     ], kw='thomas d\'souza', example='dentist in chicago', trade='founder;equation;call', parent='')
     ident('commitments', '/commitments/', 'SEO Guarantee? Our Two Written Commitments',
         'An SEO guarantee worth having covers the work and a remedy. Ours is two written commitments. Both are set out here in full, in plain words.', [
-        hero([('Home', '/'), ('About', '/about/'), ('Commitments', '')], 'In writing', 'The SEO guarantee we can make: two commitments, in writing',
+        hero([('Home', '/'), ('Commitments', '')], 'In writing', 'The SEO guarantee we can make: two commitments, in writing',
              'An SEO guarantee is only honest when it covers things the provider controls. Nobody controls Google. So we make two commitments in writing: every item in your plan ships and is logged, or that period is free; and at least half your mapped searches reach page one by the end of month 4, or we keep working at no charge.',
              'Every item ships and is logged, or that period is free. Half your mapped searches on page one by month 4, or we keep working at no charge.', ctas=(('Book a discovery call', '/book/'), ('Ask a question', '/ask/'))),
         sec('Side by side', 'What is our SEO guarantee, in two commitments?', ['One covers the work. The other covers the result. The table gives each in full.'],
@@ -2659,7 +2619,7 @@ def make(h):
 
     ident('results', '/results/', 'Relevant Search Media Reviews and Results',
         'Relevant Search Media reviews and results, stated plainly: 900+ businesses served, about 400 projects, 90% successful. No client is named.', [
-        hero([('Home', '/'), ('About', '/about/'), ('Results', '')], 'The record', 'Relevant Search Media reviews and results',
+        hero([('Home', '/'), ('Results', '')], 'The record', 'Relevant Search Media reviews and results',
              'Relevant Search Media reviews and results are published under three rules. The figures come from a signed fact register, and no client is named or client data shown. Nothing is invented: every review shown on this site is a real one from our own listings, or it is not here.',
              '900+ businesses served. About 400 projects, 90% successful. Results by trade, with no client named.', ctas=(('Book a discovery call', '/book/'), ('Ask a question', '/ask/'))),
         sec('The figures', 'What are the SEO results so far?', ['Three figures, each signed off by Thomas D’Souza. The third column says what each one means.'],

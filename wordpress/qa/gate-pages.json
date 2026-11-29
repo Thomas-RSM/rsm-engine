@@ -321,6 +321,13 @@
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "pages;search;redirect"
 },
+"/blog/featured-snippets/": {
+"kw": "featured snippets;how to get a featured snippet on google;featured snippet optimization",
+"type": "pillar",
+"example": "electrician in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "answer;question;heading"
+},
 "/guides/": {
 "kw": "seo guide;seo for beginners;how to do seo",
 "type": "hub",

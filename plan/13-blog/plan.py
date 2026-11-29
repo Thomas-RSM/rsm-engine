@@ -8,11 +8,10 @@ R = [
  ('AEO', 'faq-schema', 'faq schema', 'faq schema markup', 'faq schema example', '/services/technical-seo/', '/services/technical-seo/ covers all markup as a service; this post is one markup type'),
  ('AEO', 'zero-click-searches', 'zero click search', 'zero click searches meaning', 'zero click search statistics', '/dsouza-equation/law-of-search/', '/dsouza-equation/law-of-search/ asks if SEO is dead; this post defines one term'),
  ('AEO', 'how-to-write-for-ai-search', 'how to write for ai search', 'how to write content for ai search', 'how to make website ai searchable', '/services/content-marketing/', '/services/content-marketing/ sells writing; this post is the how-to'),
- ('AEO', 'answer-engine-optimization-checklist', 'answer engine optimization checklist', 'aeo checklist', 'aeo best practices', '/services/answer-engine-optimization/', 'service page owns the head term; this post is the checklist only'),
  ('AEO', 'schema-markup-for-local-business', 'schema markup for local business', 'what is schema markup', 'how does schema markup work', '/services/technical-seo/', 'service page sells markup; this post explains the local business type'),
  ('AEO', 'brand-mentions-seo', 'brand mentions seo', 'unlinked brand mentions', 'what is brand mentions', '/dsouza-equation/confirm/', '/dsouza-equation/confirm/ covers all off-page work; this post is mentions without links'),
 
- ('AI Overviews', 'ai-overviews-traffic', 'ai overviews traffic', 'ai overview traffic drop', 'google ai overviews traffic', '/services/ai-overview-optimization/', '/problems/traffic-dropped/ covers every cause of a drop; this post is the AI Overview cause only'),
+ ('AI Overviews', 'ai-overview-traffic-drop', 'ai overview traffic drop', 'ai overviews traffic impact', 'ai overviews click through rate', '/services/ai-overview-optimization/', '/problems/traffic-dropped/ covers every cause of a drop; this post is the AI Overview cause only'),
  ('AI Overviews', 'how-to-track-ai-overview-traffic', 'how to track ai overview traffic', 'how to track ai overviews in ga4', 'how to check ai overview traffic', '/services/ai-overview-optimization/', 'service page is about appearing; this post is about measuring'),
  ('AI Overviews', 'featured-snippets-vs-ai-overview', 'featured snippets vs ai overview', 'ai overview vs featured snippet', 'difference between featured snippet and ai overview', '/services/ai-overview-optimization/', 'comparison only; neither service page compares the two'),
  ('AI Overviews', 'how-to-appear-in-google-ai-mode', 'how to appear in google ai mode', 'google ai mode seo', 'google ai mode seo impact', '/services/ai-seo/', 'no live page leads on AI Mode'),
@@ -23,7 +22,7 @@ R = [
  ('AI Overviews', 'should-i-block-gptbot', 'should i block gptbot', 'block gptbot robots txt', 'ai crawlers robots txt', '/services/technical-seo/', 'no live page leads on AI crawlers'),
  ('AI Overviews', 'ai-search-visibility', 'ai search visibility', 'ai search visibility metrics', 'ai search visibility checker', '/ai-recommendation-index/', '/ai-recommendation-index/ explains how ChatGPT picks; this post is how to measure being seen'),
 
- ('E-E-A-T', 'eeat-checklist', 'eeat checklist', 'eeat seo checklist', 'e-e-a-t checklist for small business', '/guides/what-is-eeat/', 'guide defines E-E-A-T; this post is the checklist only'),
+ ('E-E-A-T', 'google-business-profile-suspended', 'google business profile suspended', 'google business profile suspended how to fix', 'google business profile suspended for no reason', '/services/google-business-profile-optimization/', 'service page sells profile work; this post is one emergency'),
  ('E-E-A-T', 'what-is-ymyl', 'what is ymyl', 'what is ymyl content', 'what does ymyl stand for', '/guides/what-is-eeat/', 'guide mentions it in passing; this post defines it'),
  ('E-E-A-T', 'author-bio-seo', 'author bio seo', 'author bio examples', 'how to write an author bio', '/guides/what-is-eeat/', 'no live page leads on author bios'),
  ('E-E-A-T', 'about-us-page-seo', 'about us page seo', 'about us page examples', 'what to put on an about us page', '/guides/what-is-eeat/', 'no live page leads on About pages'),
@@ -34,6 +33,7 @@ R = [
  ('E-E-A-T', 'nap-consistency', 'nap consistency', 'nap consistency meaning', 'nap consistency seo', '/services/local-seo/', 'service page sells local work; this post defines one term'),
  ('E-E-A-T', 'local-citations', 'local citations', 'local citations meaning', 'local citations list', '/services/local-seo/', 'service page sells local work; this post explains listings'),
 
+ ('SEO basics', 'google-business-profile-categories', 'google business profile categories', 'google business profile categories list', 'google business profile category options', '/services/google-business-profile-optimization/', 'service page sells profile work; this post is choosing categories only'),
  ('SEO basics', 'keyword-cannibalization', 'keyword cannibalization', 'keyword cannibalization meaning', 'keyword cannibalization example', '/guides/seo-keyword-research/', 'guide covers choosing keywords; this post is one fault'),
  ('SEO basics', 'duplicate-content-seo', 'duplicate content seo', 'does duplicate content hurt seo', 'duplicate content issue in seo', '/services/technical-seo/', 'service page sells fixes; this post explains one fault'),
  ('SEO basics', '301-redirect-seo', '301 redirect seo', '301 vs 302 redirect seo', 'does 301 redirect affect seo', '/services/technical-seo/', 'service page sells fixes; this post explains redirects'),

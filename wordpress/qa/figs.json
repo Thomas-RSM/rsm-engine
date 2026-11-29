@@ -770,6 +770,33 @@
    ]
   ]
  },
+ "featured-snippets": {
+  "kind": "pairs",
+  "eyebrow": "Answer engines",
+  "title": "Four kinds of featured snippet",
+  "heads": [
+   "The search asks",
+   "Google shows"
+  ],
+  "items": [
+   [
+    "What is it?",
+    "A short paragraph"
+   ],
+   [
+    "How do I do it?",
+    "A numbered list"
+   ],
+   [
+    "Which one, or how much?",
+    "A table"
+   ],
+   [
+    "Show me how",
+    "A video, cued to the moment"
+   ]
+  ]
+ },
  "what-is-eeat": {
   "kind": "pillars",
   "eyebrow": "Guide",
