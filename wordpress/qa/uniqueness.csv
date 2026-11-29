@@ -173,8 +173,10 @@ page,closest other page,shared 8-word runs %
 /guides/,/services/,2.8
 /guides/what-is-eeat/,/guides/seo-keyword-research/,2.8
 /guides/how-to-choose-an-seo-company/,/commitments/,2.8
+/blog/people-also-ask/,/blog/featured-snippets/,2.7
 /problems/seo-cost/,/,2.6
 /book/,/,2.6
+/blog/featured-snippets/,/blog/people-also-ask/,2.6
 /problems/not-recommended-by-chatgpt/,/,2.2
 /cities/,/ask/,2.2
 /,/problems/,2.0
@@ -193,6 +195,7 @@ page,closest other page,shared 8-word runs %
 /dsouza-equation/how-search-works/,/ask/,1.2
 /privacy/,/terms/,1.2
 /terms/,/privacy/,1.1
+/blog/faq-schema/,/blog/featured-snippets/,1.1
 /results/,/ask/,1.0
 /blog/keyword-cannibalization/,/guides/how-long-does-seo-take/,1.0
 /dsouza-equation/standard/,/ask/,0.9

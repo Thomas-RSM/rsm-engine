@@ -797,6 +797,56 @@
    ]
   ]
  },
+ "people-also-ask": {
+  "kind": "timeline",
+  "eyebrow": "Answer engines",
+  "title": "From one search to a list of pages to write",
+  "items": [
+   [
+    "Search",
+    "Type your main service"
+   ],
+   [
+    "Open",
+    "Click each entry in the box"
+   ],
+   [
+    "Collect",
+    "Write down what appears"
+   ],
+   [
+    "Match",
+    "Give each one a page"
+   ]
+  ]
+ },
+ "faq-schema": {
+  "kind": "pairs",
+  "eyebrow": "Answer engines",
+  "title": "What the reader sees, and what the code says",
+  "heads": [
+   "On the page",
+   "In the markup"
+  ],
+  "items": [
+   [
+    "The list of questions",
+    "FAQPage"
+   ],
+   [
+    "One question",
+    "Question, with a name"
+   ],
+   [
+    "The reply beneath it",
+    "acceptedAnswer, with text"
+   ],
+   [
+    "All of them together",
+    "mainEntity"
+   ]
+  ]
+ },
  "what-is-eeat": {
   "kind": "pillars",
   "eyebrow": "Guide",

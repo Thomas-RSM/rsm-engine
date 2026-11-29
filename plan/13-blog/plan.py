@@ -47,7 +47,10 @@ R = [
  ('SEO basics', 'image-alt-text-seo', 'image alt text seo', 'does image alt text help seo', 'image alt text seo example', '/dsouza-equation/read/', '/dsouza-equation/read/ covers all on-page work; this post is image descriptions only'),
  ('SEO basics', 'does-blogging-help-seo', 'does blogging help seo', 'how often should i blog for seo', 'how long should a blog post be for seo', '/services/content-marketing/', 'service page sells writing; this post answers whether to blog at all'),
 ]
-LIVE = {'keyword-cannibalization'}  # posts already published and gated
+sys.path.insert(0, os.path.join(H, '../../wordpress'))
+from posts import POSTS
+LIVE = {d['key'] for d in POSTS}  # posts written; each is gated when published
+PK = {d['key']: d['kw'].split(';') for d in POSTS}
 def norm(s): return ' '.join(sorted(re.sub(r"[^a-z0-9 ]", ' ', s.lower().replace('e-e-a-t', 'eeat')).split()))
 live = {}
 for x in csv.DictReader(open(os.path.join(H, '../../wordpress/qa/site-records.csv'))):
@@ -63,5 +66,9 @@ for t, slug, p, s1, s2, up, why in R:
 with open(os.path.join(H, 'blog-map.csv'), 'w', newline='') as f:
     w = csv.writer(f); w.writerow(['#', 'Topic', 'URL', 'Primary keyword (this post only)', 'Supporting keyword 1', 'Supporting keyword 2', 'Links up to', 'Nearest live page, and why this post is different', 'Status'])
     for i, r in enumerate(R, 1): w.writerow([i, r[0], '/blog/%s/' % r[1], r[2], r[3], r[4], r[5], r[6], 'Live, gate passed' if r[1] in LIVE else 'Planned'])
+for t, slug, p_, s1, s2, up, why in R:
+    if slug in PK and [norm(x) for x in PK[slug]] != [norm(p_), norm(s1), norm(s2)]: bad.append((slug, 'post keywords differ from the plan', PK[slug]))
+for k in PK:
+    if k not in [r[1] for r in R]: bad.append((k, 'post is not in the plan', ''))
 print(len(R), 'posts ·', len(seen), 'keywords · clashes:', bad)
 sys.exit(1 if bad else 0)

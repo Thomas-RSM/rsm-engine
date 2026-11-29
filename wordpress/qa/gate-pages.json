@@ -328,6 +328,20 @@
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "answer;question;heading"
 },
+"/blog/people-also-ask/": {
+"kw": "people also ask;people also ask google;people also ask tool",
+"type": "pillar",
+"example": "dentist in chicago",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "question;box;answer"
+},
+"/blog/faq-schema/": {
+"kw": "faq schema;faq schema markup;faq schema example",
+"type": "pillar",
+"example": "hvac company in houston",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "markup;question;visible"
+},
 "/guides/": {
 "kw": "seo guide;seo for beginners;how to do seo",
 "type": "hub",
