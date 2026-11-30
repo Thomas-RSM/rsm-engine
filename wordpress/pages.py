@@ -2912,10 +2912,10 @@ def make(h):
             more=('SEO by industry: find your trade', '/industries/'), eid='trades'),
         sec('More cities', 'Which other cities do we cover?', ['Forty more, listed by region. If yours is not here, ask: we serve the whole country, and no city is turned away.'],
             table('Further cities we serve, by region', ('Region', 'Cities', 'Count'), [
-                ('Northeast', 'Philadelphia, Boston, Washington, Baltimore', '4'),
-                ('South', 'San Antonio, Austin, Jacksonville, Fort Worth, Charlotte, Nashville, Orlando, Tampa, Oklahoma City, El Paso, Memphis, Louisville, Raleigh, Virginia Beach, Tulsa, Frisco', '16'),
+                ('Northeast', ', '.join(_cl(n) for n in ['Philadelphia', 'Boston', 'Washington', 'Baltimore']), '4'),
+                ('South', ', '.join(_cl(n) for n in ['San Antonio', 'Austin', 'Jacksonville', 'Fort Worth', 'Charlotte', 'Nashville', 'Orlando', 'Tampa', 'Oklahoma City', 'El Paso', 'Memphis', 'Louisville', 'Raleigh', 'Virginia Beach', 'Tulsa', 'Frisco']), '16'),
                 ('Midwest', 'Columbus, Indianapolis, Detroit, Minneapolis, Milwaukee, Kansas City, Omaha', '7'),
-                ('West', 'San Diego, San Jose, San Francisco, Seattle, Las Vegas, Portland, Albuquerque, Tucson, Sacramento, Mesa, Colorado Springs, Long Beach, Oakland', '13'),
+                ('West', ', '.join(_cl(n) for n in ['San Diego', 'San Jose', 'San Francisco', 'Seattle', 'Las Vegas', 'Portland', 'Albuquerque', 'Tucson', 'Sacramento', 'Mesa', 'Colorado Springs', 'Long Beach', 'Oakland']), '13'),
             ]), more=('SEO by industry: find your trade', '/industries/'), eid='more'),
         sec('Near me', 'Do I need an SEO agency near me?', ['Not for the work. Search work is done online, and an SEO agency near me is no better placed to do it than one elsewhere.', 'Two things do matter: that the firm knows your local market, and that it does not also work for your competitor down the road.'],
             more=('How to choose an SEO company, and what to ask', '/guides/how-to-choose-an-seo-company/'), eid='near'),
@@ -3148,6 +3148,7 @@ def make(h):
     RELATED = {k: [_T[(i + j) % len(_T)] for j in (1, 2, 3)] for i, (k, n) in enumerate(_T)}   # each trade links to the next three, so every trade page is linked from three others
     _C10 = [('new-york', 'New York'), ('los-angeles', 'Los Angeles'), ('chicago', 'Chicago'), ('houston', 'Houston'), ('dallas', 'Dallas'), ('miami', 'Miami'), ('atlanta', 'Atlanta'), ('phoenix', 'Phoenix'), ('denver', 'Denver'), ('fresno', 'Fresno')]
     CITYLINKS = {'plumbers': _C10, 'hvac': _C10, 'electricians': _C10, 'roofers': _C10, 'dentists': _C10, 'law-firms': _C10, 'contractors': _C10, 'landscapers': _C10, 'auto-repair': _C10, 'medical-clinics': _C10, 'accountants': _C10, 'realtors': _C10}   # trades whose city pages exist
+    TRD = {}     # trade key -> the trade page's data, used by city pages that have no trade-in-city pages yet
     def trade(d):
         """One trade page: how its customers search, what is hard, what we do, what proof counts, how assistants answer, a check, FAQs."""
         nm = d['name']; crumbs = [('Home', '/'), ('Industries', '/industries/'), (nm, '')]
@@ -3169,6 +3170,7 @@ def make(h):
         ]
         body = [x for x in body if x]; P.append(page(d['key'], d['path'], d['title'], d['desc'], body, parent='industries', kind='service', label=d['title'].split(' | ')[0], pub=d.get('date')))
         GATE[d['path']] = {'kw': d['kw'], 'type': 'service', 'example': d['example'], 'original': '413;v1.0, Nov 23, 2026', 'trade': d['trade']}
+        TRD[d['key']] = d
 
     trade(dict(key='plumbers', path='/industries/plumbers/', name='Plumbers', title='SEO for Plumbers | Relevant Search Media',
         desc='SEO for plumbers starts with the emergency call. Be the plumber Google, Maps and AI assistants name when a pipe bursts in your city.',
@@ -9750,6 +9752,8 @@ def make(h):
     # ------------------------------------------------------------------ /cities/<city>/
     # Plan and keyword map: plan/14-landing/. One page per city, for any business there choosing an SEO company.
     # Its trade table is drawn from the twelve trade pages for the same city, so the page is the hub that joins them.
+    def _boil(w):   # mark a widget as standing navigation, the same on every page that carries it
+        w['settings']['_css_classes'] = (w['settings'].get('_css_classes', '') + ' rs-boiler').strip(); return w
     def citypage(d):
         slug, city = d['slug'], d['city']; key = 'city-' + slug; path = '/cities/%s/' % slug
         crumbs = [('Home', '/'), ('Cities', '/cities/'), (city, '')]
@@ -9758,6 +9762,9 @@ def make(h):
             if cs != slug: continue
             q = re.search(r'“([^”]+)”', t['searches'][1][1]).group(1)
             rows.append((t['trade_name'], '“%s”' % q, '<a href="/industries/%s/%s/">%s in %s</a>' % (tk, slug, t['lead_label'], city)))
+        general = not rows
+        if general:   # no trade-in-city pages for this city yet: list every trade page, with a search its customers make everywhere
+            rows = [(t['name'], '“%s”' % re.search(r'“([^”]+)”', t['searches'][0][1]).group(1), '<a href="%s">%s</a>' % (t['path'], t['title'].split(' | ')[0])) for t in TRD.values()]
         others = [B('SEO company in %s' % n, '/cities/%s/' % s_, 'rsm-btn rsm-btn-ghost') for s_, n in d['near'] if any(c['slug'] == s_ for c in CITY_PAGES)]
         body = [
             hero(crumbs, 'Cities · ' + city, d['h1'], d['answer'], d['subline'], ctas=(('Book a discovery call', '/book/'), ('Check if your trade is open in your city', '/open-board/'))),
@@ -9765,7 +9772,7 @@ def make(h):
                 figure(key, {'kind': 'pairs', 'eyebrow': 'Cities · ' + city, 'title': d['fig_title'], 'heads': ['The owner wants', 'So they type'], 'items': [[x[0], x[1].split('”')[0].strip('“')] for x in d['searches']]}, d['fig_alt'], d['fig_cap']),
                 more=('What your customers search for, by trade and city', '/searches/'), eid='search'),
             sec('The market', d['market_h2'], d['market_p'], more=('Local SEO services', '/services/local-seo/'), eid='market'),
-            sec('By trade', d['trades_h2'], d['trades_p'], table(d['trades_caption'], ('Trade', 'A search Google suggests here', 'The page for it'), rows), more=('SEO by industry: every trade we cover', '/industries/'), eid='trades'),
+            sec('By trade', d['trades_h2'], d['trades_p'], _boil(table(d['trades_caption'], ('Trade', 'A search its customers make', 'The page for it'), rows)) if general else table(d['trades_caption'], ('Trade', 'A search Google suggests here', 'The page for it'), rows), more=('SEO by industry: every trade we cover', '/industries/'), eid='trades'),
             sec('What is included', d['work_h2'], d['work_p'], more=('SEO services', '/services/seo/'), eid='work'),
             sec('From a distance', d['remote_h2'], d['remote_p'][:1], C([T('<p>%s</p>' % x, mb=0) for x in d['remote_p'][1:]], 'rs-boiler', margin=box(0, 0, 0, 0), width={'unit': 'px', 'size': 800, 'sizes': []}), more=('How the equation came about', '/about/'), eid='remote'),   # the second paragraph is the standing statement of where the team works
             sec('Choosing', d['choose_h2'], d['choose_p'], steps(d['checks']), T('<p>%s</p>' % d['example_p'], 'small rs-note', mt=22, mb=18), B('How to choose an SEO company', '/guides/how-to-choose-an-seo-company/', 'rs-more', mb=0), eid='choose'),

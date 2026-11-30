@@ -33,7 +33,7 @@ for d in TRADES2:
     for x in d['trade'].split(';'):
         if x not in low: e.append('trade word missing: ' + x)
     if len(d['fig_alt'].split()) > 20: e.append('alt over 20 words')
-    for b in re.findall(r'\b(best|leading|top-rated|number one|guarantee\w*|cheap\w*|largest|biggest|unlock\w*)\b', low): e.append('word to avoid: ' + b)
+    for b in re.findall(r'\b(best|leading|top-rated|number one|guarantee\w*|cheap\w*|largest|biggest|unlock\w*|elevat\w*|game-changer|cutting-edge|seamless\w*|best-in-class|world-class)\b', low): e.append('word to avoid: ' + b)
     c = collections.Counter(re.findall(r"[a-z0-9]+", low)); tot = sum(c.values()) + 450
     for k, v in c.most_common(12):
         if len(k) > 3 and v / tot > 0.026: e.append('word share high: %s %d of %d' % (k, v, tot))

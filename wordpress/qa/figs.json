@@ -1238,6 +1238,497 @@
   ],
   "base": "A wrong answer here can do real harm"
  },
+ "author-bio-seo": {
+  "kind": "timeline",
+  "eyebrow": "Trust",
+  "title": "Four parts of a useful author bio",
+  "items": [
+   [
+    "Name",
+    "A real person, in full"
+   ],
+   [
+    "Standing",
+    "Role, license, years"
+   ],
+   [
+    "Relevance",
+    "Why they know this subject"
+   ],
+   [
+    "Link",
+    "To a fuller profile page"
+   ]
+  ]
+ },
+ "about-us-page-seo": {
+  "kind": "pillars",
+  "eyebrow": "Trust",
+  "title": "What an About page has to establish",
+  "items": [
+   [
+    "Who",
+    "Owners and staff, by name"
+   ],
+   [
+    "Where",
+    "Address or area served"
+   ],
+   [
+    "Since when",
+    "Founding year and history"
+   ]
+  ],
+  "base": "Details that match every other listing"
+ },
+ "quality-rater-guidelines": {
+  "kind": "pairs",
+  "eyebrow": "Trust",
+  "title": "Two questions raters answer about a page",
+  "heads": [
+   "The rating",
+   "What it asks"
+  ],
+  "items": [
+   [
+    "Page Quality",
+    "How well does the page achieve its purpose?"
+   ],
+   [
+    "Needs Met",
+    "Did the result satisfy this search?"
+   ],
+   [
+    "Lowest to Highest",
+    "The Page Quality scale"
+   ],
+   [
+    "Fails to Fully Meets",
+    "The Needs Met scale"
+   ]
+  ]
+ },
+ "helpful-content-update": {
+  "kind": "timeline",
+  "eyebrow": "Trust",
+  "title": "From a named update to part of the core",
+  "items": [
+   [
+    "August 2022",
+    "Helpful content update launches"
+   ],
+   [
+    "September 2023",
+    "A large update hits many sites"
+   ],
+   [
+    "March 2024",
+    "Folded into core ranking systems"
+   ],
+   [
+    "Today",
+    "No separate update, same test"
+   ]
+  ]
+ },
+ "how-to-get-more-google-reviews": {
+  "kind": "timeline",
+  "eyebrow": "Trust",
+  "title": "The asking habit, step by step",
+  "items": [
+   [
+    "Finish",
+    "The job is done and the customer is pleased"
+   ],
+   [
+    "Ask",
+    "In person, by name"
+   ],
+   [
+    "Send",
+    "The review link, the same day"
+   ],
+   [
+    "Reply",
+    "Thank them publicly"
+   ]
+  ]
+ },
+ "how-to-respond-to-negative-reviews": {
+  "kind": "timeline",
+  "eyebrow": "Trust",
+  "title": "A reply in four sentences",
+  "items": [
+   [
+    "Thank",
+    "For taking the time"
+   ],
+   [
+    "Acknowledge",
+    "What went wrong, plainly"
+   ],
+   [
+    "Act",
+    "What you have done or will do"
+   ],
+   [
+    "Invite",
+    "A name and number to call"
+   ]
+  ]
+ },
+ "nap-consistency": {
+  "kind": "pairs",
+  "eyebrow": "Trust",
+  "title": "What matters, and what does not",
+  "heads": [
+   "The difference",
+   "Does it matter?"
+  ],
+  "items": [
+   [
+    "An old phone number on one listing",
+    "Yes. Fix it"
+   ],
+   [
+    "Two versions of the business name",
+    "Yes. Choose one"
+   ],
+   [
+    "A previous address still online",
+    "Yes. Update or remove"
+   ],
+   [
+    "“St” on one site, “Street” on another",
+    "No. Engines cope"
+   ]
+  ]
+ },
+ "local-citations": {
+  "kind": "pillars",
+  "eyebrow": "Trust",
+  "title": "Three tiers of listing, in order of weight",
+  "items": [
+   [
+    "Core platforms",
+    "Google, Apple, Bing, Yelp, Facebook"
+   ],
+   [
+    "Trade and local",
+    "Industry bodies, chambers, licensing lists"
+   ],
+   [
+    "General directories",
+    "The long tail of listing sites"
+   ]
+  ],
+  "base": "One exact name, address and phone on all of them"
+ },
+ "google-business-profile-categories": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "A general category and a specific one",
+  "heads": [
+   "Too general",
+   "Specific and true"
+  ],
+  "items": [
+   [
+    "Contractor",
+    "Roofing contractor"
+   ],
+   [
+    "Doctor",
+    "Pediatrician"
+   ],
+   [
+    "Lawyer",
+    "Personal injury attorney"
+   ],
+   [
+    "Auto repair shop",
+    "Transmission shop"
+   ]
+  ]
+ },
+ "duplicate-content-seo": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "Four kinds of duplication and the remedy for each",
+  "heads": [
+   "What is duplicated",
+   "The remedy"
+  ],
+  "items": [
+   [
+    "One page at several addresses",
+    "A canonical tag or a redirect"
+   ],
+   [
+    "City pages with the name swapped",
+    "Rewrite with real local facts"
+   ],
+   [
+    "Maker’s text on product pages",
+    "Write your own description"
+   ],
+   [
+    "Your text copied by another site",
+    "Usually nothing. Report if it outranks you"
+   ]
+  ]
+ },
+ "301-redirect-seo": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "Where an old address should point",
+  "heads": [
+   "The old page",
+   "Redirect it to"
+  ],
+  "items": [
+   [
+    "Moved to a new address",
+    "The new address, exactly"
+   ],
+   [
+    "Merged into another page",
+    "The page it was merged into"
+   ],
+   [
+    "Service no longer offered",
+    "The nearest related service"
+   ],
+   [
+    "Nothing related exists",
+    "Leave it gone. Do not send it home"
+   ]
+  ]
+ },
+ "canonical-tags": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "Several addresses, one canonical",
+  "heads": [
+   "An address Google may find",
+   "What its tag should name"
+  ],
+  "items": [
+   [
+    "/shoes?color=red",
+    "/shoes"
+   ],
+   [
+    "/shoes?sort=price",
+    "/shoes"
+   ],
+   [
+    "/shoes/?utm_source=mail",
+    "/shoes"
+   ],
+   [
+    "/shoes",
+    "/shoes (itself)"
+   ]
+  ]
+ },
+ "internal-linking-seo": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "Link text that tells, and link text that does not",
+  "heads": [
+   "Vague",
+   "Descriptive"
+  ],
+  "items": [
+   [
+    "Click here",
+    "Water heater repair"
+   ],
+   [
+    "Read more",
+    "What a repipe costs"
+   ],
+   [
+    "Our services",
+    "Emergency plumbing in Coral Gables"
+   ],
+   [
+    "This page",
+    "How we price a job"
+   ]
+  ]
+ },
+ "title-tag-length": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "The same title, cut and uncut",
+  "heads": [
+   "Too long: the point is lost",
+   "Short: the point comes first"
+  ],
+  "items": [
+   [
+    "Welcome to the Home Page of [Business Name] Plumbing and Heating…",
+    "Emergency Plumber in Tampa | [Business name]"
+   ],
+   [
+    "Our Wide Range of Professional Dental Services for the Whole…",
+    "Family Dentist in Mesa | Open Saturdays"
+   ],
+   [
+    "Everything You Need to Know About the Cost of Replacing a…",
+    "Roof Replacement Cost: What Changes the Price"
+   ]
+  ]
+ },
+ "meta-description-length": {
+  "kind": "timeline",
+  "eyebrow": "SEO basics",
+  "title": "What to fit into two lines",
+  "items": [
+   [
+    "First",
+    "The answer or the offer"
+   ],
+   [
+    "Then",
+    "One detail that sets you apart"
+   ],
+   [
+    "Then",
+    "What to do next"
+   ],
+   [
+    "Length",
+    "About 150 characters"
+   ]
+  ]
+ },
+ "core-web-vitals": {
+  "kind": "pillars",
+  "eyebrow": "SEO basics",
+  "title": "Three measures of how a page feels",
+  "items": [
+   [
+    "Loading",
+    "Main content appears within 2.5 seconds"
+   ],
+   [
+    "Responding",
+    "A tap is answered within 200 milliseconds"
+   ],
+   [
+    "Stability",
+    "The layout does not jump about"
+   ]
+  ],
+  "base": "Measured on real visitors, mostly on phones"
+ },
+ "seo-vs-google-ads": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "Rented attention and built attention",
+  "heads": [
+   "Google Ads",
+   "SEO"
+  ],
+  "items": [
+   [
+    "Starts within days",
+    "Takes months to build"
+   ],
+   [
+    "Stops when you stop paying",
+    "Continues after the work is done"
+   ],
+   [
+    "Pay for every click",
+    "No charge per click"
+   ],
+   [
+    "Labelled “Sponsored”",
+    "Shown as an ordinary result"
+   ]
+  ]
+ },
+ "submit-sitemap-to-google": {
+  "kind": "timeline",
+  "eyebrow": "SEO basics",
+  "title": "Submitting a sitemap, start to finish",
+  "items": [
+   [
+    "Find",
+    "Your sitemap’s address"
+   ],
+   [
+    "Verify",
+    "Your site in Search Console"
+   ],
+   [
+    "Submit",
+    "Paste the address and send"
+   ],
+   [
+    "Check",
+    "Status reads “Success”"
+   ]
+  ]
+ },
+ "image-alt-text-seo": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "Alt text that describes, and alt text that does not",
+  "heads": [
+   "Unhelpful",
+   "Describes the picture"
+  ],
+  "items": [
+   [
+    "IMG_4471.jpg",
+    "New tile roof on a two-story home in Coral Gables"
+   ],
+   [
+    "roofer roofing roof repair miami",
+    "Roofer replacing storm-damaged shingles"
+   ],
+   [
+    "image",
+    "Before and after of a repainted kitchen"
+   ],
+   [
+    "(left empty on a photo)",
+    "Technician fitting a tankless water heater"
+   ]
+  ]
+ },
+ "does-blogging-help-seo": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "A post that helps, and a post that does not",
+  "heads": [
+   "Does not help",
+   "Helps"
+  ],
+  "items": [
+   [
+    "Written to fill a weekly slot",
+    "Written to answer a real search"
+   ],
+   [
+    "Repeats a page you already have",
+    "Covers what no other page covers"
+   ],
+   [
+    "Could be on any company’s site",
+    "Uses what only you know"
+   ],
+   [
+    "Links nowhere",
+    "Links to the service it supports"
+   ]
+  ]
+ },
  "what-is-eeat": {
   "kind": "pillars",
   "eyebrow": "Guide",

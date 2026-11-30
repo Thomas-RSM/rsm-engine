@@ -26,7 +26,7 @@ for d in CITY_PAGES:
     if d['example'] not in low: e.append('example missing')
     for x in d['trade'].split(';'):
         if x not in low: e.append('trade word missing: ' + x)
-    for b in re.findall(r'\b(best|leading|top-rated|number one|guarantee\w*|cheap\w*|largest|biggest)\b', low): e.append('word to avoid: ' + b)
+    for b in re.findall(r'\b(best|leading|top-rated|number one|guarantee\w*|cheap\w*|largest|biggest|unlock\w*|elevat\w*|game-changer|cutting-edge|seamless\w*|best-in-class|world-class)\b', low): e.append('word to avoid: ' + b)
     c = collections.Counter(re.findall(r"[a-z0-9]+", low)); tot = sum(c.values()) + 450   # the page also carries about 450 standing words
     for k in [d['city'].lower().split()[-1], 'seo', 'search']:
         if c[k] / tot > 0.026: e.append('word share high: %s %d of %d' % (k, c[k], tot))

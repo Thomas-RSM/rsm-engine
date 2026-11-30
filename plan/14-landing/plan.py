@@ -1,4 +1,4 @@
-"""Landing page plan: 10 city pages and 10 new trade pages. Run to write landing-map.csv and check every keyword against the live site and the blog plan."""
+"""Landing page plan: 20 city pages and 10 new trade pages. Run to write landing-map.csv and check every keyword against the live site and the blog plan."""
 import csv, re, os, sys
 H = os.path.dirname(os.path.abspath(__file__))
 C = [  # slug, city, lead, support 1, support 2  (all from Google Suggest, evidence/google-suggest-landing-2026-11-29.json; company names in the suggestions are never used)
@@ -12,6 +12,17 @@ C = [  # slug, city, lead, support 1, support 2  (all from Google Suggest, evide
  ('phoenix', 'Phoenix', 'seo company in phoenix', 'seo services phoenix az', 'local seo services phoenix'),
  ('denver', 'Denver', 'seo company in denver', 'denver seo agency', 'seo services denver'),
  ('fresno', 'Fresno', 'seo company in fresno', 'fresno seo agency', 'seo services fresno'),
+ # second set, Nov 30, 2026 (evidence/google-suggest-cities2-2026-11-30.json)
+ ('philadelphia', 'Philadelphia', 'seo company in philadelphia', 'philadelphia seo services', 'philadelphia seo agency'),
+ ('san-diego', 'San Diego', 'seo company in san diego', 'seo services san diego', 'local seo agency san diego'),
+ ('san-antonio', 'San Antonio', 'seo company in san antonio', 'seo services san antonio', 'seo agency san antonio'),
+ ('austin', 'Austin', 'seo company in austin', 'seo services austin', 'austin seo agency'),
+ ('seattle', 'Seattle', 'seo company in seattle', 'seo services seattle', 'seattle seo agency'),
+ ('boston', 'Boston', 'seo company in boston', 'boston seo agency', 'boston seo expert'),
+ ('las-vegas', 'Las Vegas', 'seo company in las vegas', 'seo agency las vegas', 'las vegas seo services'),
+ ('tampa', 'Tampa', 'seo company in tampa', 'seo services tampa fl', 'tampa seo agency'),
+ ('charlotte', 'Charlotte', 'seo company in charlotte', 'seo services charlotte nc', 'charlotte seo agency'),
+ ('nashville', 'Nashville', 'seo company in nashville', 'seo services nashville', 'nashville seo agency'),
 ]
 T = [  # slug, lead, support 1, support 2
  ('chiropractors', 'chiropractor seo', 'seo for chiropractors', 'chiropractic seo'),

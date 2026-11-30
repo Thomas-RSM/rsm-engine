@@ -454,6 +454,146 @@
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "harm;raters;qualifications"
 },
+"/blog/author-bio-seo/": {
+"kw": "author bio seo;author bio examples;how to write an author bio",
+"type": "pillar",
+"example": "electrician in chicago",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "byline;license;profile"
+},
+"/blog/about-us-page-seo/": {
+"kw": "about us page seo;about us page examples;what to put on an about us page",
+"type": "pillar",
+"example": "contractor in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "founder;address;year"
+},
+"/blog/quality-rater-guidelines/": {
+"kw": "quality rater guidelines;search quality rater guidelines;google quality rater guidelines",
+"type": "pillar",
+"example": "dentist in atlanta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "raters;purpose;reputation"
+},
+"/blog/helpful-content-update/": {
+"kw": "helpful content update;helpful content system;google helpful content",
+"type": "pillar",
+"example": "hvac company in dallas",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "schedule;core;experience"
+},
+"/blog/how-to-get-more-google-reviews/": {
+"kw": "how to get more google reviews;how to get more google reviews for my business;how to get more google reviews from customers",
+"type": "pillar",
+"example": "plumber in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "ask;link;incentive"
+},
+"/blog/how-to-respond-to-negative-reviews/": {
+"kw": "how to respond to negative reviews;how to respond to negative reviews on google;negative review response examples",
+"type": "pillar",
+"example": "auto repair shop in dallas",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "reply;acknowledge;flag"
+},
+"/blog/nap-consistency/": {
+"kw": "nap consistency;nap consistency meaning;nap consistency seo",
+"type": "pillar",
+"example": "dentist in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "name;address;phone"
+},
+"/blog/local-citations/": {
+"kw": "local citations;local citations meaning;local citations list",
+"type": "pillar",
+"example": "landscaper in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "directory;listing;claim"
+},
+"/blog/google-business-profile-categories/": {
+"kw": "google business profile categories;google business profile categories list;google business profile category options",
+"type": "pillar",
+"example": "roofer in atlanta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "primary;additional;specific"
+},
+"/blog/duplicate-content-seo/": {
+"kw": "duplicate content seo;does duplicate content hurt seo;duplicate content issue in seo",
+"type": "pillar",
+"example": "plumber in chicago",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "copies;version;rewritten"
+},
+"/blog/301-redirect-seo/": {
+"kw": "301 redirect seo;301 vs 302 redirect seo;does 301 redirect affect seo",
+"type": "pillar",
+"example": "law firm in houston",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "permanent;address;chain"
+},
+"/blog/canonical-tags/": {
+"kw": "canonical tags;canonical tags seo;canonical tag example",
+"type": "pillar",
+"example": "online store in los angeles",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "duplicate;version;hint"
+},
+"/blog/internal-linking-seo/": {
+"kw": "internal linking seo;internal linking seo strategy;internal links seo example",
+"type": "pillar",
+"example": "plumber in atlanta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "wording;orphan;hub"
+},
+"/blog/title-tag-length/": {
+"kw": "title tag length;ideal title tag length;title tag length seo",
+"type": "pillar",
+"example": "dentist in dallas",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "characters;width;ellipsis"
+},
+"/blog/meta-description-length/": {
+"kw": "meta description length;meta description length for seo;meta description length limit",
+"type": "pillar",
+"example": "hvac company in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "snippet;characters;clicks"
+},
+"/blog/core-web-vitals/": {
+"kw": "core web vitals;core web vitals metrics;core web vitals seo",
+"type": "pillar",
+"example": "restaurant in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "loads;respond;layout"
+},
+"/blog/seo-vs-google-ads/": {
+"kw": "seo vs google ads;seo vs ppc;seo vs ppc for small business",
+"type": "pillar",
+"example": "roofer in houston",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "clicks;budget;sponsored"
+},
+"/blog/submit-sitemap-to-google/": {
+"kw": "submit sitemap to google;submit sitemap to google search console;add sitemap to google search console",
+"type": "pillar",
+"example": "contractor in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "file;address;status"
+},
+"/blog/image-alt-text-seo/": {
+"kw": "image alt text seo;does image alt text help seo;image alt text seo example",
+"type": "pillar",
+"example": "roofer in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "describe;screen reader;photograph"
+},
+"/blog/does-blogging-help-seo/": {
+"kw": "does blogging help seo;how often should i blog for seo;how long should a blog post be for seo",
+"type": "pillar",
+"example": "accountant in atlanta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "post;schedule;search"
+},
 "/guides/": {
 "kw": "seo guide;seo for beginners;how to do seo",
 "type": "hub",
