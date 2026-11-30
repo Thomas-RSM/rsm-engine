@@ -1569,8 +1569,8 @@
   ],
   "items": [
    [
-    "Welcome to the Home Page of [Business Name] Plumbing and Heating…",
-    "Emergency Plumber in Tampa | [Business name]"
+    "Welcome to the Home Page of Your Company Plumbing and Heating…",
+    "Emergency Plumber in Tampa | Your Company"
    ],
    [
     "Our Wide Range of Professional Dental Services for the Whole…",
@@ -6688,6 +6688,272 @@
    [
     "Reversed wording",
     "seo services fresno"
+   ]
+  ]
+ },
+ "city-philadelphia": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Philadelphia",
+  "title": "What owners in the region ask Google for",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A firm",
+    "philadelphia seo company"
+   ],
+   [
+    "The work",
+    "philadelphia seo services"
+   ],
+   [
+    "A team",
+    "philadelphia seo agency"
+   ]
+  ]
+ },
+ "city-san-diego": {
+  "kind": "pairs",
+  "eyebrow": "Cities · San Diego",
+  "title": "What county owners want from search",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company",
+    "san diego seo company"
+   ],
+   [
+    "The service",
+    "seo services san diego"
+   ],
+   [
+    "Local reach",
+    "local seo services san diego"
+   ],
+   [
+    "A local agency",
+    "local seo agency san diego"
+   ]
+  ]
+ },
+ "city-san-antonio": {
+  "kind": "pairs",
+  "eyebrow": "Cities · San Antonio",
+  "title": "How Bexar County owners ask for help",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company",
+    "seo company san antonio"
+   ],
+   [
+    "The service",
+    "seo services san antonio"
+   ],
+   [
+    "A lower cost",
+    "affordable seo company in san antonio"
+   ],
+   [
+    "An agency",
+    "seo agency san antonio"
+   ]
+  ]
+ },
+ "city-austin": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Austin",
+  "title": "What Central Texas owners type",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company",
+    "seo company in austin texas"
+   ],
+   [
+    "The service",
+    "seo services austin"
+   ],
+   [
+    "Local reach",
+    "local seo services austin"
+   ],
+   [
+    "An agency",
+    "austin seo agency"
+   ]
+  ]
+ },
+ "city-seattle": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Seattle",
+  "title": "How Puget Sound owners ask for help",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company",
+    "seattle seo company"
+   ],
+   [
+    "The service",
+    "seo services seattle"
+   ],
+   [
+    "An agency",
+    "seattle seo agency"
+   ],
+   [
+    "Broader marketing",
+    "seattle seo marketing"
+   ]
+  ]
+ },
+ "city-boston": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Boston",
+  "title": "What Greater Boston owners ask for",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company",
+    "boston seo company"
+   ],
+   [
+    "An agency",
+    "boston seo agency"
+   ],
+   [
+    "One expert",
+    "boston seo expert"
+   ],
+   [
+    "A number to call",
+    "boston seo company phone number"
+   ]
+  ]
+ },
+ "city-las-vegas": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Las Vegas",
+  "title": "How Clark County owners ask for help",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company",
+    "seo company las vegas"
+   ],
+   [
+    "An agency",
+    "seo agency las vegas"
+   ],
+   [
+    "The service",
+    "las vegas seo services"
+   ],
+   [
+    "An adviser",
+    "las vegas seo consultant"
+   ]
+  ]
+ },
+ "city-tampa": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Tampa",
+  "title": "What bay area owners ask Google for",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The service, with state",
+    "seo services tampa fl"
+   ],
+   [
+    "A company",
+    "tampa seo company"
+   ],
+   [
+    "An agency",
+    "tampa seo agency"
+   ],
+   [
+    "The long form",
+    "search engine optimization company tampa"
+   ]
+  ]
+ },
+ "city-charlotte": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Charlotte",
+  "title": "What Piedmont owners ask Google for",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company, with state",
+    "seo company charlotte nc"
+   ],
+   [
+    "The service",
+    "seo services charlotte nc"
+   ],
+   [
+    "An agency",
+    "charlotte seo agency"
+   ],
+   [
+    "A professional",
+    "charlotte seo pro"
+   ]
+  ]
+ },
+ "city-nashville": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Nashville",
+  "title": "What Middle Tennessee owners type",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "An agency",
+    "nashville seo agency"
+   ],
+   [
+    "A company",
+    "nashville seo company"
+   ],
+   [
+    "The service",
+    "seo services nashville"
+   ],
+   [
+    "Search and site together",
+    "nashville seo and web design company"
    ]
   ]
  }

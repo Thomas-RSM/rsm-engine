@@ -2896,6 +2896,8 @@ def make(h):
     from cities import CITY_PAGES
     _built = {c['city']: c['slug'] for c in CITY_PAGES}
     def _cl(n): return '<a href="/cities/%s/">%s</a>' % (_built[n], n) if n in _built else n   # a city name links to its page once that page exists
+    _states = {c['city']: c['slug'] for c in CITY_PAGES if c.get('rows')}
+    def _sl(n): return '<a href="/cities/%s/">%s</a>' % (_states[n], n) if n in _states else n   # a state name links to its page once that page exists
     ident('cities', '/cities/', 'SEO Company Near Me: Cities We Serve | Relevant Search Media',
         'Looking for an SEO company near me? We work for businesses across the United States, one per trade in each city. Find your city here.', [
         hero([('Home', '/'), ('Cities', '')], 'Cities', 'An SEO company near me? The cities we serve',
@@ -2903,8 +2905,8 @@ def make(h):
              'We work for businesses across the United States, one per trade in each city. Find yours.', ctas=(('Book a discovery call', '/book/'), ('Check if your trade is open in your city', '/open-board/'))),
         sec('First cities', 'Want an SEO company near me: which cities come first?', ['Ten cities where our search maps are most complete. A business in any of them can start at once.'],
             table('The first ten cities we serve', ('City', 'State', 'Region'), [
-                (_cl('New York'), 'New York', 'Northeast'), (_cl('Los Angeles'), 'California', 'West'), (_cl('Chicago'), 'Illinois', 'Midwest'), (_cl('Houston'), 'Texas', 'South'), (_cl('Dallas'), 'Texas', 'South'),
-                (_cl('Miami'), 'Florida', 'South'), (_cl('Atlanta'), 'Georgia', 'South'), (_cl('Phoenix'), 'Arizona', 'West'), (_cl('Denver'), 'Colorado', 'West'), (_cl('Fresno'), 'California', 'West'),
+                (_cl('New York'), _sl('New York'), 'Northeast'), (_cl('Los Angeles'), _sl('California'), 'West'), (_cl('Chicago'), _sl('Illinois'), 'Midwest'), (_cl('Houston'), _sl('Texas'), 'South'), (_cl('Dallas'), _sl('Texas'), 'South'),
+                (_cl('Miami'), _sl('Florida'), 'South'), (_cl('Atlanta'), _sl('Georgia'), 'South'), (_cl('Phoenix'), _sl('Arizona'), 'West'), (_cl('Denver'), _sl('Colorado'), 'West'), (_cl('Fresno'), _sl('California'), 'West'),
             ]), more=('Check if your trade is open in your city', '/open-board/'), eid='first'),
         sec('By trade', 'Is there a page for my trade in my city?', ['For twelve trades in each of the first ten cities, yes. Each page shows what customers there search and how a business in that trade gets found.'],
             C([T('<p><b>%s:</b> %s</p>' % (cn, ' · '.join('<a href="/industries/%s/%s/">%s</a>' % (tk, cs, tl) for tk, tl in (('plumbers', 'Plumbers'), ('hvac', 'HVAC'), ('electricians', 'Electricians'), ('roofers', 'Roofers'), ('contractors', 'Contractors'), ('landscapers', 'Landscapers'), ('auto-repair', 'Auto repair'), ('dentists', 'Dentists'), ('medical-clinics', 'Medical clinics'), ('law-firms', 'Law firms'), ('accountants', 'Accountants'), ('realtors', 'Real estate')))), 'small', mb=10)
@@ -9762,6 +9764,8 @@ def make(h):
             if cs != slug: continue
             q = re.search(r'“([^”]+)”', t['searches'][1][1]).group(1)
             rows.append((t['trade_name'], '“%s”' % q, '<a href="/industries/%s/%s/">%s in %s</a>' % (tk, slug, t['lead_label'], city)))
+        state = bool(d.get('rows'))   # a state page lists its cities in place of trades
+        if state: rows = [(_cl(n), why, ('<a href="/cities/%s/">SEO company in %s</a>' % (_built[n], n)) if n in _built else 'Covered on the discovery call') for n, why in d['rows']]
         general = not rows
         if general:   # no trade-in-city pages for this city yet: list every trade page, with a search its customers make everywhere
             rows = [(t['name'], '“%s”' % re.search(r'“([^”]+)”', t['searches'][0][1]).group(1), '<a href="%s">%s</a>' % (t['path'], t['title'].split(' | ')[0])) for t in TRD.values()]
@@ -9772,7 +9776,8 @@ def make(h):
                 figure(key, {'kind': 'pairs', 'eyebrow': 'Cities · ' + city, 'title': d['fig_title'], 'heads': ['The owner wants', 'So they type'], 'items': [[x[0], x[1].split('”')[0].strip('“')] for x in d['searches']]}, d['fig_alt'], d['fig_cap']),
                 more=('What your customers search for, by trade and city', '/searches/'), eid='search'),
             sec('The market', d['market_h2'], d['market_p'], more=('Local SEO services', '/services/local-seo/'), eid='market'),
-            sec('By trade', d['trades_h2'], d['trades_p'], _boil(table(d['trades_caption'], ('Trade', 'A search its customers make', 'The page for it'), rows)) if general else table(d['trades_caption'], ('Trade', 'A search Google suggests here', 'The page for it'), rows), more=('SEO by industry: every trade we cover', '/industries/'), eid='trades'),
+            (sec('By city', d['trades_h2'], d['trades_p'], table(d['trades_caption'], ('City', 'What shapes search there', 'The page for it'), rows), more=('SEO by industry: every trade we cover', '/industries/'), eid='trades') if state else
+             sec('By trade', d['trades_h2'], d['trades_p'], _boil(table(d['trades_caption'], ('Trade', 'A search its customers make', 'The page for it'), rows)) if general else table(d['trades_caption'], ('Trade', 'A search Google suggests here', 'The page for it'), rows), more=('SEO by industry: every trade we cover', '/industries/'), eid='trades')),
             sec('What is included', d['work_h2'], d['work_p'], more=('SEO services', '/services/seo/'), eid='work'),
             sec('From a distance', d['remote_h2'], d['remote_p'][:1], C([T('<p>%s</p>' % x, mb=0) for x in d['remote_p'][1:]], 'rs-boiler', margin=box(0, 0, 0, 0), width={'unit': 'px', 'size': 800, 'sizes': []}), more=('How the equation came about', '/about/'), eid='remote'),   # the second paragraph is the standing statement of where the team works
             sec('Choosing', d['choose_h2'], d['choose_p'], steps(d['checks']), T('<p>%s</p>' % d['example_p'], 'small rs-note', mt=22, mb=18), B('How to choose an SEO company', '/guides/how-to-choose-an-seo-company/', 'rs-more', mb=0), eid='choose'),

@@ -1811,5 +1811,75 @@
 "example": "hvac company in clovis",
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "valley;clovis;towns"
+},
+"/cities/philadelphia/": {
+"kw": "seo company in philadelphia;philadelphia seo services;philadelphia seo agency",
+"type": "service",
+"example": "electrician in fishtown",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "rowhouse;main line;jersey"
+},
+"/cities/san-diego/": {
+"kw": "seo company in san diego;seo services san diego;local seo agency san diego",
+"type": "service",
+"example": "dentist in chula vista",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "county;military;bilingual"
+},
+"/cities/san-antonio/": {
+"kw": "seo company in san antonio;seo services san antonio;seo agency san antonio",
+"type": "service",
+"example": "hvac company in stone oak",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "loop;spanish;base"
+},
+"/cities/austin/": {
+"kw": "seo company in austin;seo services austin;austin seo agency",
+"type": "service",
+"example": "plumber in round rock",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "newcomers;suburbs;interstate"
+},
+"/cities/seattle/": {
+"kw": "seo company in seattle;seo services seattle;seattle seo agency",
+"type": "service",
+"example": "roofer in bellevue",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "eastside;rain;research"
+},
+"/cities/boston/": {
+"kw": "seo company in boston;boston seo agency;boston seo expert",
+"type": "service",
+"example": "mover in somerville",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "towns;students;winter"
+},
+"/cities/las-vegas/": {
+"kw": "seo company in las vegas;seo agency las vegas;las vegas seo services",
+"type": "service",
+"example": "pool service in henderson",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "valley;residents;heat"
+},
+"/cities/tampa/": {
+"kw": "seo company in tampa;seo services tampa fl;tampa seo agency",
+"type": "service",
+"example": "roofer in saint petersburg",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "bay;storm;retirees"
+},
+"/cities/charlotte/": {
+"kw": "seo company in charlotte;seo services charlotte nc;charlotte seo agency",
+"type": "service",
+"example": "hvac company in huntersville",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "state line;suburbs;newcomers"
+},
+"/cities/nashville/": {
+"kw": "seo company in nashville;seo services nashville;nashville seo agency",
+"type": "service",
+"example": "landscaper in franklin",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "county;growth;visitors"
 }
 }

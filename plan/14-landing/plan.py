@@ -23,6 +23,15 @@ C = [  # slug, city, lead, support 1, support 2  (all from Google Suggest, evide
  ('tampa', 'Tampa', 'seo company in tampa', 'seo services tampa fl', 'tampa seo agency'),
  ('charlotte', 'Charlotte', 'seo company in charlotte', 'seo services charlotte nc', 'charlotte seo agency'),
  ('nashville', 'Nashville', 'seo company in nashville', 'seo services nashville', 'nashville seo agency'),
+ # states with evidenced demand, Nov 30, 2026 (evidence/google-suggest-states-2026-11-30.json). Each state page is the hub for its city pages.
+ ('texas', 'Texas', 'seo company in texas', 'seo services texas', 'seo agency texas'),
+ ('california', 'California', 'seo company in california', 'seo services california', 'california seo agency'),
+ ('florida', 'Florida', 'seo company in florida', 'florida seo agency', 'florida seo expert'),
+ ('georgia', 'Georgia', 'seo company in georgia', 'seo agency georgia', 'georgia seo company'),
+ ('arizona', 'Arizona', 'seo company in arizona', 'seo services arizona', 'arizona seo agency'),
+ ('colorado', 'Colorado', 'seo company in colorado', 'seo services colorado', 'colorado seo company'),
+ ('pennsylvania', 'Pennsylvania', 'seo company in pennsylvania', 'seo services pennsylvania', 'seo agency in pennsylvania'),
+ ('north-carolina', 'North Carolina', 'seo company in north carolina', 'seo services in north carolina', 'seo agency north carolina'),
 ]
 T = [  # slug, lead, support 1, support 2
  ('chiropractors', 'chiropractor seo', 'seo for chiropractors', 'chiropractic seo'),
