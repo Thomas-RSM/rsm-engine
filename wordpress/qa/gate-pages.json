@@ -608,6 +608,76 @@
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "tax;clients;deadline"
 },
+"/industries/chiropractors/": {
+"kw": "chiropractor seo;seo for chiropractors;chiropractic seo",
+"type": "service",
+"example": "chiropractor in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "sciatica;insurance;walk-in"
+},
+"/industries/pest-control/": {
+"kw": "pest control seo;seo for pest control;pest control seo company",
+"type": "service",
+"example": "pest control company in houston",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "termite;roaches;inspection"
+},
+"/industries/med-spas/": {
+"kw": "med spa seo;seo for med spas;med spa seo services",
+"type": "service",
+"example": "med spa in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "treatment;injector;consultation"
+},
+"/industries/painters/": {
+"kw": "painting company seo;seo for painting contractors;painter seo",
+"type": "service",
+"example": "painter in atlanta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "interior;exterior;cabinet"
+},
+"/industries/cleaning-companies/": {
+"kw": "cleaning company seo;seo for cleaning company;cleaning business seo",
+"type": "service",
+"example": "cleaning company in chicago",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "deep clean;move-out;recurring"
+},
+"/industries/moving-companies/": {
+"kw": "moving company seo;seo for moving company;local seo for moving companies",
+"type": "service",
+"example": "moving company in dallas",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "long distance;quote;broker"
+},
+"/industries/veterinarians/": {
+"kw": "veterinary seo;seo for veterinarians;veterinarian seo",
+"type": "service",
+"example": "veterinarian in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "emergency;clinic;payment"
+},
+"/industries/locksmiths/": {
+"kw": "locksmith seo;seo for locksmiths;local seo for locksmiths",
+"type": "service",
+"example": "locksmith in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "locked out;car key;call-out"
+},
+"/industries/tree-services/": {
+"kw": "tree service seo;seo for tree services;tree removal seo",
+"type": "service",
+"example": "tree service in atlanta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "stump;arborist;storm"
+},
+"/industries/garage-door-companies/": {
+"kw": "garage door seo;seo for garage door companies;garage door repair seo",
+"type": "service",
+"example": "garage door company in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "spring;opener;same-day"
+},
 "/industries/plumbers/dallas/": {
 "kw": "seo for plumbers in dallas;dallas plumber seo;plumbing seo in dallas",
 "type": "service",

@@ -17,7 +17,7 @@ T = [  # slug, lead, support 1, support 2
  ('chiropractors', 'chiropractor seo', 'seo for chiropractors', 'chiropractic seo'),
  ('pest-control', 'pest control seo', 'seo for pest control', 'pest control seo company'),
  ('med-spas', 'med spa seo', 'seo for med spas', 'med spa seo services'),
- ('restaurants', 'restaurant seo', 'seo for restaurants', 'seo services for restaurants'),
+ ('painters', 'painting company seo', 'seo for painting contractors', 'painter seo'),
  ('cleaning-companies', 'cleaning company seo', 'seo for cleaning company', 'cleaning business seo'),
  ('moving-companies', 'moving company seo', 'seo for moving company', 'local seo for moving companies'),
  ('veterinarians', 'veterinary seo', 'seo for veterinarians', 'veterinarian seo'),

@@ -2832,6 +2832,9 @@ def make(h):
         closing('Plain terms, plainly stated. <span class="gold">Questions are welcome.</span>', 'A discovery call is 20 to 30 minutes with Thomas. He shows you who AI names for your trade in your city, which customer searches you are missing, and whether your trade is still open.', SMALL),
     ], kw='', example='electrician in phoenix', trade='terms;content;agreement', typ='legal')
     # ------------------------------------------------------------------ /industries/ and /cities/
+    from trades2 import TRADES2
+    _nt = {d['key'] for d in TRADES2}
+    def _tl(key, name): return '<a href="/industries/%s/">%s</a>' % (key, name) if key in _nt else name   # a trade name links to its page once that page exists
     ident('industries', '/industries/', 'SEO by Industry | Relevant Search Media',
         'SEO by industry: every trade is searched differently. Find yours to see how its customers look for it, and where the work usually starts.', [
         hero([('Home', '/'), ('Industries', '')], 'Industries', 'SEO by industry: find your trade',
@@ -2845,17 +2848,22 @@ def make(h):
                 ('<a href="/industries/electricians/">Electricians</a>', 'By job and by safety worry', 'License and safety proof on every page'),
                 ('<a href="/industries/contractors/">Contractors</a>', 'By project: kitchen, bathroom, addition', 'Project pages with real photographs'),
                 ('<a href="/industries/landscapers/">Landscapers</a>', 'By service and by season', 'Service-area pages and a photo record'),
-                ('Painters', 'Interior or exterior, and by price', 'Clear service pages and recent reviews'),
-                ('Cleaners', 'By type and by frequency', 'Profile categories and a booking path'),
-                ('Pest control', 'By pest, and urgently', 'A page per pest, answered plainly'),
-                ('Movers', 'By distance and by date', 'Reviews and a quote form that works'),
+                (_tl('painters', 'Painters'), 'Interior or exterior, and by price', 'Clear service pages and recent reviews'),
+                (_tl('cleaning-companies', 'Cleaners'), 'By type and by frequency', 'Profile categories and a booking path'),
+                (_tl('pest-control', 'Pest control'), 'By pest, and urgently', 'A page per pest, answered plainly'),
+                (_tl('moving-companies', 'Movers'), 'By distance and by date', 'Reviews and a quote form that works'),
+                (_tl('locksmiths', 'Locksmiths'), 'Locked out, and at any hour', 'Open hours, a real address and a stated call-out price'),
+                (_tl('tree-services', 'Tree services'), 'After a storm, and by the job', 'Insurance proof and photos of finished work'),
+                (_tl('garage-door-companies', 'Garage doors'), 'By the fault: a door that will not close', 'A page per fault and same-day hours'),
                 ('<a href="/industries/auto-repair/">Auto repair</a>', 'By fault and by make of car', 'Profile, opening hours, a page per repair'),
             ]), more=('Local SEO services', '/services/local-seo/'), eid='home'),
         sec('Health', 'How do patients search for health practices?', ['Carefully. Health is a subject where Google asks for more evidence of trust, so named practitioners and qualifications matter.'],
             table('Health practices: how patients search and where work starts', ('Practice', 'How its patients tend to search', 'Where the work usually starts'), [
                 ('<a href="/industries/dentists/">Dentists</a>', 'By treatment, by insurance and by emergency', 'Treatment pages and a named dentist'),
                 ('<a href="/industries/medical-clinics/">Medical clinics</a>', 'By symptom, by service and “near me”', 'Accurate hours and practitioner pages'),
-                ('Med spas', 'By treatment name and by result', 'Treatment pages with qualifications shown'),
+                (_tl('med-spas', 'Med spas'), 'By treatment name and by result', 'Treatment pages with qualifications shown'),
+                (_tl('chiropractors', 'Chiropractors'), 'By complaint, by insurance and for walk-in visits', 'Hours, insurance accepted and a page per complaint'),
+                (_tl('veterinarians', 'Veterinarians'), 'By emergency, by animal and by cost', 'Emergency hours and services stated plainly'),
             ]), more=('What is E-E-A-T, and how a small business earns it', '/guides/what-is-eeat/'), eid='health'),
         sec('Professional services', 'How do clients search for professional firms?', ['Slowly, and more than once. They read, compare and check reviews before they call, so answers and proof carry the weight.'],
             table('Professional firms: how clients search and where work starts', ('Firm', 'How its clients tend to search', 'Where the work usually starts'), [
@@ -3157,9 +3165,9 @@ def make(h):
             S([H('Related trades', 'p', 'eyebrow'), C([B(n, '/industries/%s/' % k, 'rsm-btn rsm-btn-ghost') for k, n in RELATED[d['key']]] + [B('SEO by industry: every trade', '/industries/', 'rs-more')], 'rs-actions', 'row', flex_gap=gap(14), flex_wrap='wrap', flex_align_items='center', margin=box(0, 0, 0, 0))], 'rs-sec rs-related', eid='related', pad=(0, 40), pad_m=(0, 28)),
             faq('Questions from ' + d['faq_about'], d['faq_h2'], ASK, d['faqs']),
             trust(),
-            closing(d['closing_h2'], d['closing_p'], SMALL),
+            closing(d['closing_h2'], d['closing_p'], SMALL, dates=d.get('date', PUB)),
         ]
-        body = [x for x in body if x]; P.append(page(d['key'], d['path'], d['title'], d['desc'], body, parent='industries', kind='service', label=d['title'].split(' | ')[0]))
+        body = [x for x in body if x]; P.append(page(d['key'], d['path'], d['title'], d['desc'], body, parent='industries', kind='service', label=d['title'].split(' | ')[0], pub=d.get('date')))
         GATE[d['path']] = {'kw': d['kw'], 'type': 'service', 'example': d['example'], 'original': '413;v1.0, Nov 23, 2026', 'trade': d['trade']}
 
     trade(dict(key='plumbers', path='/industries/plumbers/', name='Plumbers', title='SEO for Plumbers | Relevant Search Media',
@@ -3687,6 +3695,12 @@ def make(h):
               ('Can a firm ask clients for reviews?', 'Generally yes, within your professional body’s rules on advertising and confidentiality. Ask after a job is complete.\nReply to each review without referring to the client’s affairs. A short thank-you is all a reply should contain. Never confirm what work was done, or for whom.')],
         closing_h2='Someone near you has a deadline and no accountant. <span class="gold">Be the firm they find.</span>',
         closing_p='A discovery call is 20 to 30 minutes with Thomas. He searches for an accountant in your city while you watch, shows you who is named and why, and tells you whether accounting is still open there.'))
+    # New trades (plan/14-landing/). Each names three related trades that already have a page.
+    _TN = dict(_T)
+    for _d in TRADES2:
+        RELATED[_d['key']] = [(k, _TN[k]) for k in _d['related']]
+        trade(_d)
+
     # ------------------------------------------------------------------ /industries/<trade>/<city>/
     TCD = {}     # (trade key, city slug) -> the page's data, used by the city pages
     TCITY = {}   # trade key -> [(city slug, city name)], filled as pages are added; used for the cross-links

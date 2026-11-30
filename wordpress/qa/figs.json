@@ -1610,6 +1610,316 @@
    ]
   ]
  },
+ "chiropractors": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A chiropractic patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A visit today",
+    "chiropractor near me walk in"
+   ],
+   [
+    "Their complaint",
+    "chiropractor for sciatica"
+   ],
+   [
+    "The price",
+    "chiropractor cost without insurance"
+   ],
+   [
+    "Their insurance",
+    "chiropractor that takes insurance"
+   ],
+   [
+    "How often",
+    "how often should you see a chiropractor for back pain"
+   ]
+  ]
+ },
+ "pest-control": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A pest control customer, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "One pest",
+    "pest control for mice"
+   ],
+   [
+    "An exterminator",
+    "exterminator for roaches"
+   ],
+   [
+    "The cost",
+    "pest control cost per month"
+   ],
+   [
+    "Now",
+    "pest control near me open now"
+   ],
+   [
+    "Termites",
+    "termite inspection cost"
+   ]
+  ]
+ },
+ "med-spas": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A med spa client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A treatment nearby",
+    "med spa near me botox"
+   ],
+   [
+    "What it costs",
+    "how much is botox per unit"
+   ],
+   [
+    "The result",
+    "lip filler before and after"
+   ],
+   [
+    "Aftercare",
+    "lip filler aftercare"
+   ],
+   [
+    "Today",
+    "botox near me open now"
+   ]
+  ]
+ },
+ "painters": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A painting customer, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Inside or outside",
+    "painters near me interior"
+   ],
+   [
+    "The cost",
+    "house painting cost per square foot"
+   ],
+   [
+    "Cabinets",
+    "cabinet painting near me"
+   ],
+   [
+    "A small job",
+    "painters near me small jobs"
+   ],
+   [
+    "A business",
+    "commercial painting companies near me"
+   ]
+  ]
+ },
+ "cleaning-companies": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A cleaning customer, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A cleaner nearby",
+    "house cleaning near me prices"
+   ],
+   [
+    "The cost",
+    "house cleaning cost per hour"
+   ],
+   [
+    "Moving out",
+    "move out cleaning services near me"
+   ],
+   [
+    "A deep clean",
+    "deep cleaning services near me"
+   ],
+   [
+    "An office",
+    "commercial cleaning services near me"
+   ]
+  ]
+ },
+ "moving-companies": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A moving customer, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Movers nearby",
+    "movers near me prices"
+   ],
+   [
+    "The cost",
+    "how much do movers cost per hour"
+   ],
+   [
+    "A long move",
+    "long distance movers cost"
+   ],
+   [
+    "Not a broker",
+    "long distance movers that are not brokers"
+   ],
+   [
+    "One heavy thing",
+    "piano movers near me"
+   ]
+  ]
+ },
+ "veterinarians": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A pet owner, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Open now",
+    "vet near me open now"
+   ],
+   [
+    "An emergency",
+    "emergency vet clinic near me"
+   ],
+   [
+    "The cost",
+    "low cost vet clinics near me"
+   ],
+   [
+    "Ways to pay",
+    "veterinarian that does payment plans"
+   ],
+   [
+    "A home visit",
+    "veterinarian that makes house calls"
+   ]
+  ]
+ },
+ "locksmiths": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A locksmith’s customer, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Right now",
+    "locksmith near me open now"
+   ],
+   [
+    "A car",
+    "locksmith for cars near me"
+   ],
+   [
+    "The price",
+    "locksmith cost to open house door"
+   ],
+   [
+    "A new key",
+    "car key replacement cost"
+   ],
+   [
+    "Locked out",
+    "locked out of car"
+   ]
+  ]
+ },
+ "tree-services": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A tree service customer, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company nearby",
+    "tree service near me free estimate"
+   ],
+   [
+    "Removal cost",
+    "tree removal cost calculator"
+   ],
+   [
+    "Trimming",
+    "tree trimming service near me"
+   ],
+   [
+    "The stump",
+    "stump grinding near me"
+   ],
+   [
+    "An emergency",
+    "emergency tree removal service"
+   ]
+  ]
+ },
+ "garage-door-companies": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A garage door customer, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The fault",
+    "garage door wont close"
+   ],
+   [
+    "The spring",
+    "garage door spring replacement cost"
+   ],
+   [
+    "The opener",
+    "garage door opener repair near me"
+   ],
+   [
+    "Help nearby",
+    "garage door repair near me open now"
+   ],
+   [
+    "A new door",
+    "garage door installation cost"
+   ]
+  ]
+ },
  "plumbers-dallas": {
   "kind": "pairs",
   "eyebrow": "Plumbers · Dallas",
