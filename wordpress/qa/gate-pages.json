@@ -370,6 +370,90 @@
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "mention;link;name"
 },
+"/blog/ai-overview-traffic-drop/": {
+"kw": "ai overview traffic drop;ai overviews traffic impact;ai overviews click through rate",
+"type": "pillar",
+"example": "law firm in chicago",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "impressions;clicks;informational"
+},
+"/blog/how-to-track-ai-overview-traffic/": {
+"kw": "how to track ai overview traffic;how to track ai overviews in ga4;how to check ai overview traffic",
+"type": "pillar",
+"example": "dentist in houston",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "referral;impressions;report"
+},
+"/blog/featured-snippets-vs-ai-overview/": {
+"kw": "featured snippets vs ai overview;ai overview vs featured snippet;difference between featured snippet and ai overview",
+"type": "pillar",
+"example": "roofer in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "excerpt;sources;generated"
+},
+"/blog/how-to-appear-in-google-ai-mode/": {
+"kw": "how to appear in google ai mode;google ai mode seo;google ai mode seo impact",
+"type": "pillar",
+"example": "accountant in new york",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "conversation;indexed;follow-up"
+},
+"/blog/what-is-llms-txt/": {
+"kw": "what is llms txt;llms.txt file;llms.txt vs robots.txt",
+"type": "pillar",
+"example": "law firm in dallas",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "markdown;crawlers;proposal"
+},
+"/blog/how-to-rank-in-perplexity/": {
+"kw": "how to rank in perplexity;perplexity seo;perplexity ai seo",
+"type": "pillar",
+"example": "accountant in chicago",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "cited;sources;recent"
+},
+"/blog/how-to-rank-in-gemini/": {
+"kw": "how to rank in gemini;how to rank in google gemini;gemini seo",
+"type": "pillar",
+"example": "dentist in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "ground;profile;indexed"
+},
+"/blog/copilot-seo/": {
+"kw": "copilot seo;bing copilot seo;how to rank in copilot",
+"type": "pillar",
+"example": "hvac company in atlanta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "bing;webmaster;indexnow"
+},
+"/blog/should-i-block-gptbot/": {
+"kw": "should i block gptbot;block gptbot robots txt;ai crawlers robots txt",
+"type": "pillar",
+"example": "dentist in los angeles",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "training;user agent;disallow"
+},
+"/blog/ai-search-visibility/": {
+"kw": "ai search visibility;ai search visibility metrics;ai search visibility checker",
+"type": "pillar",
+"example": "roofer in dallas",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "named;cited;monthly"
+},
+"/blog/google-business-profile-suspended/": {
+"kw": "google business profile suspended;google business profile suspended how to fix;google business profile suspended for no reason",
+"type": "pillar",
+"example": "locksmith in houston",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "appeal;evidence;guidelines"
+},
+"/blog/what-is-ymyl/": {
+"kw": "what is ymyl;what is ymyl content;what does ymyl stand for",
+"type": "pillar",
+"example": "electrician in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "harm;raters;qualifications"
+},
 "/guides/": {
 "kw": "seo guide;seo for beginners;how to do seo",
 "type": "hub",

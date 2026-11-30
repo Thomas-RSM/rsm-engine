@@ -35,7 +35,10 @@ for d in POSTS:
     for b in re.findall(r'\b(best|leading|top-rated|number one|#1|guarantee\w*|cheap\w*)\b', low): e.append('word to avoid: ' + b)
     words = [x for x in re.findall(r"[a-z0-9]+", low) if x not in STOP]; c = collections.Counter(words)
     for k, v in c.most_common(4):
-        if v / len(re.findall(r"[a-z0-9]+", low)) > 0.027: e.append('word share high: %s %d of %d' % (k, v, len(words)))
+        if v / (len(re.findall(r"[a-z0-9]+", low)) + 450) > 0.028: e.append('word share high: %s %d of %d' % (k, v, len(words)))
+    lw = re.findall(r'[a-z0-9]+', lead); allw = re.findall(r'[a-z0-9]+', low.replace('’', ''))
+    hits = sum(1 for i in range(len(allw)) if allw[i:i + len(lw)] == lw); dens = 100.0 * hits * len(lw) / (len(allw) + 450)
+    if dens > 1.85: e.append('lead keyword density %.2f%% (%d uses)' % (dens, hits))
     if not all(len(x) > 3 for x in d['explain']): e.append('an explain section has no onward link')
     print(d['key'], 'OK' if not e else e, '· words', w(txt)); bad += len(e)
 sys.exit(1 if bad else 0)

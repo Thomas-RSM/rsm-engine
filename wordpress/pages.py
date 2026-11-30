@@ -9783,4 +9783,14 @@ def make(h):
         P.append(page(key, path, d['title'], d['desc'], body, parent='cities', kind='service', label=d['title'].split(' | ')[0], pub=d.get('date')))
         GATE[path] = {'kw': d['kw'], 'type': 'service', 'example': d['example'], 'original': '413;v1.0, Nov 23, 2026', 'trade': d['trade']}
     for _d in CITY_PAGES: citypage(_d)
+
+    # ------------------------------------------------------------------ blog posts linked from the page each one supports
+    # Every post names one page it "links up to" (plan/13-blog/). That page links back, so a post is never reachable from the blog alone.
+    _up = {}
+    for _d in POSTS: _up.setdefault(_d['up'][1], []).append(_d)
+    for _p in P:
+        _path = '/' + (_p['parent'] + '/' if _p.get('parent') else '') + _p['slug'] + '/'
+        if _path in _up:
+            _row = S([H('From the blog', 'p', 'eyebrow'), C([B(_d['h1'], _d['path'], 'rsm-btn rsm-btn-ghost') for _d in _up[_path]] + [B('All posts on the blog', '/blog/', 'rs-more')], 'rs-actions', 'row', flex_gap=gap(14), flex_wrap='wrap', flex_align_items='center', margin=box(0, 0, 0, 0))], 'rs-sec rs-related rs-boiler', eid='from-blog', pad=(0, 40), pad_m=(0, 28))
+            _p['data'].insert(max(0, len(_p['data']) - 2), _row)   # above the trust block and the closing
     return P

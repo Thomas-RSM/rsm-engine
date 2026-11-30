@@ -944,6 +944,300 @@
   ],
   "base": "The same name, address and trade every time"
  },
+ "ai-overview-traffic-drop": {
+  "kind": "pairs",
+  "eyebrow": "AI Overviews",
+  "title": "Two kinds of drop, read from Search Console",
+  "heads": [
+   "What the report shows",
+   "What it usually means"
+  ],
+  "items": [
+   [
+    "Position steady, clicks down",
+    "An AI Overview is answering first"
+   ],
+   [
+    "Position down, clicks down",
+    "A ranking loss, with another cause"
+   ],
+   [
+    "Shown less often",
+    "The page left the results"
+   ],
+   [
+    "Only “what is” pages hit",
+    "Informational searches, summarized"
+   ]
+  ]
+ },
+ "how-to-track-ai-overview-traffic": {
+  "kind": "pairs",
+  "eyebrow": "AI Overviews",
+  "title": "What each free tool can and cannot show",
+  "heads": [
+   "The tool",
+   "What it tells you"
+  ],
+  "items": [
+   [
+    "Search Console",
+    "Totals that include summaries, unseparated"
+   ],
+   [
+    "Analytics",
+    "Visits from AI assistants, by referrer"
+   ],
+   [
+    "Your own searches",
+    "Whether you are cited, one search at a time"
+   ],
+   [
+    "Asking customers",
+    "How they really found you"
+   ]
+  ]
+ },
+ "featured-snippets-vs-ai-overview": {
+  "kind": "pairs",
+  "eyebrow": "AI Overviews",
+  "title": "Two answers above the results, side by side",
+  "heads": [
+   "Featured snippet",
+   "AI Overview"
+  ],
+  "items": [
+   [
+    "Quotes one page, word for word",
+    "Writes new text from several pages"
+   ],
+   [
+    "One source link",
+    "A handful of source links"
+   ],
+   [
+    "Chosen from top results",
+    "Drawn from a wider set"
+   ],
+   [
+    "Short and fixed",
+    "Longer, and can be expanded"
+   ]
+  ]
+ },
+ "how-to-appear-in-google-ai-mode": {
+  "kind": "timeline",
+  "eyebrow": "AI Overviews",
+  "title": "What AI Mode does with one question",
+  "items": [
+   [
+    "Splits",
+    "One question becomes several searches"
+   ],
+   [
+    "Searches",
+    "Each is run across the web"
+   ],
+   [
+    "Reads",
+    "Pages that answer a part are pulled in"
+   ],
+   [
+    "Replies",
+    "A written answer, with links"
+   ]
+  ]
+ },
+ "what-is-llms-txt": {
+  "kind": "pairs",
+  "eyebrow": "AI Overviews",
+  "title": "Two files at the root of a website",
+  "heads": [
+   "robots.txt",
+   "llms.txt"
+  ],
+  "items": [
+   [
+    "Rules: where crawlers may go",
+    "A guide: which pages matter"
+   ],
+   [
+    "Read by all major crawlers",
+    "Read by few, promised by none"
+   ],
+   [
+    "An old, settled standard",
+    "A proposal, still young"
+   ],
+   [
+    "Mistakes can hide a site",
+    "Mistakes cost little"
+   ]
+  ]
+ },
+ "how-to-rank-in-perplexity": {
+  "kind": "timeline",
+  "eyebrow": "AI Overviews",
+  "title": "How Perplexity builds one answer",
+  "items": [
+   [
+    "Searches",
+    "Runs live web searches"
+   ],
+   [
+    "Selects",
+    "Picks a few pages to read"
+   ],
+   [
+    "Writes",
+    "Composes a reply from them"
+   ],
+   [
+    "Cites",
+    "Numbers each source it used"
+   ]
+  ]
+ },
+ "how-to-rank-in-gemini": {
+  "kind": "pillars",
+  "eyebrow": "AI Overviews",
+  "title": "Three things Gemini can draw on",
+  "items": [
+   [
+    "Google Search",
+    "Pages Google has indexed"
+   ],
+   [
+    "Business Profiles",
+    "Hours, reviews and services"
+   ],
+   [
+    "Its training",
+    "What it learned from the web"
+   ]
+  ],
+  "base": "The same business details, stated the same way everywhere"
+ },
+ "copilot-seo": {
+  "kind": "timeline",
+  "eyebrow": "AI Overviews",
+  "title": "The path from your site to a Copilot answer",
+  "items": [
+   [
+    "Crawled",
+    "Your pages enter the Bing index"
+   ],
+   [
+    "Ranked",
+    "Pages are ordered for a search"
+   ],
+   [
+    "Copilot reads",
+    "It draws on those results"
+   ],
+   [
+    "Copilot replies",
+    "With links to its sources"
+   ]
+  ]
+ },
+ "should-i-block-gptbot": {
+  "kind": "pairs",
+  "eyebrow": "AI Overviews",
+  "title": "Three OpenAI crawlers, three purposes",
+  "heads": [
+   "The crawler",
+   "What it is for"
+  ],
+  "items": [
+   [
+    "GPTBot",
+    "Collecting text to train models"
+   ],
+   [
+    "OAI-SearchBot",
+    "Finding pages for ChatGPT search"
+   ],
+   [
+    "ChatGPT-User",
+    "Fetching a page a user asked about"
+   ]
+  ]
+ },
+ "ai-search-visibility": {
+  "kind": "pairs",
+  "eyebrow": "AI Overviews",
+  "title": "Four things worth recording each month",
+  "heads": [
+   "What to record",
+   "What it tells you"
+  ],
+  "items": [
+   [
+    "Named or not",
+    "Whether the assistant knows you"
+   ],
+   [
+    "Cited or not",
+    "Whether your pages are its source"
+   ],
+   [
+    "What it said",
+    "Whether the facts are right"
+   ],
+   [
+    "Who else was named",
+    "Who you are being compared with"
+   ]
+  ]
+ },
+ "google-business-profile-suspended": {
+  "kind": "timeline",
+  "eyebrow": "Trust",
+  "title": "The order that gets a profile back",
+  "items": [
+   [
+    "Stop",
+    "Make no more edits"
+   ],
+   [
+    "Find",
+    "Identify the rule broken"
+   ],
+   [
+    "Gather",
+    "Collect proof the business is real"
+   ],
+   [
+    "Appeal",
+    "Once, with everything attached"
+   ]
+  ]
+ },
+ "what-is-ymyl": {
+  "kind": "pillars",
+  "eyebrow": "Trust",
+  "title": "Four areas Google treats with extra care",
+  "items": [
+   [
+    "Health",
+    "Medical and dental advice"
+   ],
+   [
+    "Money",
+    "Tax, loans, investing"
+   ],
+   [
+    "Safety",
+    "Wiring, gas, structures"
+   ],
+   [
+    "Rights",
+    "Legal and civic matters"
+   ]
+  ],
+  "base": "A wrong answer here can do real harm"
+ },
  "what-is-eeat": {
   "kind": "pillars",
   "eyebrow": "Guide",
