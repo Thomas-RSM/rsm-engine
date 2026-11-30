@@ -1881,5 +1881,61 @@
 "example": "landscaper in franklin",
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "county;growth;visitors"
+},
+"/cities/texas/": {
+"kw": "seo company in texas;seo services texas;seo agency texas",
+"type": "service",
+"example": "roofer in fort worth",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "metros;distance;spanish"
+},
+"/cities/california/": {
+"kw": "seo company in california;seo services california;california seo agency",
+"type": "service",
+"example": "dentist in sacramento",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "regions;bilingual;valley"
+},
+"/cities/florida/": {
+"kw": "seo company in florida;florida seo agency;florida seo expert",
+"type": "service",
+"example": "roofer in orlando",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "storm;seasonal;arrivals"
+},
+"/cities/georgia/": {
+"kw": "seo company in georgia;seo agency georgia;georgia seo company",
+"type": "service",
+"example": "hvac company in savannah",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "metro;coast;counties"
+},
+"/cities/arizona/": {
+"kw": "seo company in arizona;seo services arizona;arizona seo agency",
+"type": "service",
+"example": "hvac company in tucson",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "valley;heat;winter"
+},
+"/cities/colorado/": {
+"kw": "seo company in colorado;seo services colorado;colorado seo company",
+"type": "service",
+"example": "plumber in colorado springs",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "front range;mountain;hail"
+},
+"/cities/pennsylvania/": {
+"kw": "seo company in pennsylvania;seo services pennsylvania;seo agency in pennsylvania",
+"type": "service",
+"example": "contractor in pittsburgh",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "east;west;towns"
+},
+"/cities/north-carolina/": {
+"kw": "seo company in north carolina;seo services in north carolina;seo agency north carolina",
+"type": "service",
+"example": "dentist in raleigh",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "triangle;coast;newcomers"
 }
 }
