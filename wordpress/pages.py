@@ -61,7 +61,7 @@ def make(h):
                     'minmax(0,5fr) minmax(0,7fr)', 'minmax(0,1fr)', 'minmax(0,1fr)', g=(32, 56))], eid='questions')
 
     def closing(h2, text, small, dates=PUB):
-        meta = 'Published %s · Last reviewed %s by <a href="/thomas-dsouza/">Thomas D’Souza</a>, Founder · <a href="/about/editorial-policy/">How we write and check</a>' % (dates[1], dates[1])
+        meta = 'Published %s · Last reviewed %s by <a href="/thomas-dsouza/">Thomas D’Souza</a>, Founder · <a href="/about/editorial-policy/">How we write and check</a>' % (dates[1], dates[3] if len(dates) > 3 else dates[1])
         return S([C([W('image', {'image': {'url': '{{media:logo}}', 'id': '{{mediaid:logo}}', 'alt': 'Relevant Search Media'}, 'image_size': 'full'}, 'rs-disc', mb=26), H(h2, 'h2'), T('<p>%s</p>' % text, 'lead', mt=20, mb=0),
                    C([B('Book a discovery call', '/book/'), B('Call +1 (202) 609-6641', 'tel:+12026096641', 'rsm-btn rsm-btn-ghost')], 'rs-actions', 'row', flex_gap=gap(14), flex_wrap='wrap', flex_justify_content='center', margin=box(30, 0, 12, 0)),
                    T('<p>%s</p>' % small, 'small'), T('<p>%s</p>' % meta, 'small rs-meta', mt=40)], 'rs-closing-in rs-boiler', flex_align_items='center')], 'rs-closing', pad=(110, 110), pad_m=(72, 72))
@@ -91,7 +91,7 @@ def make(h):
     CRUMB = {}
     def page(key, path, title, desc, data, parent='', words_note='', kind='', label='', pub=None):
         slug = path.strip('/').split('/')[-1]; pub = pub or PUB
-        return {'key': key, 'slug': slug, 'parent': parent, 'title': title.split(' | ')[0], 'seo': {'title': title, 'description': desc, 'image': ('{{assets}}/fig/%s.png' % key) if key in FIG else '{{media:og}}', 'published': pub[0], 'reviewed': pub[0], 'crumb': CRUMB.pop('v', ''), 'images': (['{{assets}}/fig/%s.png' % key] if key in FIG else ['{{media:og}}']), 'kind': kind, 'label': label}, 'data': data}
+        return {'key': key, 'slug': slug, 'parent': parent, 'title': title.split(' | ')[0], 'seo': {'title': title, 'description': desc, 'image': ('{{assets}}/fig/%s.png' % key) if key in FIG else '{{media:og}}', 'published': pub[0], 'reviewed': pub[2] if len(pub) > 2 else pub[0], 'crumb': CRUMB.pop('v', ''), 'images': (['{{assets}}/fig/%s.png' % key] if key in FIG else ['{{media:og}}']), 'kind': kind, 'label': label}, 'data': data}
 
     P = []
     # ------------------------------------------------------------------ /problems/
@@ -2699,8 +2699,9 @@ def make(h):
         hero([('Home', '/'), ('About', '/about/'), ('Corrections', '')], 'Corrections', 'Corrections',
              'When something on this site is wrong, we fix it and list it here with the date. A correction is any change to a fact, a figure or a claim; changes of wording that do not alter meaning are not listed. To report an error, write to info@relevantsearchmedia.com and name the page.',
              'When we get something wrong, we fix it and list it here, with the date.', ctas=(('Book a discovery call', '/book/'), ('Ask a question', '/ask/'))),
-        sec('The list', 'What has been corrected so far?', ['One entry since this site was published on November 28, 2026. New entries are added at the top.'],
+        sec('The list', 'What has been corrected so far?', ['Two entries since this site was published on November 28, 2026. New entries are added at the top.'],
             table('Corrections to this site, newest first', ('Date', 'Where', 'What was corrected'), [
+                ('Dec 2, 2026', 'Three blog posts on measuring AI search', 'Three posts said Search Console does not report AI Overview or AI Mode traffic separately. That was wrong: Google added a generative AI performance report in June 2026 and clicks in it on December 1, 2026. The posts on tracking AI Overview traffic, AI Overview traffic drops and Google AI Mode were corrected.'),
                 ('Nov 28, 2026', 'Several inner pages', 'Wording that was not in the signed fact register was removed on the day of publication: a description of the discovery call as free, a promised reply time, and two quoted lines the founder had not written.'),
             ]), more=('How we write and check everything we publish', '/about/editorial-policy/'), eid='list'),
         sec('What counts', 'What counts as a correction?', ['Any change to something a reader could rely on: a date, a number, a name, a claim about how an engine works or about what we do.', 'Fixing a typing error or tidying a sentence is not a correction and is not listed.'],
