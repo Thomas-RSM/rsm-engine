@@ -2177,18 +2177,24 @@ def make(h):
     # Plan and keyword map: plan/13-blog/ (one primary keyword per post, checked against every live page before a post is written).
     from posts import POSTS
     BLOG = [(d['name'], d['path'], d['card'], d['topic']) for d in POSTS]  # publishing order, newest last
-    def _blog_cards():
-        I = h['ICONS']; ic = I.get('All services', I.get('SEO', ''))
-        return G([card('service', svg=ic, tag=t, title=n, text=x, link=link(u)) for n, u, x, t in reversed(BLOG)], 3, 2, 1, g=(16, 16))
+    TOPICS = ['Search updates', 'AI Overviews', 'Answer engines', 'Trust', 'SEO basics']   # the directory order on the blog page
+    def _blog_cards():   # a directory: one group per topic, newest first inside each
+        I = h['ICONS']; ic = I.get('All services', I.get('SEO', '')); out = []
+        for tp in TOPICS + sorted({t for _, _, _, t in BLOG} - set(TOPICS)):
+            items = [(n, u, x) for n, u, x, t in reversed(BLOG) if t == tp]
+            if not items: continue
+            out += [H('%s (%d)' % (tp, len(items)), 'h3', mt=(28 if out else 0), mb=14), G([card('service', svg=ic, tag=tp, title=n, text=x, link=link(u)) for n, u, x in items], 3, 2, 1, g=(16, 16))]
+        return C(out, 'rs-blog-dir', margin=box(0, 0, 0, 0))
     P.append(page('blog', '/blog/', 'SEO Blog for Business Owners | Relevant Search Media',
         'An SEO blog for business owners, one question per post. Each post has one search behind it and is checked against every other page before it goes live.', [
         hero([('Home', '/'), ('Blog', '')], 'Blog', 'The SEO blog with one question per post',
-             'This SEO blog answers one narrow question in each post, in plain words, for people who run a business. Posts cover answer engines, Google’s AI Overviews, trust and the basics that still decide results. Nothing is posted to fill a calendar, and every post is checked so that it never repeats another page here.',
+             'This SEO blog answers one narrow question in each post, in plain words, for people who run a business. Posts cover Google’s updates, its AI Overviews, answer engines, trust and the basics that still decide results. Nothing is posted to fill a calendar, and every post is checked so that it never repeats another page here.',
              'One question, one post, one search behind it.', ctas=(('Book a discovery call', '/book/'), ('Ask a question', '/ask/'))),
-        sec('Posts', 'What is new on the SEO blog?', ['Newest first. Each card names its topic, so you can skip to what you are dealing with this week.'],
+        sec('Posts', 'Which questions does the SEO blog answer, by topic?', ['Every post answers one question, grouped by topic and newest first within each. Go straight to the subject you are dealing with this week.'],
             _blog_cards(), more=('Read the longer guides', '/guides/'), eid='posts'),
-        sec('Topics', 'What does this blog write about?', ['Four topics, chosen because owners ask about them and because each has a fuller page behind it here. The table shows where each topic leads.'],
-            table('The four topics on this blog and the page each one supports', ('Topic', 'What the posts answer', 'The fuller page'), [
+        sec('Topics', 'What does this blog write about?', ['Five topics, chosen because owners ask about them and because each has a fuller page behind it here. The table shows where each topic leads.'],
+            table('The five topics on this blog and the page each one supports', ('Topic', 'What the posts answer', 'The fuller page'), [
+                ('Search updates', 'What Google changed, when, and what an owner should do', '<a href="/problems/traffic-dropped/">Website traffic dropped suddenly?</a>'),
                 ('Answer engines', 'How a page gets quoted as the direct answer', '<a href="/services/answer-engine-optimization/">Answer engine optimization</a>'),
                 ('AI Overviews', 'How Google’s AI summaries and the assistants pick sources', '<a href="/services/ai-overview-optimization/">AI Overview optimization</a>'),
                 ('Trust', 'How a business shows experience, expertise and proof', '<a href="/guides/what-is-eeat/">E-E-A-T, explained</a>'),

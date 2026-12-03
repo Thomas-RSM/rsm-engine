@@ -46,6 +46,17 @@ R = [
  ('SEO basics', 'submit-sitemap-to-google', 'submit sitemap to google', 'submit sitemap to google search console', 'add sitemap to google search console', '/services/technical-seo/', 'service page sells fixes; this post is one task an owner can do'),
  ('SEO basics', 'image-alt-text-seo', 'image alt text seo', 'does image alt text help seo', 'image alt text seo example', '/dsouza-equation/read/', '/dsouza-equation/read/ covers all on-page work; this post is image descriptions only'),
  ('SEO basics', 'does-blogging-help-seo', 'does blogging help seo', 'how often should i blog for seo', 'how long should a blog post be for seo', '/services/content-marketing/', 'service page sells writing; this post answers whether to blog at all'),
+ # Dec 3, 2026 set (plan/15-daily/plan-2026-12-02.py; facts from Google's own pages, checked Dec 2 and 3)
+ ('Search updates', 'what-is-a-google-core-update', 'what is a google core update', 'how to recover from a google core update', 'google core update history', '/problems/traffic-dropped/', '/problems/traffic-dropped/ covers every cause of a drop; this explains one'),
+ ('Search updates', 'google-november-2026-core-update', 'google november 2026 core update', 'latest google core update', 'google core update 2026', '/problems/traffic-dropped/', 'No live page covers a named update'),
+ ('Search updates', 'google-december-2026-core-update', 'google december 2026 core update', 'next google core update', 'google core update status', '/problems/traffic-dropped/', 'Announced, not released; the November post covers a finished update'),
+ ('AI Overviews', 'search-console-generative-ai-report', 'search console generative ai report', 'search console ai mode', 'google search console generative ai performance report', '/services/ai-overview-optimization/', 'The tracking post covers every way to measure; this covers one report'),
+ ('AI Overviews', 'google-ai-optimization-guide', 'google ai optimization guide', 'google ai search optimization guide', 'google search central ai optimization guide', '/services/ai-seo/', 'Our writing method is a separate post; this reports Google’s own guide'),
+ ('Trust', 'does-google-penalize-ai-content', 'does google penalize ai content', 'does ai generated content hurt seo', 'is ai generated content good for seo', '/services/content-marketing/', 'The helpful content post mentions it in one FAQ; this answers it fully'),
+ ('Answer engines', 'will-ai-replace-seo', 'will ai replace seo', 'does ai replace seo', 'will ai replace seo experts', '/services/ai-seo/', '/dsouza-equation/law-of-search/ asks if SEO is dead; this asks who does the work'),
+ ('SEO basics', 'google-business-profile-holiday-hours', 'google business profile holiday hours', 'holiday hours google maps', 'update holiday hours google', '/services/google-business-profile-optimization/', 'Service page sells the work; this is one seasonal task'),
+ ('SEO basics', 'google-business-profile-posts', 'google business profile posts', 'google business profile posts examples', 'google business profile posts not showing', '/services/google-business-profile-optimization/', 'Service page sells the work; this is one feature'),
+ ('SEO basics', 'local-seo-checklist', 'local seo checklist', 'local seo checklist for small businesses', 'local seo list', '/services/local-seo/', 'Service page sells the work; this is the do-it-yourself list'),
 ]
 sys.path.insert(0, os.path.join(H, '../../wordpress'))
 from posts import POSTS

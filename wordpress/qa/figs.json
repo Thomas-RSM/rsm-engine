@@ -1729,6 +1729,129 @@
    ]
   ]
  },
+ "what-is-a-google-core-update": {
+  "kind": "timeline",
+  "eyebrow": "Search updates",
+  "title": "Google’s core updates in 2026",
+  "items": [
+   [
+    "March 27",
+    "March core update, about 12 days"
+   ],
+   [
+    "May 21",
+    "May core update, about 12 days"
+   ],
+   [
+    "November 10",
+    "November core update, about 14 days"
+   ],
+   [
+    "December",
+    "December update, announced Nov 24"
+   ]
+  ]
+ },
+ "google-november-2026-core-update": {
+  "kind": "timeline",
+  "eyebrow": "Search updates",
+  "title": "The November 2026 core update, by date",
+  "items": [
+   [
+    "November 10",
+    "Rollout begins, worldwide"
+   ],
+   [
+    "November 24",
+    "Rollout complete"
+   ],
+   [
+    "December 1",
+    "Earliest fair comparison"
+   ],
+   [
+    "After that",
+    "Compare a week either side"
+   ]
+  ]
+ },
+ "google-december-2026-core-update": {
+  "kind": "pairs",
+  "eyebrow": "Search updates",
+  "title": "What Google said the December update covers",
+  "heads": [
+   "Google’s words",
+   "In plain terms"
+  ],
+  "items": [
+   [
+    "How systems understand and rank relevant content",
+    "Ranking in general"
+   ],
+   [
+    "Longer and more complex questions",
+    "Detailed searches and follow-ups"
+   ],
+   [
+    "Personalized results",
+    "Only for people who have personalization on"
+   ],
+   [
+    "All locations and languages",
+    "Every market, including yours"
+   ]
+  ]
+ },
+ "search-console-generative-ai-report": {
+  "kind": "timeline",
+  "eyebrow": "AI Overviews",
+  "title": "How the report grew in 2026",
+  "items": [
+   [
+    "June 3",
+    "Launched with impressions"
+   ],
+   [
+    "August 31",
+    "Open to all sites"
+   ],
+   [
+    "December 1",
+    "Clicks and CTR added"
+   ],
+   [
+    "Rolling out",
+    "Query groups in Insights"
+   ]
+  ]
+ },
+ "google-ai-optimization-guide": {
+  "kind": "pairs",
+  "eyebrow": "AI Overviews",
+  "title": "What the guide says is needed, and what is not",
+  "heads": [
+   "Needed",
+   "Not needed"
+  ],
+  "items": [
+   [
+    "Indexed, and eligible for a snippet",
+    "Special AI files or markup"
+   ],
+   [
+    "Crawlable content",
+    "An llms.txt file"
+   ],
+   [
+    "Unique, accurate, current pages",
+    "A particular page length"
+   ],
+   [
+    "Images and video where useful",
+    "Writing just for AI systems"
+   ]
+  ]
+ },
  "what-is-eeat": {
   "kind": "pillars",
   "eyebrow": "Guide",
