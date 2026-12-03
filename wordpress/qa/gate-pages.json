@@ -629,6 +629,41 @@
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "indexed;snippet;non-commodity"
 },
+"/blog/does-google-penalize-ai-content/": {
+"kw": "does google penalize ai content;does ai generated content hurt seo;is ai generated content good for seo",
+"type": "pillar",
+"example": "hvac company in atlanta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "scaled;fact-check;original"
+},
+"/blog/will-ai-replace-seo/": {
+"kw": "will ai replace seo;does ai replace seo;will ai replace seo experts",
+"type": "pillar",
+"example": "realtor in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "judgment;proof;tasks"
+},
+"/blog/google-business-profile-holiday-hours/": {
+"kw": "google business profile holiday hours;holiday hours google maps;update holiday hours google",
+"type": "pillar",
+"example": "auto repair shop in houston",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "special hours;closed;holiday"
+},
+"/blog/google-business-profile-posts/": {
+"kw": "google business profile posts;google business profile posts examples;google business profile posts not showing",
+"type": "pillar",
+"example": "landscaper in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "update;offer;event"
+},
+"/blog/local-seo-checklist/": {
+"kw": "local seo checklist;local seo checklist for small businesses;local seo list",
+"type": "pillar",
+"example": "plumber in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "profile;listings;reviews"
+},
 "/guides/": {
 "kw": "seo guide;seo for beginners;how to do seo",
 "type": "hub",

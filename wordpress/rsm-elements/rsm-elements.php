@@ -2,7 +2,7 @@
 /**
  * Plugin Name: RSM Elements
  * Description: Elementor widgets, editable header and footer templates, and search basics for the Relevant Search Media theme. Works with Elementor Free.
- * Version: 1.7.6
+ * Version: 1.7.7
  * Author: Relevant Search Media
  * Requires at least: 6.4
  * Requires PHP: 7.4
@@ -10,7 +10,7 @@
  * License: GPL-2.0-or-later
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
-define( 'RSM_EL_VERSION', '1.7.6' );
+define( 'RSM_EL_VERSION', '1.7.7' );
 require_once plugin_dir_path( __FILE__ ) . 'push.php';
 define( 'RSM_EL_DIR', plugin_dir_path( __FILE__ ) );
 
@@ -121,6 +121,10 @@ add_action( 'template_redirect', function () {
 	$path = '/' . trim( (string) wp_parse_url( isset( $_SERVER['REQUEST_URI'] ) ? esc_url_raw( wp_unslash( $_SERVER['REQUEST_URI'] ) ) : '', PHP_URL_PATH ), '/' ) . '/';
 	$map = rsm_redirect_map(); $path = str_replace( '//', '/', $path );
 	if ( isset( $map[ $path ] ) ) { wp_safe_redirect( home_url( $map[ $path ] ), 301 ); exit; }
+	// one address per page: upper case, /page/N/ copies and per-page feeds all go to the page itself
+	$raw = (string) wp_parse_url( isset( $_SERVER['REQUEST_URI'] ) ? esc_url_raw( wp_unslash( $_SERVER['REQUEST_URI'] ) ) : '', PHP_URL_PATH );
+	if ( $raw !== strtolower( $raw ) && ! is_admin() ) { $q = isset( $_SERVER['QUERY_STRING'] ) && '' !== $_SERVER['QUERY_STRING'] ? '?' . wp_unslash( $_SERVER['QUERY_STRING'] ) : ''; wp_safe_redirect( home_url( strtolower( $raw ) ) . $q, 301 ); exit; } // phpcs:ignore
+	if ( preg_match( '#^(/.+?/)(?:page/\d+|feed(?:/[a-z0-9-]+)?|comment-page-\d+)/?$#', $path, $m ) && '/' !== $m[1] ) { wp_safe_redirect( home_url( $m[1] ), 301 ); exit; }
 	if ( is_author() || is_category() || is_tag() || is_date() || is_attachment() || ( is_home() && ! is_front_page() ) ) {
 		$blog = get_page_by_path( 'blog' ); wp_safe_redirect( $blog ? get_permalink( $blog ) : home_url( '/' ), 301 ); exit;
 	}

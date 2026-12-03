@@ -2183,8 +2183,8 @@ def make(h):
         for tp in TOPICS + sorted({t for _, _, _, t in BLOG} - set(TOPICS)):
             items = [(n, u, x) for n, u, x, t in reversed(BLOG) if t == tp]
             if not items: continue
-            out += [H('%s (%d)' % (tp, len(items)), 'h3', mt=(28 if out else 0), mb=14), G([card('service', svg=ic, tag=tp, title=n, text=x, link=link(u)) for n, u, x in items], 3, 2, 1, g=(16, 16))]
-        return C(out, 'rs-blog-dir', margin=box(0, 0, 0, 0))
+            out += [H('%s (%d)' % (tp, len(items)), 'h3', mt=(28 if out else 0), mb=12), T('<ul class="rs-dir">%s</ul>' % ''.join('<li><a href="%s">%s</a></li>' % (u, n) for n, u, x in items), 'rs-dir-list', mb=0)]
+        return C(out, 'rs-blog-dir', margin=box(0, 0, 0, 0))   # titles only: the directory has to stay readable as it grows
     P.append(page('blog', '/blog/', 'SEO Blog for Business Owners | Relevant Search Media',
         'An SEO blog for business owners, one question per post. Each post has one search behind it and is checked against every other page before it goes live.', [
         hero([('Home', '/'), ('Blog', '')], 'Blog', 'The SEO blog with one question per post',

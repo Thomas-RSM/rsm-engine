@@ -1852,6 +1852,133 @@
    ]
   ]
  },
+ "does-google-penalize-ai-content": {
+  "kind": "pairs",
+  "eyebrow": "Trust",
+  "title": "The line Google draws on AI content",
+  "heads": [
+   "Acceptable",
+   "Spam"
+  ],
+  "items": [
+   [
+    "AI helps research and structure",
+    "AI writes many pages with no added value"
+   ],
+   [
+    "Every fact checked by a person",
+    "Unchecked text published as it came"
+   ],
+   [
+    "Original detail from the business",
+    "Rewordings of what others wrote"
+   ],
+   [
+    "A named person stands behind it",
+    "Nobody is responsible for it"
+   ]
+  ]
+ },
+ "will-ai-replace-seo": {
+  "kind": "pairs",
+  "eyebrow": "Answer engines",
+  "title": "Work AI speeds up, and work it cannot do",
+  "heads": [
+   "AI speeds it up",
+   "Still needs a person"
+  ],
+  "items": [
+   [
+    "Drafting and outlining",
+    "Knowing the business and its customers"
+   ],
+   [
+    "Spotting technical faults",
+    "Deciding what to fix first"
+   ],
+   [
+    "Sorting keyword lists",
+    "Judging which searches bring customers"
+   ],
+   [
+    "Summarizing reports",
+    "Earning reviews, mentions and trust"
+   ]
+  ]
+ },
+ "google-business-profile-holiday-hours": {
+  "kind": "timeline",
+  "eyebrow": "SEO basics",
+  "title": "Setting special hours, step by step",
+  "items": [
+   [
+    "Open",
+    "Your Business Profile"
+   ],
+   [
+    "Hours",
+    "Edit profile, then Hours"
+   ],
+   [
+    "Special hours",
+    "Add a date, or confirm one"
+   ],
+   [
+    "Save",
+    "Closed, or the hours you keep"
+   ]
+  ]
+ },
+ "google-business-profile-posts": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "Three kinds of post and when to use each",
+  "heads": [
+   "The post type",
+   "Use it for"
+  ],
+  "items": [
+   [
+    "Update",
+    "A finished job, a new service, a tip"
+   ],
+   [
+    "Offer",
+    "A discount with dates and terms"
+   ],
+   [
+    "Event",
+    "Something with a start and end time"
+   ],
+   [
+    "Any type",
+    "One real photo, one clear button"
+   ]
+  ]
+ },
+ "local-seo-checklist": {
+  "kind": "timeline",
+  "eyebrow": "SEO basics",
+  "title": "The checklist in four stages",
+  "items": [
+   [
+    "Profile",
+    "Claim, verify, complete"
+   ],
+   [
+    "Details",
+    "Same name, address, phone everywhere"
+   ],
+   [
+    "Pages",
+    "One per service, one per real area"
+   ],
+   [
+    "Proof",
+    "Reviews, photos, mentions"
+   ]
+  ]
+ },
  "what-is-eeat": {
   "kind": "pillars",
   "eyebrow": "Guide",

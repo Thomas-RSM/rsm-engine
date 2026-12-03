@@ -5,7 +5,7 @@ from posts import POSTS
 STOP = set('the a an and or of to in on for is it that this with as by be are at from your you not one each does do can what how its if than then when have has was will page pages'.split())
 bad = 0
 def flat(d):
-    out = [d['h1'], d['answer'], d['subline'], d['keys_h2']] + d['keys_p'] + [c for r in d['keys'] for c in r]
+    out = [d['h1'], d['answer'], d['subline'], d['keys_h2']] + d['keys_p'] + list(d['keys_heads']) + [d['keys_caption']] + [c for r in d['keys'] for c in r]
     for x in d['explain']: out += [x[1]] + x[2]
     out += [d['check_h2']] + d['check_p'] + [c for r in d['checks'] for c in r] + [d['example_p'], d['verdict_h2']] + d['verdict_p'] + [d['rsm_h2']] + d['rsm_p'] + [d['faq_h2']]
     for q, a in d['faqs']: out += [q, a]
