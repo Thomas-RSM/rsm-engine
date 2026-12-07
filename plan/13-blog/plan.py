@@ -57,6 +57,22 @@ R = [
  ('SEO basics', 'google-business-profile-holiday-hours', 'google business profile holiday hours', 'holiday hours google maps', 'update holiday hours google', '/services/google-business-profile-optimization/', 'Service page sells the work; this is one seasonal task'),
  ('SEO basics', 'google-business-profile-posts', 'google business profile posts', 'google business profile posts examples', 'google business profile posts not showing', '/services/google-business-profile-optimization/', 'Service page sells the work; this is one feature'),
  ('SEO basics', 'local-seo-checklist', 'local seo checklist', 'local seo checklist for small businesses', 'local seo list', '/services/local-seo/', 'Service page sells the work; this is the do-it-yourself list'),
+ # Dec 7, 2026 set: five problems, five queries, five questions (plan/15-daily/plan-2026-12-07.py)
+ ('Problems and fixes', 'crawled-currently-not-indexed', 'crawled currently not indexed', 'crawled currently not indexed how to fix', 'crawled currently not indexed meaning', '/problems/not-showing-up-on-google/', 'One Search Console status'),
+ ('Problems and fixes', 'google-reviews-not-showing-up', 'google reviews not showing up', 'google reviews not showing up for my business', 'google business profile not showing reviews', '/services/reputation-management/', 'Reviews that vanish'),
+ ('Problems and fixes', 'fake-google-reviews', 'fake google reviews', 'fake google reviews how to remove', 'fake google reviews report', '/services/reputation-management/', 'Reviews that break policy'),
+ ('Problems and fixes', 'page-with-redirect-search-console', 'page with redirect', 'page with redirect google search console how to fix', 'google search console page with redirect error', '/services/technical-seo/', 'One report status'),
+ ('Problems and fixes', 'soft-404', 'soft 404', 'soft 404 google search console', 'soft 404 vs 404', '/services/technical-seo/', 'No live page covers it'),
+ ('Google Business Profile', 'google-business-profile-verification', 'google business profile verification', 'google business profile verification status', 'google business profile verification video', '/services/google-business-profile-optimization/', 'Verifying a profile'),
+ ('Google Business Profile', 'service-area-business', 'service area business', 'service area business google business profile', 'service area business examples', '/services/local-seo/', 'One kind of listing'),
+ ('SEO basics', 'seo-for-new-website', 'seo for new website', 'seo steps for new website', 'basic seo for new website', '/services/web-design/', 'What to do after launch'),
+ ('SEO basics', 'branded-search', 'branded search', 'what is branded search traffic', 'branded search volume', '/dsouza-equation/confirm/', 'People searching your name'),
+ ('SEO basics', 'seo-for-home-services', 'seo for home services', 'seo for home service businesses', 'local seo for home service businesses', '/industries/', 'The home-service group'),
+ ('Google Business Profile', 'how-much-does-google-business-profile-cost', 'how much does google business profile cost', 'how much does it cost to create a google business profile', 'is google business profile free', '/services/google-business-profile-optimization/', 'The cost question'),
+ ('Google Business Profile', 'do-i-need-a-website-for-google-business-profile', 'do i need a website for google business profile', 'do you need a website for google business profile', 'do i need a website to create a google business profile', '/services/web-design/', 'Website or not'),
+ ('Answer engines', 'can-you-pay-google-to-rank-higher', 'can you pay google to rank higher', 'pay google to be top search', 'pay for google search ranking', '/services/seo/', 'Whether ranking can be bought'),
+ ('SEO basics', 'how-do-i-get-my-business-on-apple-maps', 'how do i get my business on apple maps', 'how do i get my business listed on apple maps', 'how do i get my business on iphone maps', '/services/local-seo/', 'Apple Maps how-to'),
+ ('Google Business Profile', 'how-to-rank-higher-on-google-maps', 'how to rank higher on google maps', 'how to rank better on google maps', 'how to rank top 3 on google maps', '/services/local-seo/', 'For businesses already shown'),
 ]
 sys.path.insert(0, os.path.join(H, '../../wordpress'))
 from posts import POSTS

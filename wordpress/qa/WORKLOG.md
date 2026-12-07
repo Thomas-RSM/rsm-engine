@@ -96,3 +96,12 @@ Updated 28 Nov 2026. Read this first when picking the work up.
 - **Blog page** is now a title-only directory grouped by topic (Search updates, AI Overviews, Answer engines, Trust, SEO basics). Cards with descriptions pushed it past the hub word limit at 50 posts. When a topic passes about 25 posts it should get a page of its own.
 - **Redirects** (plugin 1.7.7): upper-case paths 301 to lower case (query kept); `/page/N/`, `/feed/` and `/comment-page-N/` under any page 301 to the page. Already in place: no trailing slash, www and http each 301 once; author, category, tag, date archives 301 to /blog/; `rsm-elements/data/redirects.json` for retired addresses.
 - Gate lesson: table headings are checked too ("Best used for" failed the superlative check). `qa/postcheck.py` now reads them.
+
+## Dec 7, 2026: strategy written down; 15 posts; US English on every page file
+
+- Strategy and limits recorded in `plan/16-strategy/strategy-2026-12-07.md` (hyperlocal as data, no ZIP pages, suburb pages only past an evidence bar; we cannot hold a US map listing).
+- Fifteen posts planned in `plan/15-daily/plan-2026-12-07.py`: five problems (crawled not indexed, reviews not showing, fake reviews, page with redirect, soft 404), five queries (profile verification, service area business, SEO for a new website, branded search, SEO for home services), five questions (profile cost, website for a profile, paying Google, Apple Maps, ranking higher on Maps). Exact clash check and a near-match check both run; three supporting keywords replaced.
+- Facts from Google Business Profile Help, Search Console Help, Google's "How Search works", Apple's business pages and launch note, and the FTC (rule in force Oct 21, 2024; penalty figure from the Dec 22, 2025 press release).
+- Menu label "All 49 industries" corrected to "All industries".
+- `qa/us_english.py` now covers `posts.py`, `cities.py`, `trades2.py`; 40 live pages converted and republished.
+- Gate lesson: the gate matches keywords as exact substrings, so punctuation inside a phrase ("Fake Google reviews: how to remove") breaks the match. `qa/postcheck.py` already mirrors this.

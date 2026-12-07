@@ -1647,7 +1647,7 @@
     "No charge per click"
    ],
    [
-    "Labelled “Sponsored”",
+    "Labeled “Sponsored”",
     "Shown as an ordinary result"
    ]
   ]
@@ -1976,6 +1976,392 @@
    [
     "Proof",
     "Reviews, photos, mentions"
+   ]
+  ]
+ },
+ "google-business-profile-verification": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "Verification methods and what to expect",
+  "heads": [
+   "The method",
+   "What to expect"
+  ],
+  "items": [
+   [
+    "Phone or text",
+    "A code to a line that a person answers"
+   ],
+   [
+    "Email",
+    "A code to the business address"
+   ],
+   [
+    "Video",
+    "A recording or a live call, reviewed"
+   ],
+   [
+    "Postcard",
+    "Most arrive within 14 days"
+   ]
+  ]
+ },
+ "service-area-business": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "Three ways a business can be listed",
+  "heads": [
+   "How you serve customers",
+   "How to list it"
+  ],
+  "items": [
+   [
+    "Customers come to you only",
+    "Storefront with address shown"
+   ],
+   [
+    "You go to customers only",
+    "Service area, address hidden"
+   ],
+   [
+    "Both",
+    "Hybrid: address and service area"
+   ],
+   [
+    "A mailbox or virtual office",
+    "Not eligible for a profile"
+   ]
+  ]
+ },
+ "how-much-does-google-business-profile-cost": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "What is free, and what costs money",
+  "heads": [
+   "Free from Google",
+   "Costs money, optional"
+  ],
+  "items": [
+   [
+    "Creating and claiming the profile",
+    "Google Ads, shown as Sponsored"
+   ],
+   [
+    "Verification",
+    "Help from an agency or freelancer"
+   ],
+   [
+    "Posts, photos, replies to reviews",
+    "Photography or video"
+   ],
+   [
+    "Appearing on Maps and Search",
+    "A website, if you want one"
+   ]
+  ]
+ },
+ "do-i-need-a-website-for-google-business-profile": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "What each one does",
+  "heads": [
+   "The profile",
+   "The website"
+  ],
+  "items": [
+   [
+    "Shows you on Maps",
+    "Answers questions in detail"
+   ],
+   [
+    "Hours, phone, reviews",
+    "Services, prices, proof"
+   ],
+   [
+    "Google controls the layout",
+    "You control every word"
+   ],
+   [
+    "Free",
+    "Confirms what the profile says"
+   ]
+  ]
+ },
+ "how-to-rank-higher-on-google-maps": {
+  "kind": "pillars",
+  "eyebrow": "Google Business Profile",
+  "title": "What Google says decides the map",
+  "items": [
+   [
+    "Relevance",
+    "How well you match the search"
+   ],
+   [
+    "Distance",
+    "How far you are from the searcher"
+   ],
+   [
+    "Prominence",
+    "Reviews, links and how well known you are"
+   ]
+  ],
+  "base": "A complete, verified, accurate profile"
+ },
+ "crawled-currently-not-indexed": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "Two statuses that look alike",
+  "heads": [
+   "Status",
+   "What happened"
+  ],
+  "items": [
+   [
+    "Discovered, not indexed",
+    "Google knows the address, has not fetched it"
+   ],
+   [
+    "Crawled, not indexed",
+    "Google fetched it and chose not to index it"
+   ],
+   [
+    "Indexed",
+    "The page can appear in results"
+   ],
+   [
+    "Excluded on purpose",
+    "Blocked, noindex or redirected"
+   ]
+  ]
+ },
+ "google-reviews-not-showing-up": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "Why a review may be missing",
+  "heads": [
+   "What happened",
+   "Will it come back?"
+  ],
+  "items": [
+   [
+    "Still being checked",
+    "Usually, within a few days"
+   ],
+   [
+    "Profiles merged",
+    "Usually, within a few days"
+   ],
+   [
+    "Removed for a policy breach",
+    "No"
+   ],
+   [
+    "Removed by mistake",
+    "Possibly, through support"
+   ]
+  ]
+ },
+ "fake-google-reviews": {
+  "kind": "timeline",
+  "eyebrow": "Problems and fixes",
+  "title": "Reporting a fake review, step by step",
+  "items": [
+   [
+    "Report",
+    "From your profile, choose the reason"
+   ],
+   [
+    "Wait",
+    "Google says several days"
+   ],
+   [
+    "Check",
+    "Status in the Reviews Management Tool"
+   ],
+   [
+    "Appeal",
+    "Once, if it was not removed"
+   ]
+  ]
+ },
+ "page-with-redirect-search-console": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "When the status is fine, and when it is not",
+  "heads": [
+   "What you see",
+   "What to do"
+  ],
+  "items": [
+   [
+    "Old address that now redirects",
+    "Nothing. This is working"
+   ],
+   [
+    "http or www version listed",
+    "Nothing, if it lands on the right page"
+   ],
+   [
+    "A page you want indexed",
+    "Remove the redirect"
+   ],
+   [
+    "Redirect to the wrong page",
+    "Point it at the right one"
+   ]
+  ]
+ },
+ "soft-404": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "Mixed signal and clear signal, side by side",
+  "heads": [
+   "Mixed signal",
+   "Clear signal"
+  ],
+  "items": [
+   [
+    "Page looks empty or says not found",
+    "Page says not found"
+   ],
+   [
+    "Server says 200, all is well",
+    "Server says gone"
+   ],
+   [
+    "Google has to guess",
+    "Google knows at once"
+   ],
+   [
+    "Shown as an issue in Search Console",
+    "Removed from the index"
+   ]
+  ]
+ },
+ "seo-for-new-website": {
+  "kind": "timeline",
+  "eyebrow": "SEO basics",
+  "title": "A new site’s first month",
+  "items": [
+   [
+    "Day 1",
+    "Check it can be found: site: search"
+   ],
+   [
+    "Week 1",
+    "Search Console and a sitemap"
+   ],
+   [
+    "Weeks 2 to 4",
+    "A page per service, linked"
+   ],
+   [
+    "Ongoing",
+    "Get the business known elsewhere"
+   ]
+  ]
+ },
+ "branded-search": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "Branded and unbranded searches",
+  "heads": [
+   "Branded",
+   "Unbranded"
+  ],
+  "items": [
+   [
+    "Your business name",
+    "The service or problem"
+   ],
+   [
+    "They already know you",
+    "They are still choosing"
+   ],
+   [
+    "Usually easy to win",
+    "Contested by rivals"
+   ],
+   [
+    "Grows with reputation",
+    "Grows with useful pages"
+   ]
+  ]
+ },
+ "seo-for-home-services": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "What home-service searches have in common",
+  "heads": [
+   "The pattern",
+   "What it asks of you"
+  ],
+  "items": [
+   [
+    "Urgent and nearby",
+    "A complete map profile"
+   ],
+   [
+    "Searched by the problem",
+    "A page per fault or job"
+   ],
+   [
+    "Price checked first",
+    "Honest ranges, stated"
+   ],
+   [
+    "Strangers in the home",
+    "License, insurance, real faces"
+   ]
+  ]
+ },
+ "can-you-pay-google-to-rank-higher": {
+  "kind": "pairs",
+  "eyebrow": "Answer engines",
+  "title": "What money can and cannot buy on Google",
+  "heads": [
+   "Can be bought",
+   "Cannot be bought"
+  ],
+  "items": [
+   [
+    "An ad, labeled Sponsored",
+    "A higher organic position"
+   ],
+   [
+    "A place in ad slots on Maps",
+    "A better local ranking"
+   ],
+   [
+    "Someone’s time to improve your pages",
+    "Google’s favor for advertisers"
+   ],
+   [
+    "Photography, a website",
+    "A place in AI Overviews"
+   ]
+  ]
+ },
+ "how-do-i-get-my-business-on-apple-maps": {
+  "kind": "timeline",
+  "eyebrow": "SEO basics",
+  "title": "Getting on Apple Maps",
+  "items": [
+   [
+    "Sign in",
+    "With an Apple Account"
+   ],
+   [
+    "Verify",
+    "Apple confirms the business"
+   ],
+   [
+    "Claim",
+    "Your location’s place card"
+   ],
+   [
+    "Complete",
+    "Hours, photos, details"
    ]
   ]
  },
