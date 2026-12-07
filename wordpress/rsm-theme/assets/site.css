@@ -432,8 +432,9 @@ body{background:radial-gradient(1300px 760px at 78% 0%,rgba(96,124,214,.30),tran
 
 /* ---- typeface and colour pass: Sora + Plus Jakarta Sans, a deeper and richer sky ---- */
 :root{--sky:#0B1033;--sky-2:#060919;--sky-3:#141C52;--line:rgba(150,170,255,.16);--line-2:rgba(150,170,255,.32);--text-2:#B9C4EA;--text-3:#8A97C4}
-html{background:#060919}
-body{font-size:17px;letter-spacing:-.003em;background:
+/* the gradients sit on the root, not the body: same picture, and the first paint no longer waits on painting them across the whole page */
+body{font-size:17px;letter-spacing:-.003em;background:transparent}
+html{background-color:#060919;background-image:
   radial-gradient(1100px 720px at 82% -4%,rgba(64,98,255,.34),transparent 62%),
   radial-gradient(900px 640px at -6% 22%,rgba(124,77,255,.20),transparent 60%),
   radial-gradient(1000px 700px at 100% 46%,rgba(30,167,232,.10),transparent 60%),
