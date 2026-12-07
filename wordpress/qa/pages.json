@@ -43799,12 +43799,12 @@
 "yourself how do i check my own reviews"
 ],
 "standard": {
-"pass": 141,
-"fail": 1,
+"pass": 142,
+"fail": 0,
 "nt": 271
 },
-"checked": "2026-12-07 13:06",
-"gate": "FAIL"
+"checked": "2026-12-07 13:22",
+"gate": "PASS"
 },
 "/services/voice-search-optimization/": {
 "lead": "voice search optimization",
@@ -94658,12 +94658,12 @@
 "yourself how do i check my denver plumbing"
 ],
 "standard": {
-"pass": 141,
-"fail": 1,
+"pass": 142,
+"fail": 0,
 "nt": 271
 },
-"checked": "2026-12-07 12:39",
-"gate": "FAIL"
+"checked": "2026-12-07 13:14",
+"gate": "PASS"
 },
 "/industries/plumbers/fresno/": {
 "lead": "seo for plumbers in fresno",
@@ -166748,12 +166748,12 @@
 "yourself how can a shop here check where"
 ],
 "standard": {
-"pass": 141,
-"fail": 1,
+"pass": 142,
+"fail": 0,
 "nt": 271
 },
-"checked": "2026-12-07 12:41",
-"gate": "FAIL"
+"checked": "2026-12-07 13:16",
+"gate": "PASS"
 },
 "/industries/auto-repair/miami/": {
 "lead": "auto repair seo in miami",
@@ -203881,12 +203881,12 @@
 "yourself how do i use it for my"
 ],
 "standard": {
-"pass": 141,
-"fail": 1,
+"pass": 142,
+"fail": 0,
 "nt": 271
 },
-"checked": "2026-12-07 12:33",
-"gate": "FAIL"
+"checked": "2026-12-07 13:08",
+"gate": "PASS"
 },
 "/blog/faq-schema/": {
 "lead": "faq schema",
@@ -239323,12 +239323,12 @@
 "yourself how do i check what gemini says"
 ],
 "standard": {
-"pass": 141,
-"fail": 1,
+"pass": 142,
+"fail": 0,
 "nt": 271
 },
-"checked": "2026-12-07 12:35",
-"gate": "FAIL"
+"checked": "2026-12-07 13:10",
+"gate": "PASS"
 },
 "/blog/copilot-seo/": {
 "lead": "copilot seo",
@@ -243562,12 +243562,12 @@
 "yourself how do i check my profile before"
 ],
 "standard": {
-"pass": 141,
-"fail": 1,
+"pass": 142,
+"fail": 0,
 "nt": 271
 },
-"checked": "2026-12-07 12:37",
-"gate": "FAIL"
+"checked": "2026-12-07 13:12",
+"gate": "PASS"
 },
 "/blog/what-is-ymyl/": {
 "lead": "what is ymyl",
@@ -271623,12 +271623,12 @@
 "yours in the same towns check 4 commitment"
 ],
 "standard": {
-"pass": 141,
-"fail": 1,
+"pass": 142,
+"fail": 0,
 "nt": 271
 },
-"checked": "2026-12-07 12:43",
-"gate": "FAIL"
+"checked": "2026-12-07 13:18",
+"gate": "PASS"
 },
 "/cities/las-vegas/": {
 "lead": "seo company in las vegas",
@@ -307635,12 +307635,12 @@
 "yourself how do i check my own home"
 ],
 "standard": {
-"pass": 141,
-"fail": 1,
+"pass": 142,
+"fail": 0,
 "nt": 271
 },
-"checked": "2026-12-07 12:53",
-"gate": "FAIL"
+"checked": "2026-12-07 13:20",
+"gate": "PASS"
 },
 "/blog/can-you-pay-google-to-rank-higher/": {
 "lead": "can you pay google to rank higher",
