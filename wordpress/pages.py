@@ -9765,6 +9765,12 @@ def make(h):
     # Its trade table is drawn from the twelve trade pages for the same city, so the page is the hub that joins them.
     def _boil(w):   # mark a widget as standing navigation, the same on every page that carries it
         w['settings']['_css_classes'] = (w['settings'].get('_css_classes', '') + ' rs-boiler').strip(); return w
+    def _up_state(d):   # a city page links up to the state page that lists it; other pages keep the local SEO link
+        from cities import CITY_PAGES
+        for st in CITY_PAGES:
+            if st.get('rows') and d.get('city') in [n for n, _ in st['rows']]:
+                return ('SEO company in %s: the cities we cover' % st['city'], '/cities/%s/' % st['slug'])
+        return ('Local SEO services', '/services/local-seo/')
     def citypage(d):
         slug, city = d['slug'], d['city']; key = 'city-' + slug; path = '/cities/%s/' % slug
         crumbs = [('Home', '/'), ('Cities', '/cities/'), (city, '')]
@@ -9784,7 +9790,7 @@ def make(h):
             sec('What owners search', d['search_h2'], d['search_p'], table(d['search_caption'], ('Kind of search', 'What owners type', 'What it tells you'), d['searches']),
                 figure(key, {'kind': 'pairs', 'eyebrow': 'Cities · ' + city, 'title': d['fig_title'], 'heads': ['The owner wants', 'So they type'], 'items': [[x[0], x[1].split('”')[0].strip('“')] for x in d['searches']]}, d['fig_alt'], d['fig_cap']),
                 more=('What your customers search for, by trade and city', '/searches/'), eid='search'),
-            sec('The market', d['market_h2'], d['market_p'], more=('Local SEO services', '/services/local-seo/'), eid='market'),
+            sec('The market', d['market_h2'], d['market_p'], more=_up_state(d), eid='market'),
             (sec('By city', d['trades_h2'], d['trades_p'], table(d['trades_caption'], ('City', 'What shapes search there', 'The page for it'), rows), more=('SEO by industry: every trade we cover', '/industries/'), eid='trades') if state else
              sec('By trade', d['trades_h2'], d['trades_p'], _boil(table(d['trades_caption'], ('Trade', 'A search its customers make', 'The page for it'), rows)) if general else table(d['trades_caption'], ('Trade', 'A search Google suggests here', 'The page for it'), rows), more=('SEO by industry: every trade we cover', '/industries/'), eid='trades')),
             sec('What is included', d['work_h2'], d['work_p'], more=('SEO services', '/services/seo/'), eid='work'),
