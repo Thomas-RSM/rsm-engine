@@ -9913,6 +9913,7 @@
     "/cities/",
     "/cities/chicago/",
     "/cities/dallas/",
+    "/cities/georgia/",
     "/cities/miami/",
     "/commitments/",
     "/guides/how-to-choose-an-seo-company/",
@@ -9931,7 +9932,6 @@
     "/industries/roofers/atlanta/",
     "/open-board/",
     "/searches/",
-    "/services/local-seo/",
     "/services/seo/",
     "/thomas-dsouza/"
    ],
@@ -9973,6 +9973,7 @@
     "/cities/dallas/",
     "/cities/houston/",
     "/cities/san-antonio/",
+    "/cities/texas/",
     "/commitments/",
     "/guides/how-to-choose-an-seo-company/",
     "/industries/",
@@ -10000,7 +10001,6 @@
     "/industries/veterinarians/",
     "/open-board/",
     "/searches/",
-    "/services/local-seo/",
     "/services/seo/",
     "/thomas-dsouza/"
    ],
@@ -10157,6 +10157,7 @@
     "/cities/",
     "/cities/atlanta/",
     "/cities/nashville/",
+    "/cities/north-carolina/",
     "/cities/tampa/",
     "/commitments/",
     "/guides/how-to-choose-an-seo-company/",
@@ -10185,7 +10186,6 @@
     "/industries/veterinarians/",
     "/open-board/",
     "/searches/",
-    "/services/local-seo/",
     "/services/seo/",
     "/thomas-dsouza/"
    ],
@@ -10333,6 +10333,7 @@
     "/cities/atlanta/",
     "/cities/houston/",
     "/cities/phoenix/",
+    "/cities/texas/",
     "/commitments/",
     "/guides/how-to-choose-an-seo-company/",
     "/industries/",
@@ -10350,7 +10351,6 @@
     "/industries/roofers/dallas/",
     "/open-board/",
     "/searches/",
-    "/services/local-seo/",
     "/services/seo/",
     "/thomas-dsouza/"
    ],
@@ -10381,7 +10381,7 @@
     "WebPage",
     "WebSite"
    ],
-   "kb": 89,
+   "kb": 90,
    "main_links": [
     "/",
     "/about/",
@@ -10390,6 +10390,7 @@
     "/book/",
     "/cities/",
     "/cities/chicago/",
+    "/cities/colorado/",
     "/cities/dallas/",
     "/cities/phoenix/",
     "/commitments/",
@@ -10409,7 +10410,6 @@
     "/industries/roofers/denver/",
     "/open-board/",
     "/searches/",
-    "/services/local-seo/",
     "/services/seo/",
     "/thomas-dsouza/"
    ],
@@ -10495,6 +10495,7 @@
     "/ask/",
     "/book/",
     "/cities/",
+    "/cities/california/",
     "/cities/denver/",
     "/cities/los-angeles/",
     "/cities/phoenix/",
@@ -10515,7 +10516,6 @@
     "/industries/roofers/fresno/",
     "/open-board/",
     "/searches/",
-    "/services/local-seo/",
     "/services/seo/",
     "/thomas-dsouza/"
    ],
@@ -10604,6 +10604,7 @@
     "/cities/atlanta/",
     "/cities/dallas/",
     "/cities/miami/",
+    "/cities/texas/",
     "/commitments/",
     "/guides/how-to-choose-an-seo-company/",
     "/industries/",
@@ -10621,7 +10622,6 @@
     "/industries/roofers/houston/",
     "/open-board/",
     "/searches/",
-    "/services/local-seo/",
     "/services/seo/",
     "/thomas-dsouza/"
    ],
@@ -10729,6 +10729,7 @@
     "/ask/",
     "/book/",
     "/cities/",
+    "/cities/california/",
     "/cities/fresno/",
     "/cities/new-york/",
     "/cities/phoenix/",
@@ -10749,7 +10750,6 @@
     "/industries/roofers/los-angeles/",
     "/open-board/",
     "/searches/",
-    "/services/local-seo/",
     "/services/seo/",
     "/thomas-dsouza/"
    ],
@@ -10789,6 +10789,7 @@
     "/book/",
     "/cities/",
     "/cities/atlanta/",
+    "/cities/florida/",
     "/cities/houston/",
     "/cities/new-york/",
     "/commitments/",
@@ -10808,7 +10809,6 @@
     "/industries/roofers/miami/",
     "/open-board/",
     "/searches/",
-    "/services/local-seo/",
     "/services/seo/",
     "/thomas-dsouza/"
    ],
@@ -11072,6 +11072,7 @@
     "/cities/boston/",
     "/cities/chicago/",
     "/cities/new-york/",
+    "/cities/pennsylvania/",
     "/commitments/",
     "/guides/how-to-choose-an-seo-company/",
     "/industries/",
@@ -11099,7 +11100,6 @@
     "/industries/veterinarians/",
     "/open-board/",
     "/searches/",
-    "/services/local-seo/",
     "/services/seo/",
     "/thomas-dsouza/"
    ],
@@ -11138,6 +11138,7 @@
     "/ask/",
     "/book/",
     "/cities/",
+    "/cities/arizona/",
     "/cities/dallas/",
     "/cities/denver/",
     "/cities/los-angeles/",
@@ -11158,7 +11159,6 @@
     "/industries/roofers/phoenix/",
     "/open-board/",
     "/searches/",
-    "/services/local-seo/",
     "/services/seo/",
     "/thomas-dsouza/"
    ],
@@ -11200,6 +11200,7 @@
     "/cities/austin/",
     "/cities/dallas/",
     "/cities/houston/",
+    "/cities/texas/",
     "/commitments/",
     "/guides/how-to-choose-an-seo-company/",
     "/industries/",
@@ -11227,7 +11228,6 @@
     "/industries/veterinarians/",
     "/open-board/",
     "/searches/",
-    "/services/local-seo/",
     "/services/seo/",
     "/thomas-dsouza/"
    ],
@@ -11266,6 +11266,7 @@
     "/ask/",
     "/book/",
     "/cities/",
+    "/cities/california/",
     "/cities/las-vegas/",
     "/cities/los-angeles/",
     "/cities/phoenix/",
@@ -11296,7 +11297,6 @@
     "/industries/veterinarians/",
     "/open-board/",
     "/searches/",
-    "/services/local-seo/",
     "/services/seo/",
     "/thomas-dsouza/"
    ],
@@ -11396,7 +11396,7 @@
     "WebPage",
     "WebSite"
    ],
-   "kb": 90,
+   "kb": 91,
    "main_links": [
     "/",
     "/about/",
@@ -11406,6 +11406,7 @@
     "/cities/",
     "/cities/atlanta/",
     "/cities/charlotte/",
+    "/cities/florida/",
     "/cities/miami/",
     "/commitments/",
     "/guides/how-to-choose-an-seo-company/",
@@ -11434,7 +11435,6 @@
     "/industries/veterinarians/",
     "/open-board/",
     "/searches/",
-    "/services/local-seo/",
     "/services/seo/",
     "/thomas-dsouza/"
    ],
@@ -15053,39 +15053,15 @@
  },
  "findings": [
   [
-   "/cities/arizona/",
-   "only 2 body links point here"
-  ],
-  [
-   "/cities/california/",
-   "only 2 body links point here"
-  ],
-  [
-   "/cities/colorado/",
-   "only 2 body links point here"
-  ],
-  [
-   "/cities/florida/",
-   "only 2 body links point here"
-  ],
-  [
-   "/cities/georgia/",
-   "only 2 body links point here"
-  ],
-  [
    "/cities/north-carolina/",
-   "only 1 body links point here"
+   "only 2 body links point here"
   ],
   [
    "/cities/pennsylvania/",
-   "only 1 body links point here"
-  ],
-  [
-   "/cities/seattle/",
    "only 2 body links point here"
   ],
   [
-   "/cities/texas/",
+   "/cities/seattle/",
    "only 2 body links point here"
   ],
   [
@@ -15194,34 +15170,34 @@
   "/blog/title-tag-length/": 4,
   "/blog/what-is-a-google-core-update/": 5,
   "/blog/what-is-ymyl/": 5,
-  "/cities/arizona/": 2,
+  "/cities/arizona/": 3,
   "/cities/atlanta/": 12,
   "/cities/austin/": 4,
   "/cities/boston/": 4,
-  "/cities/california/": 2,
+  "/cities/california/": 5,
   "/cities/charlotte/": 6,
   "/cities/chicago/": 7,
-  "/cities/colorado/": 2,
+  "/cities/colorado/": 3,
   "/cities/dallas/": 11,
   "/cities/denver/": 8,
-  "/cities/florida/": 2,
+  "/cities/florida/": 4,
   "/cities/fresno/": 5,
-  "/cities/georgia/": 2,
+  "/cities/georgia/": 3,
   "/cities/houston/": 7,
   "/cities/las-vegas/": 4,
   "/cities/los-angeles/": 9,
   "/cities/miami/": 7,
   "/cities/nashville/": 5,
   "/cities/new-york/": 8,
-  "/cities/north-carolina/": 1,
-  "/cities/pennsylvania/": 1,
+  "/cities/north-carolina/": 2,
+  "/cities/pennsylvania/": 2,
   "/cities/philadelphia/": 4,
   "/cities/phoenix/": 10,
   "/cities/san-antonio/": 4,
   "/cities/san-diego/": 4,
   "/cities/seattle/": 2,
   "/cities/tampa/": 4,
-  "/cities/texas/": 2,
+  "/cities/texas/": 6,
   "/contact/": 4,
   "/dsouza-equation/law-of-search/": 4,
   "/guides/": 8,
@@ -15267,7 +15243,7 @@
   "/services/google-business-profile-optimization/": 27,
   "/services/lead-generation/": 9,
   "/services/link-building/": 7,
-  "/services/local-seo/": 178,
+  "/services/local-seo/": 164,
   "/services/reputation-management/": 26,
   "/services/seo/": 36,
   "/services/small-business-seo/": 7,
