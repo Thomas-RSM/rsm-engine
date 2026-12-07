@@ -105,3 +105,9 @@ Updated 28 Nov 2026. Read this first when picking the work up.
 - Menu label "All 49 industries" corrected to "All industries".
 - `qa/us_english.py` now covers `posts.py`, `cities.py`, `trades2.py`; 40 live pages converted and republished.
 - Gate lesson: the gate matches keywords as exact substrings, so punctuation inside a phrase ("Fake Google reviews: how to remove") breaks the match. `qa/postcheck.py` already mirrors this.
+
+## Dec 7, 2026 (afternoon): gate run on the 15 new posts and 48 changed pages
+
+- Content: 5 new posts were just over the keyword-density limits (2.02% to 2.44%, one word at 3.01% to 3.23%). Reworded or given one practical sentence each. Every other content check passed on all 64 pages.
+- Speed: 13 pages failed the 2.5 s lab paint check by 0 to 260 ms. Traced: the stylesheet arrives by about 1.8 s, then a 615 ms paint step. Cause: the page's background gradients were set on `body`, so the browser painted them across the full page height before first paint. Moved the same gradients to `html` (body transparent). Full-page screenshots before and after: no pixel differs by more than 4 of 255. Lab first paint on /cities/arizona/ fell from about 2.4–2.9 s to about 1.95 s.
+- The 16 failed pages are republished and re-gated one at a time.
