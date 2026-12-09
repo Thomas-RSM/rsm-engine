@@ -73,6 +73,17 @@ R = [
  ('Answer engines', 'can-you-pay-google-to-rank-higher', 'can you pay google to rank higher', 'pay google to be top search', 'pay for google search ranking', '/services/seo/', 'Whether ranking can be bought'),
  ('SEO basics', 'how-do-i-get-my-business-on-apple-maps', 'how do i get my business on apple maps', 'how do i get my business listed on apple maps', 'how do i get my business on iphone maps', '/services/local-seo/', 'Apple Maps how-to'),
  ('Google Business Profile', 'how-to-rank-higher-on-google-maps', 'how to rank higher on google maps', 'how to rank better on google maps', 'how to rank top 3 on google maps', '/services/local-seo/', 'For businesses already shown'),
+ # Dec 9, 2026 set: one news, four problems, three queries, two questions (plan/15-daily/plan-2026-12-09.py)
+ ('Google Business Profile', 'how-to-change-business-name-on-google', 'how to change business name on google', 'how to change business name on google maps', 'how to change business name on google business profile', '/services/google-business-profile-optimization/', 'The name edit how-to'),
+ ('SEO basics', 'google-local-services-ads', 'google local services ads', 'google local services ads sign up', 'google local services ads cost', '/blog/seo-vs-google-ads/', 'The pay-per-lead product'),
+ ('SEO basics', 'google-search-console-vs-google-analytics', 'google search console vs google analytics', 'google search console account', 'google search console url inspection tool', '/problems/traffic-dropped/', 'Two tools compared'),
+ ('Google Business Profile', 'how-many-google-reviews-do-i-need', 'how many google reviews do i need', 'how many google reviews do i have', 'how many google reviews to get 5 stars', '/blog/how-to-get-more-google-reviews/', 'How many, not how to ask'),
+ ('Google Business Profile', 'google-keeps-changing-my-business-hours', 'google keeps changing my business hours', 'google business profile update hours', 'google business profile hours', '/blog/google-business-profile-holiday-hours/', 'Changes Google or others make'),
+ ('Search updates', 'google-december-2026-spam-update', 'google spam update', 'december 2026 spam update', 'google spam update 2026', '/blog/what-is-a-google-core-update/', 'Spam updates, not core updates'),
+ ('Google Business Profile', 'google-business-profile-not-updating', 'google business profile not updating', 'google business profile edit status', 'google business profile edit not approved', '/services/google-business-profile-optimization/', 'Edits after verification'),
+ ('Problems and fixes', 'website-not-secure', 'website not secure', 'website not secure fix', 'website not secure warning', '/services/technical-seo/', 'The browser warning'),
+ ('Google Business Profile', 'duplicate-google-business-profile', 'duplicate google business profile', 'remove duplicate google business profile', 'merge duplicate google business profiles', '/services/google-business-profile-optimization/', 'Two profiles for one business'),
+ ('Google Business Profile', 'google-business-profile-photos-rejected', 'google business profile photos rejected', 'google business profile photos pending', 'google business profile photos not showing', '/services/google-business-profile-optimization/', 'Photos not approved'),
 ]
 sys.path.insert(0, os.path.join(H, '../../wordpress'))
 from posts import POSTS
