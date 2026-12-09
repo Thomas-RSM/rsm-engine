@@ -43,6 +43,8 @@ for d in POSTS:
     lw = re.findall(r'[a-z0-9]+', lead); allw = re.findall(r'[a-z0-9]+', low.replace('’', ''))
     hits = sum(1 for i in range(len(allw)) if allw[i:i + len(lw)] == lw); dens = 100.0 * hits * len(lw) / (len(allw) + 450)
     if dens > 1.85: e.append('lead keyword density %.2f%% (%d uses)' % (dens, hits))
+    if d['desc'].count('.') < 2: e.append('description needs two full stops (complete sentences, Standard 112)')
+    if len(d['fig'][1].split()) > 20 or d['fig'][1].count(',') > 4: e.append('figure alt over 20 words or a list (Standard 138)')
     if d['name'].strip().endswith('?') or d['card'].strip().endswith('?'): e.append('card name or line ends with a question mark (counted as a visible FAQ question on the hub)')
     for r in d['checks']:
         if r[1].strip().endswith('?'): e.append('check title is a question: ' + r[1])
