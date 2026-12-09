@@ -309863,7 +309863,7 @@
 "how to change business name on google business profile"
 ],
 "title": "How to Change Business Name on Google, Step by Step",
-"description": "How to change business name on Google: edit your Business Profile, match your real signage, wait for review, and know when a rename counts as new.",
+"description": "How to change business name on Google: edit your Business Profile to match your signage. Then wait for review, and know when a rename counts as new.",
 "h1": "How to change business name on Google",
 "words": 1646,
 "shingles": [
@@ -311158,12 +311158,12 @@
 "yourself how do i check the rename went"
 ],
 "standard": {
-"pass": 141,
-"fail": 1,
+"pass": 142,
+"fail": 0,
 "nt": 271
 },
-"checked": "2026-12-09 21:22",
-"gate": "FAIL"
+"checked": "2026-12-09 21:30",
+"gate": "PASS"
 },
 "/blog/google-local-services-ads/": {
 "lead": "google local services ads",
