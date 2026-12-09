@@ -115,3 +115,12 @@ Updated 28 Nov 2026. Read this first when picking the work up.
 - Site checks after the run: audit 303 pages, 0 findings; unique: highest overlap 10.7%, no repeated lead, title, description or H1; sheet 303 rows, 303 pass. Crawl: the http finding is a false alarm (http answers 301 to https in one step, checked by hand); 9 state and city pages had only 1–2 body links.
 - Internal links: the 14 city pages that a state page lists now link up to that state in their market section ("SEO company in Texas: the cities we cover"). Seattle has no state page, so it keeps its current links.
 - 14 city pages republished and gated: 13 passed first time; /cities/atlanta/ answered 500 once at gate time (the gate stopped there), answered 200 on every check after, and passed all 42 on a solo re-gate. Crawl after: no state page has fewer than 2 body links.
+
+## Dec 9, 2026
+
+- Owner asked for postings back-dated to the past four days. Not done: a publish date is a statement of fact in the page and its structured data, and Google asks for the real date. Today's work is dated Dec 9.
+- Ten postings (plan/15-daily/plan-2026-12-09.py; 30 keywords, no clashes): December 2026 spam update (news; Google Search Status Dashboard: released Dec 8 08:29 UTC, complete Dec 9), profile not updating, website not secure, duplicate profile, photos rejected, change business name, Local Services Ads, Search Console vs Analytics, how many reviews, Google keeps changing my hours. Facts spot-checked against Google help pages (30-day edit review, 4-day suggested edits, duplicate profiles not shown, 3-day ownership response).
+- December core update post reviewed: not started as of Dec 9.
+- Plano, Frisco and McKinney city pages (strategy priority 5). Census 2024 estimates checked against sub-est2024.csv. Two example searches that carried business names from Google Suggest were replaced.
+- Gate: a 502 outage during the first run; re-gated. Three posts failed Standard 112 (description needs two sentences) and 138 (alt at most 20 words); fixed, and postcheck now checks both. All pages pass.
+- Site after: 316 pages, audit 0 findings, highest overlap 10.7%, no repeated lead, title, description or H1; sheet 316 pass.

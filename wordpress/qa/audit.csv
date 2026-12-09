@@ -8,7 +8,7 @@ Page,Status,Title length,Description length,Canonical,H1 count,Breadcrumb on scr
 /services/ai-seo/,200,39,140,self,1,Home > Services > AI SEO,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2322,none
 /services/answer-engine-optimization/,200,50,139,self,1,Home > Services > Answer engine optimization,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2275,none
 /services/app-development/,200,48,142,self,1,Home > Services > App development,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2160,none
-/ask/,200,39,129,self,1,Home > Ask a question,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,13950,none
+/ask/,200,39,129,self,1,Home > Ask a question,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,14899,none
 /blog/author-bio-seo/,200,48,137,self,1,Home > Blog > Author bios,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2174,none
 /industries/auto-repair/,200,39,148,self,1,Home > Industries > Auto repair,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2070,none
 /industries/auto-repair/atlanta/,200,50,138,self,1,Home > Industries > Auto repair > Atlanta,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2108,none
@@ -49,7 +49,7 @@ Page,Status,Title length,Description length,Canonical,H1 count,Breadcrumb on scr
 /about/corrections/,200,35,142,self,1,Home > About > Corrections,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,1811,none
 /blog/crawled-currently-not-indexed/,200,56,147,self,1,"Home > Blog > Crawled, currently not indexed",BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2140,none
 /services/custom-crm/,200,46,140,self,1,Home > Services > Custom CRM,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2173,none
-/dsouza-equation/law-of-search/,200,37,132,self,1,Home > The Equation > The Law of Search,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2128,none
+/dsouza-equation/law-of-search/,200,37,132,self,1,Home > The Equation > The Law of Search,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2129,none
 /industries/dentists/,200,34,136,self,1,Home > Industries > Dentists,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2040,none
 /industries/dentists/atlanta/,200,45,141,self,1,Home > Industries > Dentists > Atlanta,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2098,none
 /industries/dentists/chicago/,200,45,142,self,1,Home > Industries > Dentists > Chicago,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2103,none
@@ -66,6 +66,7 @@ Page,Status,Title length,Description length,Canonical,H1 count,Breadcrumb on scr
 /blog/does-blogging-help-seo/,200,40,154,self,1,Home > Blog > Blogging and SEO,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2173,none
 /blog/does-google-penalize-ai-content/,200,49,147,self,1,Home > Blog > Google and AI content,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2175,none
 /blog/duplicate-content-seo/,200,54,139,self,1,Home > Blog > Duplicate content,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2199,none
+/blog/duplicate-google-business-profile/,200,53,145,self,1,Home > Blog > Duplicate profile,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2168,none
 /services/ecommerce-seo/,200,37,139,self,1,Home > Services > Ecommerce SEO,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2150,none
 /blog/fake-google-reviews/,200,50,155,self,1,Home > Blog > Fake Google reviews,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2113,none
 /blog/faq-schema/,200,46,151,self,1,Home > Blog > FAQ schema,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2218,none
@@ -75,14 +76,20 @@ Page,Status,Title length,Description length,Canonical,H1 count,Breadcrumb on scr
 /services/generative-engine-optimization/,200,54,138,self,1,Home > Services > Generative engine optimization,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2252,none
 /blog/google-ai-optimization-guide/,200,51,147,self,1,Home > Blog > Google’s AI optimization guide,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2174,none
 /blog/google-business-profile-categories/,200,49,148,self,1,Home > Blog > Profile categories,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2110,none
-/blog/google-business-profile-holiday-hours/,200,54,148,self,1,Home > Blog > Holiday hours on Google,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2157,none
-/services/google-business-profile-optimization/,200,45,147,self,1,Home > Services > Google Business Profile optimization,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2275,none
+/blog/google-business-profile-holiday-hours/,200,54,148,self,1,Home > Blog > Holiday hours on Google,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2171,none
+/blog/google-business-profile-not-updating/,200,54,154,self,1,Home > Blog > Profile not updating,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2158,none
+/services/google-business-profile-optimization/,200,45,147,self,1,Home > Services > Google Business Profile optimization,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2309,none
+/blog/google-business-profile-photos-rejected/,200,52,149,self,1,Home > Blog > Photos rejected,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2145,none
 /blog/google-business-profile-posts/,200,49,150,self,1,Home > Blog > Google Business Profile posts,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2142,none
 /blog/google-business-profile-suspended/,200,50,146,self,1,Home > Blog > Suspended Business Profile,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2182,none
 /blog/google-business-profile-verification/,200,50,145,self,1,Home > Blog > Verifying your profile,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2140,none
-/blog/google-december-2026-core-update/,200,51,144,self,1,Home > Blog > December 2026 core update,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2182,none
+/blog/google-december-2026-core-update/,200,51,144,self,1,Home > Blog > December 2026 core update,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2187,none
+/blog/google-keeps-changing-my-business-hours/,200,56,146,self,1,Home > Blog > When Google changes your hours,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2110,none
+/blog/google-local-services-ads/,200,58,149,self,1,Home > Blog > Local Services Ads explained,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2144,none
 /blog/google-november-2026-core-update/,200,46,146,self,1,Home > Blog > November 2026 core update,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2124,none
 /blog/google-reviews-not-showing-up/,200,47,151,self,1,Home > Blog > Google reviews not showing up,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2121,none
+/blog/google-search-console-vs-google-analytics/,200,57,143,self,1,Home > Blog > Search Console or Analytics,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2155,none
+/blog/google-december-2026-spam-update/,200,48,147,self,1,Home > Blog > December 2026 spam update,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2176,none
 /services/design/,200,47,147,self,1,Home > Services > Graphic design,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2157,none
 /blog/helpful-content-update/,200,52,155,self,1,Home > Blog > Helpful content update,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2163,none
 /,200,42,143,self,1,home,DefinedTerm FAQPage Organization Person VideoObject WebPage WebSite,4013,none
@@ -90,12 +97,14 @@ Page,Status,Title length,Description length,Canonical,H1 count,Breadcrumb on scr
 /ai-recommendation-index/,200,48,141,self,1,Home > AI Recommendation Index,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2020,none
 /dsouza-equation/how-search-works/,200,56,143,self,1,Home > The Equation > How search works,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2103,none
 /guides/how-long-does-seo-take/,200,42,142,self,1,Home > Guides > SEO timelines,Article BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2129,none
+/blog/how-many-google-reviews-do-i-need/,200,51,142,self,1,Home > Blog > How many reviews is enough,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2150,none
 /blog/how-much-does-google-business-profile-cost/,200,51,146,self,1,Home > Blog > What a Google profile costs,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2095,none
 /problems/seo-cost/,200,43,133,self,1,Home > What’s wrong? > Is this quote fair?,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2176,none
 /about/,200,54,145,self,1,Home > About,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2060,none
 /blog/how-to-appear-in-google-ai-mode/,200,51,148,self,1,Home > Blog > Google AI Mode,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2213,none
+/blog/how-to-change-business-name-on-google/,200,51,148,self,1,Home > Blog > Renaming your Google profile,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2407,none
 /guides/how-to-choose-an-seo-company/,200,52,133,self,1,Home > Guides > Choosing a company,Article BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2177,none
-/blog/how-to-get-more-google-reviews/,200,54,145,self,1,Home > Blog > Getting Google reviews,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2162,none
+/blog/how-to-get-more-google-reviews/,200,54,145,self,1,Home > Blog > Getting Google reviews,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2177,none
 /problems/not-getting-leads/,200,37,144,self,1,"Home > What’s wrong? > Found, not picked",BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2186,none
 /problems/not-recommended-by-chatgpt/,200,45,142,self,1,"Home > What’s wrong? > Google shows me, AI doesn’t",BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2148,none
 /blog/how-to-rank-higher-on-google-maps/,200,52,148,self,1,Home > Blog > Ranking higher on Google Maps,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2131,none
@@ -200,7 +209,7 @@ Page,Status,Title length,Description length,Canonical,H1 count,Breadcrumb on scr
 /blog/schema-markup-for-local-business/,200,53,152,self,1,Home > Blog > Schema for local business,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2210,none
 /blog/search-console-generative-ai-report/,200,50,142,self,1,Home > Blog > Search Console’s AI report,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2149,none
 /dsouza-equation/standard/,200,43,130,self,1,Home > The Equation > The Standard,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,7628,none
-/blog/,200,52,151,self,1,Home > Blog,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2219,none
+/blog/,200,52,151,self,1,Home > Blog,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2255,none
 /industries/,200,39,137,self,1,Home > Industries,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2180,none
 /cities/arizona/,200,46,155,self,1,Home > Cities > Arizona,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2185,none
 /cities/atlanta/,200,46,150,self,1,Home > Cities > Atlanta,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2348,none
@@ -210,14 +219,16 @@ Page,Status,Title length,Description length,Canonical,H1 count,Breadcrumb on scr
 /cities/charlotte/,200,48,154,self,1,Home > Cities > Charlotte,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2331,none
 /cities/chicago/,200,46,148,self,1,Home > Cities > Chicago,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2364,none
 /cities/colorado/,200,47,148,self,1,Home > Cities > Colorado,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2193,none
-/cities/dallas/,200,45,147,self,1,Home > Cities > Dallas,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2466,none
+/cities/dallas/,200,45,147,self,1,Home > Cities > Dallas,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2470,none
 /cities/denver/,200,45,153,self,1,Home > Cities > Denver,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2317,none
 /cities/florida/,200,46,145,self,1,Home > Cities > Florida,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2179,none
 /cities/fresno/,200,45,146,self,1,Home > Cities > Fresno,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2343,none
+/cities/frisco/,200,49,149,self,1,Home > Cities > Frisco,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2424,none
 /cities/georgia/,200,46,147,self,1,Home > Cities > Georgia,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2155,none
 /cities/houston/,200,46,151,self,1,Home > Cities > Houston,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2413,none
 /cities/las-vegas/,200,48,150,self,1,Home > Cities > Las Vegas,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2354,none
 /cities/los-angeles/,200,50,151,self,1,Home > Cities > Los Angeles,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2390,none
+/cities/mckinney/,200,51,154,self,1,Home > Cities > McKinney,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2413,none
 /cities/miami/,200,44,149,self,1,Home > Cities > Miami,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2318,none
 /cities/nashville/,200,48,147,self,1,Home > Cities > Nashville,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2307,none
 /cities/new-york/,200,47,152,self,1,Home > Cities > New York,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2421,none
@@ -225,12 +236,13 @@ Page,Status,Title length,Description length,Canonical,H1 count,Breadcrumb on scr
 /cities/pennsylvania/,200,51,155,self,1,Home > Cities > Pennsylvania,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2137,none
 /cities/philadelphia/,200,51,153,self,1,Home > Cities > Philadelphia,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2355,none
 /cities/phoenix/,200,46,153,self,1,Home > Cities > Phoenix,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2339,none
+/cities/plano/,200,48,148,self,1,Home > Cities > Plano,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2462,none
 /cities/san-antonio/,200,50,153,self,1,Home > Cities > San Antonio,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2348,none
 /cities/san-diego/,200,48,153,self,1,Home > Cities > San Diego,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2379,none
 /cities/seattle/,200,46,154,self,1,Home > Cities > Seattle,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2319,none
 /cities/tampa/,200,44,149,self,1,Home > Cities > Tampa,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2332,none
-/cities/texas/,200,44,148,self,1,Home > Cities > Texas,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2302,none
-/cities/,200,60,133,self,1,Home > Cities,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2310,none
+/cities/texas/,200,44,148,self,1,Home > Cities > Texas,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2351,none
+/cities/,200,60,133,self,1,Home > Cities,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2314,none
 /industries/accountants/,200,43,143,self,1,Home > Industries > Accountants,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2040,none
 /industries/accountants/atlanta/,200,54,144,self,1,Home > Industries > Accountants > Atlanta,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2093,none
 /industries/accountants/chicago/,200,54,149,self,1,Home > Industries > Accountants > Chicago,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2102,none
@@ -274,7 +286,7 @@ Page,Status,Title length,Description length,Canonical,H1 count,Breadcrumb on scr
 /services/seo/,200,36,119,self,1,Home > Services > SEO,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2362,none
 /dsouza-equation/method/,200,44,134,self,1,Home > The Equation > The Method,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2227,none
 /dsouza-equation/seo-vs-aeo-vs-geo/,200,42,143,self,1,Home > The Equation > SEO vs GEO vs AEO vs AIO,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2074,none
-/blog/seo-vs-google-ads/,200,53,155,self,1,Home > Blog > SEO vs Google Ads,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2176,none
+/blog/seo-vs-google-ads/,200,53,155,self,1,Home > Blog > SEO vs Google Ads,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2194,none
 /blog/service-area-business/,200,46,145,self,1,Home > Blog > Service-area businesses,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2155,none
 /services/,200,32,149,self,1,Home > Services,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2168,none
 /blog/should-i-block-gptbot/,200,45,150,self,1,Home > Blog > Blocking GPTBot,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2175,none
@@ -282,7 +294,7 @@ Page,Status,Title length,Description length,Canonical,H1 count,Breadcrumb on scr
 /services/social-media-marketing/,200,55,135,self,1,Home > Services > Social media marketing,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2181,none
 /blog/soft-404/,200,41,144,self,1,Home > Blog > Soft 404,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2151,none
 /blog/submit-sitemap-to-google/,200,45,153,self,1,Home > Blog > Submitting a sitemap,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2149,none
-/services/technical-seo/,200,37,144,self,1,Home > Services > Technical SEO,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2266,none
+/services/technical-seo/,200,37,144,self,1,Home > Services > Technical SEO,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2276,none
 /terms/,200,36,143,self,1,Home > Terms,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,1837,none
 /dsouza-equation/,200,54,141,self,1,Home > The Equation,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2282,none
 /thomas-dsouza/,200,47,141,self,1,Home > The founder,BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,1896,none
@@ -293,8 +305,9 @@ Page,Status,Title length,Description length,Canonical,H1 count,Breadcrumb on scr
 /services/voice-search-optimization/,200,49,141,self,1,Home > Services > Voice search optimization,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2192,none
 /services/web-design/,200,43,142,self,1,Home > Services > Web design,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2196,none
 /services/web-development/,200,48,135,self,1,Home > Services > Web development,BreadcrumbList DefinedTerm FAQPage Organization Person Service WebPage WebSite,2157,none
-/problems/traffic-dropped/,200,48,140,self,1,"Home > What’s wrong? > Ranking, then lost it",BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2206,none
-/blog/what-is-a-google-core-update/,200,49,154,self,1,"Home > Blog > Google core updates, explained",BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2211,none
+/blog/website-not-secure/,200,55,146,self,1,Home > Blog > Website not secure,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2163,none
+/problems/traffic-dropped/,200,48,140,self,1,"Home > What’s wrong? > Ranking, then lost it",BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2215,none
+/blog/what-is-a-google-core-update/,200,49,154,self,1,"Home > Blog > Google core updates, explained",BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2226,none
 /guides/what-is-eeat/,200,47,147,self,1,"Home > Guides > E-E-A-T, explained",Article BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2174,none
 /blog/what-is-llms-txt/,200,46,152,self,1,Home > Blog > llms.txt,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2190,none
 /blog/what-is-ymyl/,200,48,149,self,1,Home > Blog > YMYL,BlogPosting BreadcrumbList DefinedTerm FAQPage Organization Person WebPage WebSite,2170,none
