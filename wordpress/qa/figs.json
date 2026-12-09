@@ -2365,6 +2365,253 @@
    ]
   ]
  },
+ "how-to-change-business-name-on-google": {
+  "kind": "timeline",
+  "eyebrow": "Google Business Profile",
+  "title": "Renaming a profile, from edit to live",
+  "items": [
+   [
+    "Sign in",
+    "The account linked to the profile"
+   ],
+   [
+    "Edit",
+    "Type the name from your signage"
+   ],
+   [
+    "Review",
+    "Minutes, sometimes up to 30 days"
+   ],
+   [
+    "Verify",
+    "Only if Google asks again"
+   ]
+  ]
+ },
+ "google-local-services-ads": {
+  "kind": "timeline",
+  "eyebrow": "SEO basics",
+  "title": "From sign-up to a charged lead",
+  "items": [
+   [
+    "Check",
+    "Your category and area qualify"
+   ],
+   [
+    "Screening",
+    "License, insurance, background checks"
+   ],
+   [
+    "Budget",
+    "A weekly average you set"
+   ],
+   [
+    "Leads",
+    "Calls, messages and bookings"
+   ]
+  ]
+ },
+ "google-search-console-vs-google-analytics": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "Two free tools, two different questions",
+  "heads": [
+   "Search Console answers",
+   "Analytics answers"
+  ],
+  "items": [
+   [
+    "Can Google crawl and index my pages?",
+    "Who visited and from where?"
+   ],
+   [
+    "Which searches showed my site?",
+    "Which pages did visitors use?"
+   ],
+   [
+    "How many people clicked from Search?",
+    "Did visitors call, book or buy?"
+   ],
+   [
+    "Are there indexing or security problems?",
+    "Which channels bring visitors?"
+   ]
+  ]
+ },
+ "how-many-google-reviews-do-i-need": {
+  "kind": "pillars",
+  "eyebrow": "Google Business Profile",
+  "title": "What Google shows from your reviews",
+  "items": [
+   [
+    "Review score",
+    "The average of all ratings"
+   ],
+   [
+    "Total count",
+    "Shown beside the score"
+   ],
+   [
+    "Top reviews",
+    "Picked from what customers wrote"
+   ]
+  ],
+  "base": "Every review must reflect a genuine experience"
+ },
+ "google-keeps-changing-my-business-hours": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "Where a change to your hours comes from",
+  "heads": [
+   "Source",
+   "What you can do"
+  ],
+  "items": [
+   [
+    "A suggested edit from a user",
+    "Accept or reject within 4 days"
+   ],
+   [
+    "Google’s own update",
+    "Shown in blue; review it"
+   ],
+   [
+    "An automated call or text",
+    "Answer accurately, or edit later"
+   ],
+   [
+    "Your website disagreeing",
+    "Make both say the same"
+   ]
+  ]
+ },
+ "google-december-2026-spam-update": {
+  "kind": "timeline",
+  "eyebrow": "Search updates",
+  "title": "The December 2026 spam update, start to finish",
+  "items": [
+   [
+    "Dec 8, 2026",
+    "Google releases the update"
+   ],
+   [
+    "Up to a week",
+    "The time Google allowed"
+   ],
+   [
+    "Dec 9, 2026",
+    "Rollout complete"
+   ],
+   [
+    "Over months",
+    "Recovery, once a site complies"
+   ]
+  ]
+ },
+ "google-business-profile-not-updating": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "What each edit status means",
+  "heads": [
+   "Status",
+   "What happens next"
+  ],
+  "items": [
+   [
+    "Pending",
+    "Review continues, up to 30 days"
+   ],
+   [
+    "Not approved",
+    "Not published; an appeal may be possible"
+   ],
+   [
+    "Accepted",
+    "The new details show"
+   ],
+   [
+    "Shown in blue",
+    "Google changed it from other sources"
+   ]
+  ]
+ },
+ "website-not-secure": {
+  "kind": "timeline",
+  "eyebrow": "Problems and fixes",
+  "title": "From warning to secure, in four steps",
+  "items": [
+   [
+    "Certificate",
+    "Installed on the server"
+   ],
+   [
+    "Redirect",
+    "Every http address to https"
+   ],
+   [
+    "Clean up",
+    "Images and scripts over https"
+   ],
+   [
+    "Confirm",
+    "The HTTPS report in Search Console"
+   ]
+  ]
+ },
+ "duplicate-google-business-profile": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "Which duplicate you have, and the fix",
+  "heads": [
+   "Situation",
+   "Fix"
+  ],
+  "items": [
+   [
+    "A profile you made by mistake",
+    "Remove it"
+   ],
+   [
+    "Two Maps listings of one place",
+    "Suggest a merge"
+   ],
+   [
+    "Verified by someone else",
+    "Request ownership"
+   ],
+   [
+    "Two real businesses, one address",
+    "Keep both, with distinct signage"
+   ]
+  ]
+ },
+ "google-business-profile-photos-rejected": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "Why a photo is held back",
+  "heads": [
+   "Status",
+   "What it means"
+  ],
+  "items": [
+   [
+    "Pending",
+    "Still processing, or profile not verified"
+   ],
+   [
+    "Not approved",
+    "Flagged under a policy"
+   ],
+   [
+    "Live",
+    "Shows on Search and Maps"
+   ],
+   [
+    "Cover replaced",
+    "Google showed another photo"
+   ]
+  ]
+ },
  "what-is-eeat": {
   "kind": "pillars",
   "eyebrow": "Guide",

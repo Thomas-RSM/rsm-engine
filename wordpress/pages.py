@@ -771,7 +771,7 @@ def make(h):
                    ('Step 2', 'Ask three engines', 'Put each question to Google, to a map and to an AI assistant.'),
                    ('Step 3', 'Mark where you are named', 'Named everywhere, somewhere or nowhere. The pattern matters more than any one result.'),
                    ('Step 4', 'Read your last report', 'Is it organized by engine and ranking, or by question and lead? The first follows the engine. The second follows the customer.')]),
-            T('<p>For example, when a pipe bursts the homeowner’s question is “who can fix this now?”, whether it is typed into Google, spoken to a phone or asked of ChatGPT. The engine is new. The question is not.</p>', 'small rs-note', mt=22, mb=18),
+            T('<p>For example, when a pipe bursts the homeowner’s question is “who can fix this now?”, whether it is typed into Google, spoken to a phone or asked of ChatGPT. The engine is new, but the question is not.</p>', 'small rs-note', mt=22, mb=18),
             B('Find which of the five problems is yours', '/problems/', 'rs-more', mb=0), eid='check'),
         sec('For the owner', 'What does the law change for a business owner?', ['It changes what you measure. Relevance runs in two directions: the engine must judge you the right answer to the question, and the search, the visitor and the lead must be ones you want.', 'Most search work reports only the first. We also report the Relevance Rate every 15 days: the share of leads you confirm were relevant.'],
             more=('Our SEO strategy, day by day', '/dsouza-equation/method/'), eid='owner'),
