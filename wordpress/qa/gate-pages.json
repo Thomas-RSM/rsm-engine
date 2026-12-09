@@ -2127,6 +2127,27 @@
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "county;growth;visitors"
 },
+"/cities/plano/": {
+"kw": "seo company in plano;seo services in plano;marketing agency in plano tx",
+"type": "service",
+"example": "orthodontist in plano",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "settled;switch;illinois"
+},
+"/cities/frisco/": {
+"kw": "seo company in frisco;frisco seo agency;seo service frisco",
+"type": "service",
+"example": "dentist in frisco",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "newcomers;subdivisions;colorado"
+},
+"/cities/mckinney/": {
+"kw": "seo company in mckinney;mckinney seo;web design mckinney tx",
+"type": "service",
+"example": "plumber in mckinney",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "surname;roads;growth"
+},
 "/cities/texas/": {
 "kw": "seo company in texas;seo services texas;seo agency texas",
 "type": "service",

@@ -7840,6 +7840,87 @@
    ]
   ]
  },
+ "city-plano": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Plano",
+  "title": "How Plano owners look for marketing help",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A firm to hire",
+    "plano seo company"
+   ],
+   [
+    "The work itself",
+    "seo services in plano"
+   ],
+   [
+    "Marketing as a whole",
+    "marketing agency in plano tx"
+   ],
+   [
+    "A new website",
+    "web design plano tx"
+   ]
+  ]
+ },
+ "city-frisco": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Frisco",
+  "title": "How Frisco owners look for search help",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A firm to hire",
+    "frisco seo company"
+   ],
+   [
+    "A team",
+    "frisco seo agency"
+   ],
+   [
+    "The work",
+    "seo service frisco"
+   ],
+   [
+    "A new website",
+    "website design frisco tx"
+   ]
+  ]
+ },
+ "city-mckinney": {
+  "kind": "pairs",
+  "eyebrow": "Cities · McKinney",
+  "title": "How McKinney owners look for search help",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A firm to hire",
+    "seo company mckinney"
+   ],
+   [
+    "The short form",
+    "mckinney seo"
+   ],
+   [
+    "A new website",
+    "web design mckinney tx"
+   ],
+   [
+    "Marketing as a whole",
+    "marketing agency mckinney"
+   ]
+  ]
+ },
  "city-texas": {
   "kind": "pairs",
   "eyebrow": "Cities · Texas",

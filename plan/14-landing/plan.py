@@ -1,4 +1,4 @@
-"""Landing page plan: 20 city pages and 10 new trade pages. Run to write landing-map.csv and check every keyword against the live site and the blog plan."""
+"""Landing page plan: 20 city pages, 8 state pages, 3 suburb pages and 10 new trade pages. Run to write landing-map.csv and check every keyword against the live site and the blog plan."""
 import csv, re, os, sys
 H = os.path.dirname(os.path.abspath(__file__))
 C = [  # slug, city, lead, support 1, support 2  (all from Google Suggest, evidence/google-suggest-landing-2026-11-29.json; company names in the suggestions are never used)
@@ -45,7 +45,13 @@ T = [  # slug, lead, support 1, support 2
  ('tree-services', 'tree service seo', 'seo for tree services', 'tree removal seo'),
  ('garage-door-companies', 'garage door seo', 'seo for garage door companies', 'garage door repair seo'),
 ]
+SUB = [  # suburbs that passed the bar in plan/16-strategy (Google suggests "seo company <suburb>"), Dec 9, 2026 (evidence/google-suggest-suburbs-2026-12-09.json)
+ ('plano', 'Plano', 'seo company in plano', 'seo services in plano', 'marketing agency in plano tx'),
+ ('frisco', 'Frisco', 'seo company in frisco', 'frisco seo agency', 'seo service frisco'),
+ ('mckinney', 'McKinney', 'seo company in mckinney', 'mckinney seo', 'web design mckinney tx'),
+]
 R = [('City', '/cities/%s/' % s, l, a, b, '/cities/', 'Trade pages for %s lead on one trade; this page is for any business there choosing a company' % n) for s, n, l, a, b in C] \
+  + [('Suburb', '/cities/%s/' % s, l, a, b, '/cities/texas/', 'Owners search %s by name; the Dallas page covers the metroplex as a whole' % n) for s, n, l, a, b in SUB] \
   + [('Trade', '/industries/%s/' % s, l, a, b, '/industries/', 'No live page leads on this trade') for s, l, a, b in T]
 def norm(s): return ' '.join(sorted(re.sub(r"[^a-z0-9 ]", ' ', s.lower()).split()))
 live = {}
