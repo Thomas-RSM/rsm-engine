@@ -52231,7 +52231,7 @@
 "fail": 0,
 "nt": 271
 },
-"checked": "2026-12-12 14:10",
+"checked": "2026-12-12 14:25",
 "gate": "PASS"
 },
 "/services/app-development/": {
@@ -201059,7 +201059,7 @@
 "fail": 0,
 "nt": 271
 },
-"checked": "2026-12-12 14:16",
+"checked": "2026-12-12 14:30",
 "gate": "PASS"
 },
 "/blog/keyword-cannibalization/": {
@@ -305439,7 +305439,7 @@
 "fail": 0,
 "nt": 271
 },
-"checked": "2026-12-12 14:13",
+"checked": "2026-12-12 14:27",
 "gate": "PASS"
 },
 "/blog/seo-for-new-website/": {
