@@ -52227,11 +52227,11 @@
 "yourself today for example a clinic in miami"
 ],
 "standard": {
-"pass": 141,
-"fail": 1,
+"pass": 142,
+"fail": 0,
 "nt": 271
 },
-"checked": "2026-12-12 13:42",
+"checked": "2026-12-12 13:53",
 "gate": "FAIL"
 },
 "/services/app-development/": {
@@ -201059,8 +201059,8 @@
 "fail": 0,
 "nt": 271
 },
-"checked": "2026-12-12 13:17",
-"gate": "PASS"
+"checked": "2026-12-12 13:58",
+"gate": "FAIL"
 },
 "/blog/keyword-cannibalization/": {
 "lead": "keyword cannibalization",
@@ -305439,8 +305439,8 @@
 "fail": 0,
 "nt": 271
 },
-"checked": "2026-12-12 13:40",
-"gate": "PASS"
+"checked": "2026-12-12 13:55",
+"gate": "FAIL"
 },
 "/blog/seo-for-new-website/": {
 "lead": "seo for new website",
