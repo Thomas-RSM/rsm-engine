@@ -52231,8 +52231,8 @@
 "fail": 0,
 "nt": 271
 },
-"checked": "2026-12-12 13:53",
-"gate": "FAIL"
+"checked": "2026-12-12 14:10",
+"gate": "PASS"
 },
 "/services/app-development/": {
 "lead": "app development services",
@@ -201059,8 +201059,8 @@
 "fail": 0,
 "nt": 271
 },
-"checked": "2026-12-12 13:58",
-"gate": "FAIL"
+"checked": "2026-12-12 14:16",
+"gate": "PASS"
 },
 "/blog/keyword-cannibalization/": {
 "lead": "keyword cannibalization",
@@ -305439,8 +305439,8 @@
 "fail": 0,
 "nt": 271
 },
-"checked": "2026-12-12 13:55",
-"gate": "FAIL"
+"checked": "2026-12-12 14:13",
+"gate": "PASS"
 },
 "/blog/seo-for-new-website/": {
 "lead": "seo for new website",
