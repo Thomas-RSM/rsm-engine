@@ -55,6 +55,7 @@ class P(HTMLParser):
         if tag in ('h1','h2','h3','h4','h5','h6') and s._h: s.headings.append((s._h[0],' '.join(''.join(s._h[1]).split()))); s._h=None
         if tag=='a' and s.links: s.links[-1]['text']=' '.join(''.join(s.links[-1]['text']).split())
         if tag=='p' and s._p is not None: s.paras.append(' '.join(''.join(s._p).split())); s._p=None
+        if tag in ('li','td','th','dt','dd','h1','h2','h3','h4','h5','h6') and s.main_seen: s.text.append(' . ')   # a list item, cell or heading ends its own sentence for the reading-level count
     def handle_data(s, d):
         if s._title: s.title+=d
         if s.in_script is not None:
