@@ -2177,7 +2177,7 @@ def make(h):
     # Plan and keyword map: plan/13-blog/ (one primary keyword per post, checked against every live page before a post is written).
     from posts import POSTS
     BLOG = [(d['name'], d['path'], d['card'], d['topic']) for d in POSTS]  # publishing order, newest last
-    TOPICS = ['Problems and fixes', 'Search updates', 'Google Business Profile', 'AI Overviews', 'Answer engines', 'Trust', 'SEO basics']   # the directory order on the blog page
+    TOPICS = ['Problems and fixes', 'Search updates', 'Google Business Profile', 'AI Overviews', 'Answer engines', 'Trust', 'SEO basics', 'Myths and facts']   # the directory order on the blog page
     def _blog_cards():   # a directory: one group per topic, newest first inside each
         I = h['ICONS']; ic = I.get('All services', I.get('SEO', '')); out = []
         for tp in TOPICS + sorted({t for _, _, _, t in BLOG} - set(TOPICS)):

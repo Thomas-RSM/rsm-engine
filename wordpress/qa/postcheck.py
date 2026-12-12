@@ -36,7 +36,8 @@ for d in POSTS:
     if d['example'] not in low: e.append('example missing: ' + d['example'])
     for t in d['trade'].split(';'):
         if t not in low: e.append('trade word missing: ' + t)
-    for b in re.findall(r'\b(best|leading|top-rated|number one|#1|guarantee\w*|cheap\w*|unlock\w*|elevat\w*|game-changer|cutting-edge|seamless\w*|best-in-class|world-class)\b', low): e.append('word to avoid: ' + b)
+    for b in re.findall(r'\b(best|leading|top-rated|number one|#1|guarantee\w*|cheap\w*|unlock\w*|elevat\w*|game-changer|cutting-edge|seamless\w*|best-in-class|world-class)\b', low.replace('google guaranteed', 'google program')):  # the product's own name is not a promise
+        e.append('word to avoid: ' + b)
     words = [x for x in re.findall(r"[a-z0-9]+", low) if x not in STOP]; c = collections.Counter(words)
     for k, v in c.most_common(4):
         if v / (len(re.findall(r"[a-z0-9]+", low)) + 450) > 0.028: e.append('word share high: %s %d of %d' % (k, v, len(words)))
