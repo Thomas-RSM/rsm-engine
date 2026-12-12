@@ -36,13 +36,20 @@ add_action( 'wp_head', function () {
 }, 1 );
 /* The combined stylesheet was a second request the first paint had to wait for (about 1.1 s on a phone in the gate's lab). LiteSpeed builds it; once it has, put its text in the page itself. Root-relative font paths keep working inline. If the file is missing or unusually large, the link stays. */
 add_filter( 'litespeed_buffer_after', function ( $html ) {
-	return preg_replace_callback( '#<link data-optimized="2" rel="stylesheet" href="[^"]*/wp-content/litespeed/css/([a-f0-9]{8,64}\.css)(?:\?ver=[a-z0-9]+)?" ?/>#', function ( $m ) {
+	$len = strlen( $html );
+	return preg_replace_callback( '#<link data-optimized="2" rel="stylesheet" href="[^"]*/wp-content/litespeed/css/([a-f0-9]{8,64}\.css)(?:\?ver=[a-z0-9]+)?" ?/>#', function ( $m ) use ( $len ) {
 		$f = WP_CONTENT_DIR . '/litespeed/css/' . $m[1];
 		$css = is_readable( $f ) ? file_get_contents( $f ) : false;
-		if ( false === $css || '' === $css || strlen( $css ) > 300000 || false !== stripos( $css, '</style' ) ) { return $m[0]; }
+		if ( false === $css || '' === $css || strlen( $css ) > 300000 || $len + strlen( $css ) > 245000 || false !== stripos( $css, '</style' ) ) { return $m[0]; }
 		return '<style id="rsm-css">' . $css . '</style>';
 	}, $html, 1 );
 }, 20 );
+/* Elementor's general stylesheet is 55 KB and pages use about a fifth of it. Visitors get the trimmed copy (qa/purge/README.md); signed-in editors keep the original. */
+add_filter( 'style_loader_src', function ( $src, $handle ) {
+	if ( 'elementor-frontend' !== $handle || is_admin() || is_user_logged_in() ) { return $src; }
+	$f = get_template_directory() . '/assets/elementor.css';
+	return is_readable( $f ) ? get_template_directory_uri() . '/assets/elementor.css?ver=' . filemtime( $f ) : $src;
+}, 10, 2 );
 /* jQuery is the one script that held up the first paint. Every script that needs it is already deferred and runs after it, in order, so it can be deferred too. Signed-in editors keep the default. */
 add_filter( 'script_loader_tag', function ( $tag, $handle ) {
 	if ( 'jquery-core' !== $handle || is_admin() || is_user_logged_in() || false !== strpos( $tag, ' defer' ) ) { return $tag; }
