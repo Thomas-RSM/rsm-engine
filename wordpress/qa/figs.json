@@ -2612,6 +2612,1239 @@
    ]
   ]
  },
+ "do-backlinks-still-matter": {
+  "kind": "pairs",
+  "eyebrow": "Myths and facts",
+  "title": "Claims about links, checked against Google",
+  "heads": [
+   "The claim",
+   "What Google says"
+  ],
+  "items": [
+   [
+    "Links help a page rank",
+    "True: links from prominent sites signal quality"
+   ],
+   [
+    "PageRank is all that counts",
+    "False: it is one signal of many"
+   ],
+   [
+    "Any link helps",
+    "False: links made to manipulate are spam"
+   ],
+   [
+    "Links help on Maps",
+    "True: they feed prominence"
+   ]
+  ]
+ },
+ "does-domain-age-matter": {
+  "kind": "pairs",
+  "eyebrow": "Myths and facts",
+  "title": "What Google says about domains",
+  "heads": [
+   "The claim",
+   "What Google says"
+  ],
+  "items": [
+   [
+    "Older domains rank higher",
+    "Not listed in its ranking guides"
+   ],
+   [
+    "Keywords in the name help",
+    "Hardly any effect"
+   ],
+   [
+    "A .com beats other endings",
+    "Only matters for country targeting"
+   ],
+   [
+    "Buy an old domain for its history",
+    "Can be expired domain abuse"
+   ]
+  ]
+ },
+ "does-bounce-rate-affect-seo": {
+  "kind": "pairs",
+  "eyebrow": "Myths and facts",
+  "title": "Two tools, two different numbers",
+  "heads": [
+   "Google Analytics",
+   "Google Search"
+  ],
+  "items": [
+   [
+    "Bounce rate: sessions not engaged",
+    "Not named in its ranking pages"
+   ],
+   [
+    "Engaged: over 10 seconds",
+    "Interaction data, aggregated"
+   ],
+   [
+    "Measured on your own site",
+    "Measured across searches"
+   ],
+   [
+    "A report for the owner",
+    "A signal for relevance"
+   ]
+  ]
+ },
+ "do-google-reviews-help-seo": {
+  "kind": "pillars",
+  "eyebrow": "Myths and facts",
+  "title": "Three factors Google names for local results",
+  "items": [
+   [
+    "Relevance",
+    "How well the profile matches the search"
+   ],
+   [
+    "Distance",
+    "How far the business is from the searcher"
+   ],
+   [
+    "Prominence",
+    "Includes review count and ratings"
+   ]
+  ],
+  "base": "Reviews sit inside prominence. No one can pay for a better local ranking."
+ },
+ "keyword-stuffing": {
+  "kind": "pairs",
+  "eyebrow": "Myths and facts",
+  "title": "Three patterns Google names as stuffing",
+  "heads": [
+   "Pattern",
+   "Instead"
+  ],
+  "items": [
+   [
+    "Lists of phone numbers",
+    "One number, shown clearly"
+   ],
+   [
+    "Blocks of city names",
+    "A page per area you really serve"
+   ],
+   [
+    "The same phrase again and again",
+    "Plain sentences with varied words"
+   ]
+  ]
+ },
+ "seo-myths": {
+  "kind": "pairs",
+  "eyebrow": "Myths and facts",
+  "title": "Myth, and what Google says",
+  "heads": [
+   "Myth",
+   "What Google says"
+  ],
+  "items": [
+   [
+    "Meta keywords help",
+    "Not used"
+   ],
+   [
+    "Pages need a word count",
+    "Length alone does not matter"
+   ],
+   [
+    "Duplicate content is penalized",
+    "No manual action for it"
+   ],
+   [
+    "E-E-A-T is a ranking factor",
+    "No, it is not"
+   ]
+  ]
+ },
+ "does-google-crawl-javascript": {
+  "kind": "timeline",
+  "eyebrow": "Myths and facts",
+  "title": "How Google handles a JavaScript page",
+  "items": [
+   [
+    "Crawl",
+    "Fetch the URL, if robots.txt allows"
+   ],
+   [
+    "Queue",
+    "Wait for rendering, seconds or longer"
+   ],
+   [
+    "Render",
+    "Headless Chromium runs the script"
+   ],
+   [
+    "Index",
+    "The rendered HTML is indexed"
+   ]
+  ]
+ },
+ "is-wordpress-good-for-seo": {
+  "kind": "pairs",
+  "eyebrow": "Myths and facts",
+  "title": "What matters, on any platform",
+  "heads": [
+   "What Google looks at",
+   "Platform question"
+  ],
+  "items": [
+   [
+    "Pages it can crawl and index",
+    "Any common builder can pass"
+   ],
+   [
+    "Clear titles and headings",
+    "Most CMSes handle the tags"
+   ],
+   [
+    "Fast, mobile-friendly pages",
+    "Depends on theme and hosting"
+   ],
+   [
+    "Helpful, original content",
+    "Written by you, not the platform"
+   ]
+  ]
+ },
+ "does-google-use-ai-to-answer-questions": {
+  "kind": "pairs",
+  "eyebrow": "Myths and facts",
+  "title": "Where Google says it uses AI",
+  "heads": [
+   "AI system",
+   "What Google says it does"
+  ],
+  "items": [
+   [
+    "AI Overviews",
+    "A generated snapshot, when helpful"
+   ],
+   [
+    "RankBrain",
+    "Relates words to concepts"
+   ],
+   [
+    "BERT",
+    "Reads how word combinations change meaning"
+   ],
+   [
+    "Neural matching",
+    "Matches concepts in queries and pages"
+   ]
+  ]
+ },
+ "does-https-mean-safe": {
+  "kind": "pairs",
+  "eyebrow": "Myths and facts",
+  "title": "What HTTPS covers, and what it does not",
+  "heads": [
+   "HTTPS does",
+   "HTTPS does not"
+  ],
+  "items": [
+   [
+    "Keep the connection private",
+    "Prove the site is honest"
+   ],
+   [
+    "Stop others listening in",
+    "Check the site name for you"
+   ],
+   [
+    "Stop others changing the page",
+    "Remove harmful software"
+   ],
+   [
+    "Remove the not secure label",
+    "Make a site safe on its own"
+   ]
+  ]
+ },
+ "do-yelp-reviews-help-seo": {
+  "kind": "pairs",
+  "eyebrow": "Myths and facts",
+  "title": "What Google names for local prominence",
+  "heads": [
+   "Signal",
+   "Named by Google"
+  ],
+  "items": [
+   [
+    "How well-known a business is",
+    "Yes"
+   ],
+   [
+    "How many websites link to it",
+    "Yes"
+   ],
+   [
+    "How many reviews it has",
+    "Yes"
+   ],
+   [
+    "Yelp or Facebook by name",
+    "No"
+   ]
+  ]
+ },
+ "does-google-index-pdf-content": {
+  "kind": "pairs",
+  "eyebrow": "Myths and facts",
+  "title": "File types Google lists as indexable",
+  "heads": [
+   "File type",
+   "On Google’s list"
+  ],
+  "items": [
+   [
+    "PDF",
+    "Yes, as an encoded type"
+   ],
+   [
+    "Word and PowerPoint",
+    "Yes, as encoded types"
+   ],
+   [
+    "HTML and plain text",
+    "Yes, as flat types"
+   ],
+   [
+    "Image-only PDF",
+    "Not addressed"
+   ]
+  ]
+ },
+ "subdomain-vs-subfolder": {
+  "kind": "pairs",
+  "eyebrow": "Myths and facts",
+  "title": "Subdomain or subfolder, per Google’s pages",
+  "heads": [
+   "Point",
+   "What Google’s pages say"
+  ],
+  "items": [
+   [
+    "Ranking",
+    "No preference stated"
+   ],
+   [
+    "robots.txt",
+    "One file per host"
+   ],
+   [
+    "Search Console",
+    "A Domain property covers both"
+   ],
+   [
+    "Upkeep",
+    "Subfolders share one host"
+   ]
+  ]
+ },
+ "discovered-currently-not-indexed": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "Where a page can stall",
+  "heads": [
+   "Status",
+   "What happened"
+  ],
+  "items": [
+   [
+    "Discovered - currently not indexed",
+    "Found, crawl rescheduled"
+   ],
+   [
+    "Crawled - currently not indexed",
+    "Fetched, not added"
+   ],
+   [
+    "Indexed",
+    "Can appear in results"
+   ],
+   [
+    "Not in the report",
+    "Google may not know it"
+   ]
+  ]
+ },
+ "excluded-by-noindex-tag": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "Where a noindex rule can hide",
+  "heads": [
+   "Place",
+   "How to check"
+  ],
+  "items": [
+   [
+    "Robots meta tag",
+    "Search the page source for noindex"
+   ],
+   [
+    "X-Robots-Tag header",
+    "Check the response headers"
+   ],
+   [
+    "CMS search setting",
+    "Look for a hide-from-search option"
+   ],
+   [
+    "Live test",
+    "URL Inspection, Indexing allowed"
+   ]
+  ]
+ },
+ "alternate-page-with-proper-canonical-tag": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "Alternate pages Google’s help names",
+  "heads": [
+   "Alternate page",
+   "Points to"
+  ],
+  "items": [
+   [
+    "AMP page",
+    "Desktop canonical"
+   ],
+   [
+    "Mobile version",
+    "Desktop canonical"
+   ],
+   [
+    "Desktop version",
+    "Mobile canonical"
+   ],
+   [
+    "Language versions",
+    "Not detected by Search Console"
+   ]
+  ]
+ },
+ "duplicate-without-user-selected-canonical": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "Who chose the canonical",
+  "heads": [
+   "Status",
+   "Who chose"
+  ],
+  "items": [
+   [
+    "Duplicate without user-selected canonical",
+    "Google, as the page named none"
+   ],
+   [
+    "Duplicate, Google chose different canonical than user",
+    "Google, over the page’s choice"
+   ],
+   [
+    "Alternate page with proper canonical tag",
+    "The page, correctly"
+   ],
+   [
+    "Indexed",
+    "The page is its own canonical"
+   ]
+  ]
+ },
+ "blocked-by-robots-txt": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "robots.txt or noindex",
+  "heads": [
+   "Goal",
+   "What Google says to use"
+  ],
+  "items": [
+   [
+    "Reduce crawl load",
+    "robots.txt"
+   ],
+   [
+    "Keep a page out of results",
+    "noindex or a password"
+   ],
+   [
+    "Remove a page entirely",
+    "Delete it, or use noindex"
+   ],
+   [
+    "Let Google see noindex",
+    "Do not block it in robots.txt"
+   ]
+  ]
+ },
+ "server-error-5xx": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "What Google says to check",
+  "heads": [
+   "Check",
+   "Where"
+  ],
+  "items": [
+   [
+    "Host availability",
+    "Crawl Stats report"
+   ],
+   [
+    "Reproduce the error",
+    "URL Inspection live test"
+   ],
+   [
+    "Slow dynamic pages",
+    "Your site and server"
+   ],
+   [
+    "Firewall or DoS rules",
+    "Your host or CMS settings"
+   ]
+  ]
+ },
+ "sitemap-could-not-be-read": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "Why a sitemap fetch fails",
+  "heads": [
+   "Cause",
+   "What to do"
+  ],
+  "items": [
+   [
+    "Blocked in robots.txt",
+    "Remove the rule"
+   ],
+   [
+    "Wrong address, a 404",
+    "Check the URL"
+   ],
+   [
+    "Manual action",
+    "Fix it, then resubmit"
+   ],
+   [
+    "Server or other error",
+    "Wait, then test again"
+   ]
+  ]
+ },
+ "not-found-404-google-search-console": {
+  "kind": "timeline",
+  "eyebrow": "Problems and fixes",
+  "title": "From a 404 entry to a closed issue",
+  "items": [
+   [
+    "Inspect",
+    "Open the URL in URL Inspection"
+   ],
+   [
+    "Decide",
+    "Moved, removed or linked by mistake"
+   ],
+   [
+    "Fix",
+    "Redirect, restore or remove the link"
+   ],
+   [
+    "Validate",
+    "Click Validate fix in the report"
+   ]
+  ]
+ },
+ "this-site-may-be-hacked": {
+  "kind": "timeline",
+  "eyebrow": "Problems and fixes",
+  "title": "How the label comes off",
+  "items": [
+   [
+    "Verify",
+    "Add the site to Search Console"
+   ],
+   [
+    "Read",
+    "Security issues, with sample URLs"
+   ],
+   [
+    "Fix",
+    "Clean pages and close the hole"
+   ],
+   [
+    "Review",
+    "Request one when all is clean"
+   ]
+  ]
+ },
+ "website-hacked-what-to-do": {
+  "kind": "timeline",
+  "eyebrow": "Problems and fixes",
+  "title": "Google’s recovery order",
+  "items": [
+   [
+    "Quarantine",
+    "Take the site offline with a 503"
+   ],
+   [
+    "Assess",
+    "Search Console and sample URLs"
+   ],
+   [
+    "Clean",
+    "Backup, updates and the root cause"
+   ],
+   [
+    "Review",
+    "Request it in Security issues"
+   ]
+  ]
+ },
+ "google-penalty-check": {
+  "kind": "timeline",
+  "eyebrow": "Problems and fixes",
+  "title": "A penalty check in four steps",
+  "items": [
+   [
+    "Open",
+    "Search Console, Manual actions"
+   ],
+   [
+    "Read",
+    "Type, description and affected pages"
+   ],
+   [
+    "Fix",
+    "Every affected page, every action"
+   ],
+   [
+    "Request",
+    "Request Review, then wait for email"
+   ]
+  ]
+ },
+ "google-search-console-errors": {
+  "kind": "timeline",
+  "eyebrow": "Problems and fixes",
+  "title": "Working through the reports",
+  "items": [
+   [
+    "Overview",
+    "Manual actions and security issues"
+   ],
+   [
+    "Page indexing",
+    "Why pages are not indexed"
+   ],
+   [
+    "Inspect",
+    "One URL at a time"
+   ],
+   [
+    "Validate",
+    "Fix, then Validate fix"
+   ]
+  ]
+ },
+ "ai-overviews-not-showing-up": {
+  "kind": "timeline",
+  "eyebrow": "AI Overviews",
+  "title": "Before a page can be cited",
+  "items": [
+   [
+    "Indexed",
+    "In Google’s index"
+   ],
+   [
+    "Snippet",
+    "Eligible to show with a snippet"
+   ],
+   [
+    "Included",
+    "Search generative AI features in Search Console"
+   ],
+   [
+    "Chosen",
+    "Google decides, with no promise"
+   ]
+  ]
+ },
+ "google-maps-pin-wrong-location": {
+  "kind": "timeline",
+  "eyebrow": "Google Business Profile",
+  "title": "Moving your pin as the owner",
+  "items": [
+   [
+    "Edit",
+    "Edit profile, Business location"
+   ],
+   [
+    "Adjust",
+    "Select Adjust"
+   ],
+   [
+    "Move",
+    "The map under the pin, to your door"
+   ],
+   [
+    "Wait",
+    "About 10 minutes, up to 30 days"
+   ]
+  ]
+ },
+ "google-business-profile-phone-number": {
+  "kind": "timeline",
+  "eyebrow": "Google Business Profile",
+  "title": "Getting the right number on your profile",
+  "items": [
+   [
+    "Choose",
+    "A local number you control"
+   ],
+   [
+    "Add",
+    "Primary, plus up to 2 more"
+   ],
+   [
+    "Show",
+    "Don’t show turned off"
+   ],
+   [
+    "Verify",
+    "Phone or SMS, if offered"
+   ]
+  ]
+ },
+ "temporarily-closed-google-maps": {
+  "kind": "timeline",
+  "eyebrow": "Google Business Profile",
+  "title": "A temporary closure, start to finish",
+  "items": [
+   [
+    "Decide",
+    "More than 7 days, or the off-season"
+   ],
+   [
+    "Mark",
+    "Edit profile, Hours, Temporarily closed"
+   ],
+   [
+    "Show",
+    "Label on Maps and Search"
+   ],
+   [
+    "Reopen",
+    "Open with main hours"
+   ]
+  ]
+ },
+ "permanently-closed-google-maps": {
+  "kind": "timeline",
+  "eyebrow": "Google Business Profile",
+  "title": "Fixing a wrong closed label",
+  "items": [
+   [
+    "Check",
+    "Closed, moved, renamed or a mistake"
+   ],
+   [
+    "Reopen",
+    "Open with main hours"
+   ],
+   [
+    "Moved",
+    "Add a new profile instead"
+   ],
+   [
+    "Report",
+    "Suggest Operating status changed"
+   ]
+  ]
+ },
+ "ssl-certificate-expired": {
+  "kind": "timeline",
+  "eyebrow": "Problems and fixes",
+  "title": "The life of a 90-day certificate",
+  "items": [
+   [
+    "Issue",
+    "Valid for 90 days by default"
+   ],
+   [
+    "Day 60",
+    "Let’s Encrypt suggests renewing"
+   ],
+   [
+    "Day 90",
+    "Expires, and browsers warn"
+   ],
+   [
+    "Renew",
+    "Automatic, with retries"
+   ]
+  ]
+ },
+ "domain-expired": {
+  "kind": "timeline",
+  "eyebrow": "Problems and fixes",
+  "title": "After the end date, stage by stage",
+  "items": [
+   [
+    "Before",
+    "Notices a month and a week out"
+   ],
+   [
+    "Expiry",
+    "The address can stop resolving"
+   ],
+   [
+    "Deletion",
+    "The registrar may delete it"
+   ],
+   [
+    "Redemption",
+    "30 days to restore"
+   ],
+   [
+    "Release",
+    "Open to anyone"
+   ]
+  ]
+ },
+ "google-analytics-not-tracking": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "What an empty report can mean",
+  "heads": [
+   "What you see",
+   "What to check"
+  ],
+  "items": [
+   [
+    "No data in reports yet",
+    "Processing takes 24 to 48 hours"
+   ],
+   [
+    "Nothing in Realtime",
+    "The Google tag on every page"
+   ],
+   [
+    "A brand new setup",
+    "Collection can take 30 minutes to start"
+   ],
+   [
+    "No Data Streams menu",
+    "You are in an old Universal Analytics property"
+   ]
+  ]
+ },
+ "why-is-my-website-slow": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "Google’s three targets for a good experience",
+  "heads": [
+   "Measure",
+   "Good, at the 75th percentile"
+  ],
+  "items": [
+   [
+    "Largest Contentful Paint",
+    "2.5 seconds or less"
+   ],
+   [
+    "Interaction to Next Paint",
+    "200 milliseconds or less"
+   ],
+   [
+    "Cumulative Layout Shift",
+    "0.1 or less"
+   ]
+  ]
+ },
+ "google-business-profile-address-change": {
+  "kind": "timeline",
+  "eyebrow": "Google Business Profile",
+  "title": "Moving your profile to a new address",
+  "items": [
+   [
+    "Edit",
+    "Edit profile, then Location"
+   ],
+   [
+    "Pin",
+    "Adjust the map pin if needed"
+   ],
+   [
+    "Verify",
+    "Required after a move"
+   ],
+   [
+    "Review",
+    "Usually 10 minutes, up to 30 days"
+   ]
+  ]
+ },
+ "google-business-profile-ownership-request": {
+  "kind": "timeline",
+  "eyebrow": "Google Business Profile",
+  "title": "From request to ownership",
+  "items": [
+   [
+    "Request",
+    "From business.google.com/add"
+   ],
+   [
+    "Notice",
+    "The owner gets an email"
+   ],
+   [
+    "3 days",
+    "The owner approves or denies"
+   ],
+   [
+    "After",
+    "Manage it, appeal, or claim"
+   ]
+  ]
+ },
+ "delete-google-business-profile-permanently": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "Remove, close or report: which one",
+  "heads": [
+   "Your aim",
+   "Google’s option"
+  ],
+  "items": [
+   [
+    "Stop managing it",
+    "Remove profile content and managers"
+   ],
+   [
+    "Business has closed",
+    "Mark permanently closed"
+   ],
+   [
+    "Closed for a while",
+    "Mark temporarily closed"
+   ],
+   [
+    "Listing never existed",
+    "Request removal on Maps"
+   ]
+  ]
+ },
+ "google-business-profile-description": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "What to include, and what to leave out",
+  "heads": [
+   "Include",
+   "Avoid"
+  ],
+  "items": [
+   [
+    "What you offer",
+    "Links or HTML"
+   ],
+   [
+    "What makes you special",
+    "Prices, sales and promotions"
+   ],
+   [
+    "How long you have been in business",
+    "Gimmicky characters"
+   ],
+   [
+    "Your mission and history",
+    "Content unrelated to the business"
+   ]
+  ]
+ },
+ "google-business-profile-multiple-locations": {
+  "kind": "timeline",
+  "eyebrow": "Google Business Profile",
+  "title": "The bulk route for 10 or more locations",
+  "items": [
+   [
+    "Group",
+    "Create a business group"
+   ],
+   [
+    "Sheet",
+    "List every location"
+   ],
+   [
+    "Upload",
+    "Fix errors in the dashboard"
+   ],
+   [
+    "Verify",
+    "Request bulk verification"
+   ]
+  ]
+ },
+ "how-long-does-it-take-google-to-index-a-new-website": {
+  "kind": "timeline",
+  "eyebrow": "SEO basics",
+  "title": "From launch to indexed",
+  "items": [
+   [
+    "Launch",
+    "Pages live and linked"
+   ],
+   [
+    "Sitemap",
+    "Submitted in Search Console"
+   ],
+   [
+    "Crawl",
+    "A few days to a few weeks"
+   ],
+   [
+    "Check",
+    "URL Inspection or the indexing report"
+   ]
+  ]
+ },
+ "bing-places-for-business": {
+  "kind": "timeline",
+  "eyebrow": "SEO basics",
+  "title": "From search to a live Bing listing",
+  "items": [
+   [
+    "Search",
+    "Check Bing for an existing listing"
+   ],
+   [
+    "Claim or create",
+    "One listing per location"
+   ],
+   [
+    "Verify",
+    "PIN by phone, mail, email or text"
+   ],
+   [
+    "Publish",
+    "Usually 7 to 12 days in North America"
+   ]
+  ]
+ },
+ "nextdoor-business-page": {
+  "kind": "pillars",
+  "eyebrow": "SEO basics",
+  "title": "What a free page on Nextdoor holds",
+  "items": [
+   [
+    "Profile",
+    "Contact details and photos"
+   ],
+   [
+    "Recommendations",
+    "Word of mouth from neighbors"
+   ],
+   [
+    "Posts",
+    "Updates and expert advice"
+   ]
+  ],
+  "base": "Verification opens posting to the newsfeed"
+ },
+ "google-business-profile-q-a": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "What Google says about Q&A today",
+  "heads": [
+   "Google says",
+   "So for you"
+  ],
+  "items": [
+   [
+    "Select categories and regions only",
+    "Q&A may not appear"
+   ],
+   [
+    "Owners and managers answer",
+    "Answers come from your side"
+   ],
+   [
+    "US pilot for verified merchants",
+    "A Q&A button in the app"
+   ],
+   [
+    "No edits on mobile",
+    "Answer only when sure"
+   ]
+  ]
+ },
+ "how-to-show-up-in-near-me-searches": {
+  "kind": "pillars",
+  "eyebrow": "SEO basics",
+  "title": "What Google weighs in a local result",
+  "items": [
+   [
+    "Relevance",
+    "How well a profile matches the search"
+   ],
+   [
+    "Distance",
+    "How far the business is from the searcher"
+   ],
+   [
+    "Prominence",
+    "How well known the business is"
+   ]
+  ],
+  "base": "No way to request or pay for a better local ranking"
+ },
+ "google-guaranteed": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "The badge on Local Services Ads, then and now",
+  "heads": [
+   "Then",
+   "Now"
+  ],
+  "items": [
+   [
+    "More than one badge",
+    "One Google Verified badge"
+   ],
+   [
+    "Money back program",
+    "Discontinued"
+   ],
+   [
+    "Screening to qualify",
+    "Screening, then regular re-evaluation"
+   ]
+  ]
+ },
+ "how-to-remove-a-page-from-google-search": {
+  "kind": "timeline",
+  "eyebrow": "SEO basics",
+  "title": "Removing a page you own from Google",
+  "items": [
+   [
+    "Request",
+    "Temporarily remove URL in Search Console"
+   ],
+   [
+    "Hidden",
+    "About six months out of results"
+   ],
+   [
+    "Fix",
+    "404 or 410, a password or noindex"
+   ],
+   [
+    "Permanent",
+    "The page stays out after the block ends"
+   ]
+  ]
+ },
+ "google-knowledge-panel": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "Knowledge panel or Business Profile",
+  "heads": [
+   "Knowledge panel",
+   "Business Profile"
+  ],
+  "items": [
+   [
+    "People, places, organizations, things",
+    "Businesses with a location or service area"
+   ],
+   [
+    "Generated automatically",
+    "Created or claimed by the owner"
+   ],
+   [
+    "Claim it where the option appears",
+    "Verify it, then edit it"
+   ],
+   [
+    "Suggest changes through Feedback",
+    "Edit details directly"
+   ]
+  ]
+ },
+ "google-business-profile-performance": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "What the performance report counts",
+  "heads": [
+   "Finding you",
+   "Acting on it"
+  ],
+  "items": [
+   [
+    "Searches that showed the profile",
+    "Calls from the call button"
+   ],
+   [
+    "Unique views on Search and Maps",
+    "Direction requests"
+   ],
+   [
+    "Product and menu views",
+    "Website clicks and messages"
+   ]
+  ]
+ },
+ "google-business-profile-booking-link": {
+  "kind": "timeline",
+  "eyebrow": "Google Business Profile",
+  "title": "Adding a booking link to your profile",
+  "items": [
+   [
+    "Open",
+    "Your Business Profile on Search or Maps"
+   ],
+   [
+    "Select",
+    "Booking, then Add link"
+   ],
+   [
+    "Save",
+    "Enter the web address"
+   ],
+   [
+    "Prefer",
+    "Set the link that sits at the top"
+   ]
+  ]
+ },
+ "google-business-profile-products": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "Two ways to add products",
+  "heads": [
+   "Product editor",
+   "Local Inventory app"
+  ],
+  "items": [
+   [
+    "Products without barcodes",
+    "Products with UPC or EAN barcodes"
+   ],
+   [
+    "Added by hand",
+    "Synced from your point of sale"
+   ],
+   [
+    "Shopping ads policy applies",
+    "Eligible countries and store types"
+   ]
+  ]
+ },
  "what-is-eeat": {
   "kind": "pillars",
   "eyebrow": "Guide",

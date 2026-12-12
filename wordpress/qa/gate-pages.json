@@ -839,6 +839,356 @@
 "original": "413;v1.0, Nov 23, 2026",
 "trade": "jpg;filters;promotion"
 },
+"/blog/do-backlinks-still-matter/": {
+"kw": "do backlinks still matter;do backlinks work;do backlinks still matter in 2026",
+"type": "pillar",
+"example": "bike shop in portland",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "supplier;club;press"
+},
+"/blog/does-domain-age-matter/": {
+"kw": "does domain age matter;is domain age a ranking factor;does domain age affect seo",
+"type": "pillar",
+"example": "moving company in columbus",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "rebrand;tld;expired"
+},
+"/blog/does-bounce-rate-affect-seo/": {
+"kw": "does bounce rate affect seo;is bounce rate bad;is bounce rate a good metric",
+"type": "pillar",
+"example": "tutoring center in raleigh",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "enrollment;schedule;phone number"
+},
+"/blog/do-google-reviews-help-seo/": {
+"kw": "do google reviews help seo;does responding to google reviews help seo;do more google reviews help seo",
+"type": "pillar",
+"example": "pet groomer in tucson",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "grooming;appointment;reply"
+},
+"/blog/keyword-stuffing/": {
+"kw": "keyword stuffing;keyword stuffing example;keyword stuffing in seo",
+"type": "pillar",
+"example": "locksmith in omaha",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "lockout;rekey;suburbs"
+},
+"/blog/seo-myths/": {
+"kw": "seo myths;seo myths vs facts;common seo myths",
+"type": "pillar",
+"example": "physical therapist in milwaukee",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "clinic;therapy;appointment"
+},
+"/blog/does-google-crawl-javascript/": {
+"kw": "does google crawl javascript;can google index javascript generated content;does google crawler execute javascript",
+"type": "pillar",
+"example": "yoga studio in boulder",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "class schedule;booking widget;timetable"
+},
+"/blog/is-wordpress-good-for-seo/": {
+"kw": "is wordpress good for seo;is wordpress better for seo than wix;is wix or wordpress better for seo",
+"type": "pillar",
+"example": "bookkeeper in sacramento",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "theme;plugin;hosting"
+},
+"/blog/does-google-use-ai-to-answer-questions/": {
+"kw": "does google use ai to answer questions;does google use ai in search;does google use ai for every search",
+"type": "pillar",
+"example": "tree service in richmond",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "storm damage;stump;estimate"
+},
+"/blog/does-https-mean-safe/": {
+"kw": "does https mean safe;does https mean secure;does https mean encrypted",
+"type": "pillar",
+"example": "optometrist in albuquerque",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "eye exam;insurance;patient form"
+},
+"/blog/do-yelp-reviews-help-seo/": {
+"kw": "do yelp reviews help seo;does yelp help with seo;do facebook reviews help seo",
+"type": "pillar",
+"example": "chiropractor in portland",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "prominence;listing;rating"
+},
+"/blog/does-google-index-pdf-content/": {
+"kw": "does google index pdf content;does google index pdfs;does google crawl pdfs",
+"type": "pillar",
+"example": "accountant in kansas city",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "header;encoded;operator"
+},
+"/blog/subdomain-vs-subfolder/": {
+"kw": "subdomain vs subfolder;subdomain vs subfolder seo;subdomain vs subdirectory for seo",
+"type": "pillar",
+"example": "bakery in minneapolis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "host;property;maintenance"
+},
+"/blog/discovered-currently-not-indexed/": {
+"kw": "discovered currently not indexed;discovered currently not indexed how to fix;discovered currently not indexed meaning",
+"type": "pillar",
+"example": "physical therapist in raleigh",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "overload;rescheduled;hosting"
+},
+"/blog/excluded-by-noindex-tag/": {
+"kw": "excluded by noindex tag;excluded by noindex tag how to fix;excluded by noindex tag google search console",
+"type": "pillar",
+"example": "moving company in austin",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "header;setting;inspection"
+},
+"/blog/alternate-page-with-proper-canonical-tag/": {
+"kw": "alternate page with proper canonical tag;alternate page with proper canonical tag meaning;alternate page with proper canonical tag how to fix",
+"type": "pillar",
+"example": "auto repair shop in columbus",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "amp;mobile;inspection"
+},
+"/blog/duplicate-without-user-selected-canonical/": {
+"kw": "duplicate without user-selected canonical;duplicate without user-selected canonical meaning;duplicate without user-selected canonical how to fix",
+"type": "pillar",
+"example": "veterinarian in tucson",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "inspection;redirect;tracking"
+},
+"/blog/blocked-by-robots-txt/": {
+"kw": "blocked by robots.txt;blocked by robots.txt how to fix;blocked by robots.txt meaning",
+"type": "pillar",
+"example": "tree service in sacramento",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "disallow;crawl;password"
+},
+"/blog/server-error-5xx/": {
+"kw": "server error 5xx;server error 5xx google search console;server error 5xx how to fix",
+"type": "pillar",
+"example": "cleaning company in baltimore",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "firewall;timeout;transient"
+},
+"/blog/sitemap-could-not-be-read/": {
+"kw": "sitemap could not be read;sitemap could not be read general http error;sitemap could not be read google search console",
+"type": "pillar",
+"example": "pool service in orlando",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "fetch;resubmit;manual"
+},
+"/blog/not-found-404-google-search-console/": {
+"kw": "not found 404 google search console;how to fix not found 404 error in google search console;404 not found meaning",
+"type": "pillar",
+"example": "florist in spokane",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "redirect;sitemap;validate fix"
+},
+"/blog/this-site-may-be-hacked/": {
+"kw": "this site may be hacked;this site may be hacked google;this site may be hacked meaning",
+"type": "pillar",
+"example": "orthodontist in boise",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "security issues;request a review;spam"
+},
+"/blog/website-hacked-what-to-do/": {
+"kw": "website hacked what to do;what to do if website hacked;wordpress website hacked what to do",
+"type": "pillar",
+"example": "bakery in savannah",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "backup;passwords;hoster"
+},
+"/blog/google-penalty-check/": {
+"kw": "google penalty check;google penalty checker free;manual action report",
+"type": "pillar",
+"example": "moving company in omaha",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "manual actions;reconsideration;spam policies"
+},
+"/blog/google-search-console-errors/": {
+"kw": "google search console errors;google search console errors list;google search console problem",
+"type": "pillar",
+"example": "landscaper in raleigh",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "page indexing;url inspection;validate fix"
+},
+"/blog/ai-overviews-not-showing-up/": {
+"kw": "ai overviews not showing up;ai overview not showing up on google;ai overviews not working",
+"type": "pillar",
+"example": "chiropractor in madison",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "snippet;indexed;web filter"
+},
+"/blog/google-maps-pin-wrong-location/": {
+"kw": "google maps pin wrong location;google maps change pin location;how to remove wrong location on google maps",
+"type": "pillar",
+"example": "auto repair shop in el paso",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "adjust;business location;service area"
+},
+"/blog/google-business-profile-phone-number/": {
+"kw": "google business profile phone number;google business profile phone number not showing;google business profile phone number verification",
+"type": "pillar",
+"example": "locksmith in albuquerque",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "call center;premium;sms"
+},
+"/blog/temporarily-closed-google-maps/": {
+"kw": "temporarily closed google maps;temporarily closed google business profile;temporarily closed google maps meaning",
+"type": "pillar",
+"example": "ice cream shop in duluth",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "special hours;7 days;reopen"
+},
+"/blog/permanently-closed-google-maps/": {
+"kw": "permanently closed google maps;remove permanently closed google maps;how to change permanently closed on google maps",
+"type": "pillar",
+"example": "hair salon in fresno",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "reopen;new location;operating status"
+},
+"/blog/ssl-certificate-expired/": {
+"kw": "ssl certificate expired;ssl certificate expired how to fix;ssl certificate expired meaning",
+"type": "pillar",
+"example": "dentist in omaha",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "renew;certbot;https"
+},
+"/blog/domain-expired/": {
+"kw": "domain expired;domain expired meaning;domain expired check",
+"type": "pillar",
+"example": "roofer in tulsa",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "registrar;redemption;whois"
+},
+"/blog/google-analytics-not-tracking/": {
+"kw": "google analytics not tracking;google analytics not showing data;google analytics not working",
+"type": "pillar",
+"example": "yoga studio in boise",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "tag;realtime;stream"
+},
+"/blog/why-is-my-website-slow/": {
+"kw": "why is my website slow;why is my website slow on mobile;why is my website slow to load",
+"type": "pillar",
+"example": "landscaper in raleigh",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "image;javascript;server"
+},
+"/blog/google-business-profile-address-change/": {
+"kw": "google business profile address change;google business profile address requirements;google business profile address",
+"type": "pillar",
+"example": "chiropractor in spokane",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "verify;pin;signage"
+},
+"/blog/google-business-profile-ownership-request/": {
+"kw": "google business profile ownership request;google business profile owner vs manager;google business profile ownership transfer",
+"type": "pillar",
+"example": "pet groomer in madison",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "primary owner;manager;request"
+},
+"/blog/delete-google-business-profile-permanently/": {
+"kw": "delete google business profile permanently;delete google business profile;disable google business profile",
+"type": "pillar",
+"example": "tailor in richmond",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "permanently closed;managers;re-verify"
+},
+"/blog/google-business-profile-description/": {
+"kw": "google business profile description;google business profile description example;google business profile description character limit",
+"type": "pillar",
+"example": "bike shop in tucson",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "750 characters;links;history"
+},
+"/blog/google-business-profile-multiple-locations/": {
+"kw": "google business profile multiple locations;google business profile add multiple locations;can a google business profile have multiple locations",
+"type": "pillar",
+"example": "car wash in el paso",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "spreadsheet;chain;business group"
+},
+"/blog/how-long-does-it-take-google-to-index-a-new-website/": {
+"kw": "how long does it take google to index a new website;how long does it take google to index a page;how long does it take google to index",
+"type": "pillar",
+"example": "electrician in des moines",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "sitemap;crawl;url inspection"
+},
+"/blog/bing-places-for-business/": {
+"kw": "bing places for business;bing places for business sign up;bing places for business listing",
+"type": "pillar",
+"example": "roofer in omaha",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "roofer;postcard;publish cycle"
+},
+"/blog/nextdoor-business-page/": {
+"kw": "nextdoor business page;nextdoor business page free;nextdoor business page verification",
+"type": "pillar",
+"example": "house painter in raleigh",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "painter;recommendations;documents"
+},
+"/blog/google-business-profile-q-a/": {
+"kw": "google business profile q&a;google business profile q&a section;add q&a to google business profile",
+"type": "pillar",
+"example": "pet groomer in portland",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "groomer;attribute questions;yes or no"
+},
+"/blog/how-to-show-up-in-near-me-searches/": {
+"kw": "how to show up in near me searches;near me searches;google near me searches",
+"type": "pillar",
+"example": "locksmith in sacramento",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "locksmith;location;service area"
+},
+"/blog/google-guaranteed/": {
+"kw": "google guaranteed;google guaranteed badge;google guaranteed business",
+"type": "pillar",
+"example": "house cleaner in columbus",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "cleaner;screening;badge"
+},
+"/blog/how-to-remove-a-page-from-google-search/": {
+"kw": "how to remove a page from google search;how to remove old website from google search;outdated content removal tool",
+"type": "pillar",
+"example": "caterer in richmond",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "caterer;404;noindex"
+},
+"/blog/google-knowledge-panel/": {
+"kw": "google knowledge panel;how to get a knowledge panel on google;google knowledge panel claim",
+"type": "pillar",
+"example": "architect in minneapolis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "architect;knowledge graph;feedback"
+},
+"/blog/google-business-profile-performance/": {
+"kw": "google business profile performance;google business profile performance report;google business profile performance metrics",
+"type": "pillar",
+"example": "physical therapist in tucson",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "therapist;calls;date range"
+},
+"/blog/google-business-profile-booking-link/": {
+"kw": "google business profile booking link;google business profile add booking link;google business profile reservation link",
+"type": "pillar",
+"example": "massage therapist in kansas city",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "appointment;preferred link;provider"
+},
+"/blog/google-business-profile-products/": {
+"kw": "google business profile products;google business profile products and services;google business profile add products",
+"type": "pillar",
+"example": "hardware store in boise",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "barcodes;product editor;point of sale"
+},
 "/guides/": {
 "kw": "seo guide;seo for beginners;how to do seo",
 "type": "hub",
