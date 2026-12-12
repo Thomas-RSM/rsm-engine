@@ -1,0 +1,9361 @@
+{
+ "seo": {
+  "kind": "lanes",
+  "eyebrow": "Service",
+  "title": "SEO",
+  "items": [
+   [
+    "The search map",
+    "The question"
+   ],
+   [
+    "Technical health",
+    "Read"
+   ],
+   [
+    "Pages and copy",
+    "Read"
+   ],
+   [
+    "Listings and mentions",
+    "Confirm"
+   ],
+   [
+    "Conversion",
+    "Choose"
+   ],
+   [
+    "Tracking and reports",
+    "Choose"
+   ]
+  ]
+ },
+ "local-seo": {
+  "kind": "lanes",
+  "eyebrow": "Service",
+  "title": "Local SEO",
+  "items": [
+   [
+    "Google Business Profile",
+    "Confirm"
+   ],
+   [
+    "Reviews",
+    "Confirm and Choose"
+   ],
+   [
+    "Local listings",
+    "Confirm"
+   ],
+   [
+    "Local pages",
+    "Read"
+   ],
+   [
+    "Local markup",
+    "Read"
+   ],
+   [
+    "Call tracking",
+    "Choose"
+   ]
+  ]
+ },
+ "ai-seo": {
+  "kind": "lanes",
+  "eyebrow": "Service",
+  "title": "AI SEO",
+  "items": [
+   [
+    "AI answer tracking",
+    "Choose"
+   ],
+   [
+    "Quotable facts",
+    "Read"
+   ],
+   [
+    "Answer blocks and questions",
+    "Read"
+   ],
+   [
+    "Crawler access and llms.txt",
+    "Read"
+   ],
+   [
+    "Independent mentions",
+    "Confirm"
+   ],
+   [
+    "Accuracy fixes",
+    "Confirm"
+   ]
+  ]
+ },
+ "answer-engine-optimization": {
+  "kind": "lanes",
+  "eyebrow": "Service",
+  "title": "Answer engine optimization",
+  "items": [
+   [
+    "The question list",
+    "The question"
+   ],
+   [
+    "Answer blocks",
+    "Read"
+   ],
+   [
+    "Question sections",
+    "Read"
+   ],
+   [
+    "Question markup",
+    "Read"
+   ],
+   [
+    "Verified facts",
+    "Read"
+   ],
+   [
+    "Answer checks",
+    "Choose"
+   ]
+  ]
+ },
+ "generative-engine-optimization": {
+  "kind": "lanes",
+  "eyebrow": "Service",
+  "title": "Generative engine optimization",
+  "items": [
+   [
+    "A facts page",
+    "Read"
+   ],
+   [
+    "Original figures",
+    "Read"
+   ],
+   [
+    "Entity consistency",
+    "Confirm"
+   ],
+   [
+    "Earned mentions",
+    "Confirm"
+   ],
+   [
+    "Review presence",
+    "Confirm"
+   ],
+   [
+    "Citation tracking",
+    "Choose"
+   ]
+  ]
+ },
+ "ai-overview-optimization": {
+  "kind": "lanes",
+  "eyebrow": "Service",
+  "title": "AI Overview optimization",
+  "items": [
+   [
+    "Indexing",
+    "Read"
+   ],
+   [
+    "Direct answers",
+    "Read"
+   ],
+   [
+    "Structured facts",
+    "Read"
+   ],
+   [
+    "Supporting sources",
+    "Confirm"
+   ],
+   [
+    "Overview tracking",
+    "Choose"
+   ],
+   [
+    "Page upkeep",
+    "Read"
+   ]
+  ]
+ },
+ "chatgpt-seo": {
+  "kind": "lanes",
+  "eyebrow": "Service",
+  "title": "ChatGPT SEO",
+  "items": [
+   [
+    "Crawler access",
+    "Read"
+   ],
+   [
+    "A page it can lift from",
+    "Read"
+   ],
+   [
+    "Bing presence",
+    "Read"
+   ],
+   [
+    "Mentions that match",
+    "Confirm"
+   ],
+   [
+    "Recent reviews",
+    "Confirm and Choose"
+   ],
+   [
+    "Prompt tracking",
+    "Choose"
+   ]
+  ]
+ },
+ "google-business-profile-optimization": {
+  "kind": "lanes",
+  "eyebrow": "Service",
+  "title": "Google Business Profile optimization",
+  "items": [
+   [
+    "Categories",
+    "Read"
+   ],
+   [
+    "Services and areas",
+    "Read"
+   ],
+   [
+    "Name, address, phone",
+    "Confirm"
+   ],
+   [
+    "Photos",
+    "Choose"
+   ],
+   [
+    "Posts and questions",
+    "Choose"
+   ],
+   [
+    "Reviews",
+    "Confirm and Choose"
+   ]
+  ]
+ },
+ "technical-seo": {
+  "kind": "lanes",
+  "eyebrow": "Service",
+  "title": "Technical SEO",
+  "items": [
+   [
+    "Crawling",
+    "Read"
+   ],
+   [
+    "Indexing",
+    "Read"
+   ],
+   [
+    "Speed",
+    "Read and Choose"
+   ],
+   [
+    "Mobile layout",
+    "Choose"
+   ],
+   [
+    "Structure",
+    "Read"
+   ],
+   [
+    "Markup",
+    "Read"
+   ]
+  ]
+ },
+ "content-marketing": {
+  "kind": "lanes",
+  "eyebrow": "Service",
+  "title": "Content marketing",
+  "items": [
+   [
+    "The keyword map",
+    "Read"
+   ],
+   [
+    "Service pages",
+    "Read and Choose"
+   ],
+   [
+    "Guides",
+    "Read"
+   ],
+   [
+    "Answer blocks",
+    "Read"
+   ],
+   [
+    "A fact register",
+    "Confirm"
+   ],
+   [
+    "Upkeep",
+    "Read"
+   ]
+  ]
+ },
+ "link-building": {
+  "kind": "lanes",
+  "eyebrow": "Service",
+  "title": "Link building",
+  "items": [
+   [
+    "A link audit",
+    "Confirm"
+   ],
+   [
+    "Listings",
+    "Confirm"
+   ],
+   [
+    "Local mentions",
+    "Confirm"
+   ],
+   [
+    "Trade mentions",
+    "Confirm"
+   ],
+   [
+    "Something worth citing",
+    "Read and Confirm"
+   ],
+   [
+    "Unlinked mentions",
+    "Confirm"
+   ]
+  ]
+ },
+ "social-media-marketing": {
+  "kind": "lanes",
+  "eyebrow": "Service",
+  "title": "Social media marketing",
+  "items": [
+   [
+    "Network choice",
+    "Choose"
+   ],
+   [
+    "Complete profiles",
+    "Confirm"
+   ],
+   [
+    "A posting rhythm",
+    "Choose"
+   ],
+   [
+    "Searchable captions",
+    "Read"
+   ],
+   [
+    "Replies",
+    "Choose"
+   ],
+   [
+    "Short video",
+    "Read and Choose"
+   ]
+  ]
+ },
+ "reputation-management": {
+  "kind": "lanes",
+  "eyebrow": "Service",
+  "title": "Reputation management",
+  "items": [
+   [
+    "The ask",
+    "Choose"
+   ],
+   [
+    "The platforms",
+    "Confirm"
+   ],
+   [
+    "Replies",
+    "Choose"
+   ],
+   [
+    "Bad reviews",
+    "Choose"
+   ],
+   [
+    "Fake reviews",
+    "Confirm"
+   ],
+   [
+    "What they say",
+    "Choose"
+   ]
+  ]
+ },
+ "voice-search-optimization": {
+  "kind": "lanes",
+  "eyebrow": "Service",
+  "title": "Voice search optimization",
+  "items": [
+   [
+    "Google Business Profile",
+    "Confirm"
+   ],
+   [
+    "Apple Business Connect",
+    "Confirm"
+   ],
+   [
+    "Bing Places and Yelp",
+    "Confirm"
+   ],
+   [
+    "Spoken questions",
+    "Read"
+   ],
+   [
+    "Opening hours",
+    "Read"
+   ],
+   [
+    "Speed on phones",
+    "Read"
+   ]
+  ]
+ },
+ "ecommerce-seo": {
+  "kind": "lanes",
+  "eyebrow": "Service",
+  "title": "Ecommerce SEO",
+  "items": [
+   [
+    "Category pages",
+    "Read"
+   ],
+   [
+    "Product pages",
+    "Read and Choose"
+   ],
+   [
+    "Filters and duplicates",
+    "Read"
+   ],
+   [
+    "Product markup",
+    "Read"
+   ],
+   [
+    "Merchant Center",
+    "Confirm"
+   ],
+   [
+    "Buyer questions",
+    "Read and Choose"
+   ]
+  ]
+ },
+ "b2b-seo": {
+  "kind": "lanes",
+  "eyebrow": "Service",
+  "title": "B2B SEO",
+  "items": [
+   [
+    "The buying map",
+    "Read"
+   ],
+   [
+    "Problem pages",
+    "Read"
+   ],
+   [
+    "Solution pages",
+    "Read and Choose"
+   ],
+   [
+    "Comparison pages",
+    "Read and Choose"
+   ],
+   [
+    "Proof",
+    "Confirm"
+   ],
+   [
+    "Industry mentions",
+    "Confirm"
+   ]
+  ]
+ },
+ "small-business-seo": {
+  "kind": "lanes",
+  "eyebrow": "Service",
+  "title": "Small business SEO",
+  "items": [
+   [
+    "A keyword map",
+    "Read"
+   ],
+   [
+    "Site fixes",
+    "Read"
+   ],
+   [
+    "Service pages",
+    "Read and Choose"
+   ],
+   [
+    "Google Business Profile",
+    "Confirm"
+   ],
+   [
+    "Listings and reviews",
+    "Confirm and Choose"
+   ],
+   [
+    "AI answers",
+    "Choose"
+   ]
+  ]
+ },
+ "lead-generation": {
+  "kind": "lanes",
+  "eyebrow": "Service",
+  "title": "Lead generation",
+  "items": [
+   [
+    "Relevant searches",
+    "Read"
+   ],
+   [
+    "Landing pages",
+    "Read and Choose"
+   ],
+   [
+    "Google Business Profile",
+    "Confirm"
+   ],
+   [
+    "The contact path",
+    "Choose"
+   ],
+   [
+    "Call and form tracking",
+    "Choose"
+   ],
+   [
+    "Your verdict",
+    "Choose"
+   ]
+  ]
+ },
+ "digital-marketing": {
+  "kind": "lanes",
+  "eyebrow": "Service",
+  "title": "Digital marketing",
+  "items": [
+   [
+    "Search",
+    "Read"
+   ],
+   [
+    "AI answers",
+    "Read and Confirm"
+   ],
+   [
+    "Google Business Profile",
+    "Confirm"
+   ],
+   [
+    "Social profiles",
+    "Confirm and Choose"
+   ],
+   [
+    "Reviews",
+    "Choose"
+   ],
+   [
+    "The website",
+    "Read and Choose"
+   ]
+  ]
+ },
+ "web-design": {
+  "kind": "lanes",
+  "eyebrow": "Service",
+  "title": "Web design",
+  "items": [
+   [
+    "The site map",
+    "Read"
+   ],
+   [
+    "Page layouts",
+    "Choose"
+   ],
+   [
+    "The words",
+    "Read"
+   ],
+   [
+    "Phone-first design",
+    "Choose"
+   ],
+   [
+    "The contact path",
+    "Choose"
+   ],
+   [
+    "Accessibility",
+    "Read and Choose"
+   ]
+  ]
+ },
+ "web-development": {
+  "kind": "lanes",
+  "eyebrow": "Service",
+  "title": "Web development",
+  "items": [
+   [
+    "Clean markup",
+    "Read"
+   ],
+   [
+    "Speed",
+    "Read and Choose"
+   ],
+   [
+    "Content system",
+    "Read"
+   ],
+   [
+    "Structured data",
+    "Read"
+   ],
+   [
+    "Forms and tracking",
+    "Choose"
+   ],
+   [
+    "Launch and redirects",
+    "Read"
+   ]
+  ]
+ },
+ "app-development": {
+  "kind": "lanes",
+  "eyebrow": "Service",
+  "title": "App development",
+  "items": [
+   [
+    "The task list",
+    "Choose"
+   ],
+   [
+    "Screen designs",
+    "Choose"
+   ],
+   [
+    "The build",
+    "Choose"
+   ],
+   [
+    "Store listings",
+    "Read"
+   ],
+   [
+    "A public web page",
+    "Read"
+   ],
+   [
+    "Maintenance",
+    "Choose"
+   ]
+  ]
+ },
+ "custom-crm": {
+  "kind": "lanes",
+  "eyebrow": "Service",
+  "title": "Custom CRM",
+  "items": [
+   [
+    "Your process, written down",
+    "Choose"
+   ],
+   [
+    "Lead capture",
+    "Choose"
+   ],
+   [
+    "Source tracking",
+    "Choose"
+   ],
+   [
+    "Follow-up reminders",
+    "Choose"
+   ],
+   [
+    "Review requests",
+    "Confirm and Choose"
+   ],
+   [
+    "Reports",
+    "Choose"
+   ]
+  ]
+ },
+ "design": {
+  "kind": "lanes",
+  "eyebrow": "Service",
+  "title": "Graphic design",
+  "items": [
+   [
+    "The logo",
+    "Choose"
+   ],
+   [
+    "Colors and type",
+    "Choose"
+   ],
+   [
+    "A brand sheet",
+    "Confirm"
+   ],
+   [
+    "Profile images",
+    "Confirm"
+   ],
+   [
+    "Website graphics",
+    "Read and Choose"
+   ],
+   [
+    "Print",
+    "Choose"
+   ]
+  ]
+ },
+ "keyword-cannibalization": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "One search, two pages: the fault and the fix",
+  "heads": [
+   "Before: pages chasing the search",
+   "After: one page owns it"
+  ],
+  "items": [
+   [
+    "Service page + two posts",
+    "Service page, posts merged in"
+   ],
+   [
+    "Two city pages, same wording",
+    "One page per city, own facts"
+   ],
+   [
+    "Old guide + new guide",
+    "New guide, old one redirected"
+   ],
+   [
+    "Home page + service page",
+    "Service page; home links to it"
+   ]
+  ]
+ },
+ "featured-snippets": {
+  "kind": "pairs",
+  "eyebrow": "Answer engines",
+  "title": "Four kinds of featured snippet",
+  "heads": [
+   "The search asks",
+   "Google shows"
+  ],
+  "items": [
+   [
+    "What is it?",
+    "A short paragraph"
+   ],
+   [
+    "How do I do it?",
+    "A numbered list"
+   ],
+   [
+    "Which one, or how much?",
+    "A table"
+   ],
+   [
+    "Show me how",
+    "A video, cued to the moment"
+   ]
+  ]
+ },
+ "people-also-ask": {
+  "kind": "timeline",
+  "eyebrow": "Answer engines",
+  "title": "From one search to a list of pages to write",
+  "items": [
+   [
+    "Search",
+    "Type your main service"
+   ],
+   [
+    "Open",
+    "Click each entry in the box"
+   ],
+   [
+    "Collect",
+    "Write down what appears"
+   ],
+   [
+    "Match",
+    "Give each one a page"
+   ]
+  ]
+ },
+ "faq-schema": {
+  "kind": "pairs",
+  "eyebrow": "Answer engines",
+  "title": "What the reader sees, and what the code says",
+  "heads": [
+   "On the page",
+   "In the markup"
+  ],
+  "items": [
+   [
+    "The list of questions",
+    "FAQPage"
+   ],
+   [
+    "One question",
+    "Question, with a name"
+   ],
+   [
+    "The reply beneath it",
+    "acceptedAnswer, with text"
+   ],
+   [
+    "All of them together",
+    "mainEntity"
+   ]
+  ]
+ },
+ "zero-click-searches": {
+  "kind": "pairs",
+  "eyebrow": "Answer engines",
+  "title": "No click does not mean no customer",
+  "heads": [
+   "What the searcher did",
+   "What the business got"
+  ],
+  "items": [
+   [
+    "Tapped “Call” on the map listing",
+    "A phone call"
+   ],
+   [
+    "Asked for directions",
+    "A visit"
+   ],
+   [
+    "Read the hours and came in",
+    "A walk-in"
+   ],
+   [
+    "Read an answer naming the firm",
+    "A name remembered"
+   ]
+  ]
+ },
+ "how-to-write-for-ai-search": {
+  "kind": "timeline",
+  "eyebrow": "Answer engines",
+  "title": "The order of a page an assistant can quote",
+  "items": [
+   [
+    "Heading",
+    "The question, as asked"
+   ],
+   [
+    "First lines",
+    "The answer, complete"
+   ],
+   [
+    "Then",
+    "Detail, steps, a table"
+   ],
+   [
+    "Last",
+    "Who wrote it, and when"
+   ]
+  ]
+ },
+ "schema-markup-for-local-business": {
+  "kind": "pairs",
+  "eyebrow": "Answer engines",
+  "title": "What a local business tells engines in code",
+  "heads": [
+   "The fact",
+   "The property that carries it"
+  ],
+  "items": [
+   [
+    "What kind of business",
+    "A type, such as Dentist or Plumber"
+   ],
+   [
+    "Where it is",
+    "address and geo"
+   ],
+   [
+    "When it is open",
+    "openingHoursSpecification"
+   ],
+   [
+    "Where else it appears",
+    "sameAs"
+   ]
+  ]
+ },
+ "brand-mentions-seo": {
+  "kind": "pillars",
+  "eyebrow": "Answer engines",
+  "title": "Three places a local name gets mentioned",
+  "items": [
+   [
+    "Local press",
+    "News and community sites"
+   ],
+   [
+    "Trade bodies",
+    "Associations and licensing lists"
+   ],
+   [
+    "Other businesses",
+    "Suppliers, partners, sponsors"
+   ]
+  ],
+  "base": "The same name, address and trade every time"
+ },
+ "ai-overview-traffic-drop": {
+  "kind": "pairs",
+  "eyebrow": "AI Overviews",
+  "title": "Two kinds of drop, read from Search Console",
+  "heads": [
+   "What the report shows",
+   "What it usually means"
+  ],
+  "items": [
+   [
+    "Position steady, clicks down",
+    "An AI Overview is answering first"
+   ],
+   [
+    "Position down, clicks down",
+    "A ranking loss, with another cause"
+   ],
+   [
+    "Shown less often",
+    "The page left the results"
+   ],
+   [
+    "Only “what is” pages hit",
+    "Informational searches, summarized"
+   ]
+  ]
+ },
+ "how-to-track-ai-overview-traffic": {
+  "kind": "pairs",
+  "eyebrow": "AI Overviews",
+  "title": "What each free tool can and cannot show",
+  "heads": [
+   "The tool",
+   "What it tells you"
+  ],
+  "items": [
+   [
+    "Search Console",
+    "AI Overview and AI Mode clicks and impressions"
+   ],
+   [
+    "Analytics",
+    "Visits from AI assistants, by referrer"
+   ],
+   [
+    "Your own searches",
+    "Whether you are cited, one search at a time"
+   ],
+   [
+    "Asking customers",
+    "How they really found you"
+   ]
+  ]
+ },
+ "featured-snippets-vs-ai-overview": {
+  "kind": "pairs",
+  "eyebrow": "AI Overviews",
+  "title": "Two answers above the results, side by side",
+  "heads": [
+   "Featured snippet",
+   "AI Overview"
+  ],
+  "items": [
+   [
+    "Quotes one page, word for word",
+    "Writes new text from several pages"
+   ],
+   [
+    "One source link",
+    "A handful of source links"
+   ],
+   [
+    "Chosen from top results",
+    "Drawn from a wider set"
+   ],
+   [
+    "Short and fixed",
+    "Longer, and can be expanded"
+   ]
+  ]
+ },
+ "how-to-appear-in-google-ai-mode": {
+  "kind": "timeline",
+  "eyebrow": "AI Overviews",
+  "title": "What AI Mode does with one question",
+  "items": [
+   [
+    "Splits",
+    "One question becomes several searches"
+   ],
+   [
+    "Searches",
+    "Each is run across the web"
+   ],
+   [
+    "Reads",
+    "Pages that answer a part are pulled in"
+   ],
+   [
+    "Replies",
+    "A written answer, with links"
+   ]
+  ]
+ },
+ "what-is-llms-txt": {
+  "kind": "pairs",
+  "eyebrow": "AI Overviews",
+  "title": "Two files at the root of a website",
+  "heads": [
+   "robots.txt",
+   "llms.txt"
+  ],
+  "items": [
+   [
+    "Rules: where crawlers may go",
+    "A guide: which pages matter"
+   ],
+   [
+    "Read by all major crawlers",
+    "Read by few, promised by none"
+   ],
+   [
+    "An old, settled standard",
+    "A proposal, still young"
+   ],
+   [
+    "Mistakes can hide a site",
+    "Mistakes cost little"
+   ]
+  ]
+ },
+ "how-to-rank-in-perplexity": {
+  "kind": "timeline",
+  "eyebrow": "AI Overviews",
+  "title": "How Perplexity builds one answer",
+  "items": [
+   [
+    "Searches",
+    "Runs live web searches"
+   ],
+   [
+    "Selects",
+    "Picks a few pages to read"
+   ],
+   [
+    "Writes",
+    "Composes a reply from them"
+   ],
+   [
+    "Cites",
+    "Numbers each source it used"
+   ]
+  ]
+ },
+ "how-to-rank-in-gemini": {
+  "kind": "pillars",
+  "eyebrow": "AI Overviews",
+  "title": "Three things Gemini can draw on",
+  "items": [
+   [
+    "Google Search",
+    "Pages Google has indexed"
+   ],
+   [
+    "Business Profiles",
+    "Hours, reviews and services"
+   ],
+   [
+    "Its training",
+    "What it learned from the web"
+   ]
+  ],
+  "base": "The same business details, stated the same way everywhere"
+ },
+ "copilot-seo": {
+  "kind": "timeline",
+  "eyebrow": "AI Overviews",
+  "title": "The path from your site to a Copilot answer",
+  "items": [
+   [
+    "Crawled",
+    "Your pages enter the Bing index"
+   ],
+   [
+    "Ranked",
+    "Pages are ordered for a search"
+   ],
+   [
+    "Copilot reads",
+    "It draws on those results"
+   ],
+   [
+    "Copilot replies",
+    "With links to its sources"
+   ]
+  ]
+ },
+ "should-i-block-gptbot": {
+  "kind": "pairs",
+  "eyebrow": "AI Overviews",
+  "title": "Three OpenAI crawlers, three purposes",
+  "heads": [
+   "The crawler",
+   "What it is for"
+  ],
+  "items": [
+   [
+    "GPTBot",
+    "Collecting text to train models"
+   ],
+   [
+    "OAI-SearchBot",
+    "Finding pages for ChatGPT search"
+   ],
+   [
+    "ChatGPT-User",
+    "Fetching a page a user asked about"
+   ]
+  ]
+ },
+ "ai-search-visibility": {
+  "kind": "pairs",
+  "eyebrow": "AI Overviews",
+  "title": "Four things worth recording each month",
+  "heads": [
+   "What to record",
+   "What it tells you"
+  ],
+  "items": [
+   [
+    "Named or not",
+    "Whether the assistant knows you"
+   ],
+   [
+    "Cited or not",
+    "Whether your pages are its source"
+   ],
+   [
+    "What it said",
+    "Whether the facts are right"
+   ],
+   [
+    "Who else was named",
+    "Who you are being compared with"
+   ]
+  ]
+ },
+ "google-business-profile-suspended": {
+  "kind": "timeline",
+  "eyebrow": "Trust",
+  "title": "The order that gets a profile back",
+  "items": [
+   [
+    "Stop",
+    "Make no more edits"
+   ],
+   [
+    "Find",
+    "Identify the rule broken"
+   ],
+   [
+    "Gather",
+    "Collect proof the business is real"
+   ],
+   [
+    "Appeal",
+    "Once, with everything attached"
+   ]
+  ]
+ },
+ "what-is-ymyl": {
+  "kind": "pillars",
+  "eyebrow": "Trust",
+  "title": "Four areas Google treats with extra care",
+  "items": [
+   [
+    "Health",
+    "Medical and dental advice"
+   ],
+   [
+    "Money",
+    "Tax, loans, investing"
+   ],
+   [
+    "Safety",
+    "Wiring, gas, structures"
+   ],
+   [
+    "Rights",
+    "Legal and civic matters"
+   ]
+  ],
+  "base": "A wrong answer here can do real harm"
+ },
+ "author-bio-seo": {
+  "kind": "timeline",
+  "eyebrow": "Trust",
+  "title": "Four parts of a useful author bio",
+  "items": [
+   [
+    "Name",
+    "A real person, in full"
+   ],
+   [
+    "Standing",
+    "Role, license, years"
+   ],
+   [
+    "Relevance",
+    "Why they know this subject"
+   ],
+   [
+    "Link",
+    "To a fuller profile page"
+   ]
+  ]
+ },
+ "about-us-page-seo": {
+  "kind": "pillars",
+  "eyebrow": "Trust",
+  "title": "What an About page has to establish",
+  "items": [
+   [
+    "Who",
+    "Owners and staff, by name"
+   ],
+   [
+    "Where",
+    "Address or area served"
+   ],
+   [
+    "Since when",
+    "Founding year and history"
+   ]
+  ],
+  "base": "Details that match every other listing"
+ },
+ "quality-rater-guidelines": {
+  "kind": "pairs",
+  "eyebrow": "Trust",
+  "title": "Two questions raters answer about a page",
+  "heads": [
+   "The rating",
+   "What it asks"
+  ],
+  "items": [
+   [
+    "Page Quality",
+    "How well does the page achieve its purpose?"
+   ],
+   [
+    "Needs Met",
+    "Did the result satisfy this search?"
+   ],
+   [
+    "Lowest to Highest",
+    "The Page Quality scale"
+   ],
+   [
+    "Fails to Fully Meets",
+    "The Needs Met scale"
+   ]
+  ]
+ },
+ "helpful-content-update": {
+  "kind": "timeline",
+  "eyebrow": "Trust",
+  "title": "From a named update to part of the core",
+  "items": [
+   [
+    "August 2022",
+    "Helpful content update launches"
+   ],
+   [
+    "September 2023",
+    "A large update hits many sites"
+   ],
+   [
+    "March 2024",
+    "Folded into core ranking systems"
+   ],
+   [
+    "Today",
+    "No separate update, same test"
+   ]
+  ]
+ },
+ "how-to-get-more-google-reviews": {
+  "kind": "timeline",
+  "eyebrow": "Trust",
+  "title": "The asking habit, step by step",
+  "items": [
+   [
+    "Finish",
+    "The job is done and the customer is pleased"
+   ],
+   [
+    "Ask",
+    "In person, by name"
+   ],
+   [
+    "Send",
+    "The review link, the same day"
+   ],
+   [
+    "Reply",
+    "Thank them publicly"
+   ]
+  ]
+ },
+ "how-to-respond-to-negative-reviews": {
+  "kind": "timeline",
+  "eyebrow": "Trust",
+  "title": "A reply in four sentences",
+  "items": [
+   [
+    "Thank",
+    "For taking the time"
+   ],
+   [
+    "Acknowledge",
+    "What went wrong, plainly"
+   ],
+   [
+    "Act",
+    "What you have done or will do"
+   ],
+   [
+    "Invite",
+    "A name and number to call"
+   ]
+  ]
+ },
+ "nap-consistency": {
+  "kind": "pairs",
+  "eyebrow": "Trust",
+  "title": "What matters, and what does not",
+  "heads": [
+   "The difference",
+   "Does it matter?"
+  ],
+  "items": [
+   [
+    "An old phone number on one listing",
+    "Yes. Fix it"
+   ],
+   [
+    "Two versions of the business name",
+    "Yes. Choose one"
+   ],
+   [
+    "A previous address still online",
+    "Yes. Update or remove"
+   ],
+   [
+    "“St” on one site, “Street” on another",
+    "No. Engines cope"
+   ]
+  ]
+ },
+ "local-citations": {
+  "kind": "pillars",
+  "eyebrow": "Trust",
+  "title": "Three tiers of listing, in order of weight",
+  "items": [
+   [
+    "Core platforms",
+    "Google, Apple, Bing, Yelp, Facebook"
+   ],
+   [
+    "Trade and local",
+    "Industry bodies, chambers, licensing lists"
+   ],
+   [
+    "General directories",
+    "The long tail of listing sites"
+   ]
+  ],
+  "base": "One exact name, address and phone on all of them"
+ },
+ "google-business-profile-categories": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "A general category and a specific one",
+  "heads": [
+   "Too general",
+   "Specific and true"
+  ],
+  "items": [
+   [
+    "Contractor",
+    "Roofing contractor"
+   ],
+   [
+    "Doctor",
+    "Pediatrician"
+   ],
+   [
+    "Lawyer",
+    "Personal injury attorney"
+   ],
+   [
+    "Auto repair shop",
+    "Transmission shop"
+   ]
+  ]
+ },
+ "duplicate-content-seo": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "Four kinds of duplication and the remedy for each",
+  "heads": [
+   "What is duplicated",
+   "The remedy"
+  ],
+  "items": [
+   [
+    "One page at several addresses",
+    "A canonical tag or a redirect"
+   ],
+   [
+    "City pages with the name swapped",
+    "Rewrite with real local facts"
+   ],
+   [
+    "Maker’s text on product pages",
+    "Write your own description"
+   ],
+   [
+    "Your text copied by another site",
+    "Usually nothing. Report if it outranks you"
+   ]
+  ]
+ },
+ "301-redirect-seo": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "Where an old address should point",
+  "heads": [
+   "The old page",
+   "Redirect it to"
+  ],
+  "items": [
+   [
+    "Moved to a new address",
+    "The new address, exactly"
+   ],
+   [
+    "Merged into another page",
+    "The page it was merged into"
+   ],
+   [
+    "Service no longer offered",
+    "The nearest related service"
+   ],
+   [
+    "Nothing related exists",
+    "Leave it gone. Do not send it home"
+   ]
+  ]
+ },
+ "canonical-tags": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "Several addresses, one canonical",
+  "heads": [
+   "An address Google may find",
+   "What its tag should name"
+  ],
+  "items": [
+   [
+    "/shoes?color=red",
+    "/shoes"
+   ],
+   [
+    "/shoes?sort=price",
+    "/shoes"
+   ],
+   [
+    "/shoes/?utm_source=mail",
+    "/shoes"
+   ],
+   [
+    "/shoes",
+    "/shoes (itself)"
+   ]
+  ]
+ },
+ "internal-linking-seo": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "Link text that tells, and link text that does not",
+  "heads": [
+   "Vague",
+   "Descriptive"
+  ],
+  "items": [
+   [
+    "Click here",
+    "Water heater repair"
+   ],
+   [
+    "Read more",
+    "What a repipe costs"
+   ],
+   [
+    "Our services",
+    "Emergency plumbing in Coral Gables"
+   ],
+   [
+    "This page",
+    "How we price a job"
+   ]
+  ]
+ },
+ "title-tag-length": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "The same title, cut and uncut",
+  "heads": [
+   "Too long: the point is lost",
+   "Short: the point comes first"
+  ],
+  "items": [
+   [
+    "Welcome to the Home Page of Your Company Plumbing and Heating…",
+    "Emergency Plumber in Tampa | Your Company"
+   ],
+   [
+    "Our Wide Range of Professional Dental Services for the Whole…",
+    "Family Dentist in Mesa | Open Saturdays"
+   ],
+   [
+    "Everything You Need to Know About the Cost of Replacing a…",
+    "Roof Replacement Cost: What Changes the Price"
+   ]
+  ]
+ },
+ "meta-description-length": {
+  "kind": "timeline",
+  "eyebrow": "SEO basics",
+  "title": "What to fit into two lines",
+  "items": [
+   [
+    "First",
+    "The answer or the offer"
+   ],
+   [
+    "Then",
+    "One detail that sets you apart"
+   ],
+   [
+    "Then",
+    "What to do next"
+   ],
+   [
+    "Length",
+    "About 150 characters"
+   ]
+  ]
+ },
+ "core-web-vitals": {
+  "kind": "pillars",
+  "eyebrow": "SEO basics",
+  "title": "Three measures of how a page feels",
+  "items": [
+   [
+    "Loading",
+    "Main content appears within 2.5 seconds"
+   ],
+   [
+    "Responding",
+    "A tap is answered within 200 milliseconds"
+   ],
+   [
+    "Stability",
+    "The layout does not jump about"
+   ]
+  ],
+  "base": "Measured on real visitors, mostly on phones"
+ },
+ "seo-vs-google-ads": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "Rented attention and built attention",
+  "heads": [
+   "Google Ads",
+   "SEO"
+  ],
+  "items": [
+   [
+    "Starts within days",
+    "Takes months to build"
+   ],
+   [
+    "Stops when you stop paying",
+    "Continues after the work is done"
+   ],
+   [
+    "Pay for every click",
+    "No charge per click"
+   ],
+   [
+    "Labeled “Sponsored”",
+    "Shown as an ordinary result"
+   ]
+  ]
+ },
+ "submit-sitemap-to-google": {
+  "kind": "timeline",
+  "eyebrow": "SEO basics",
+  "title": "Submitting a sitemap, start to finish",
+  "items": [
+   [
+    "Find",
+    "Your sitemap’s address"
+   ],
+   [
+    "Verify",
+    "Your site in Search Console"
+   ],
+   [
+    "Submit",
+    "Paste the address and send"
+   ],
+   [
+    "Check",
+    "Status reads “Success”"
+   ]
+  ]
+ },
+ "image-alt-text-seo": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "Alt text that describes, and alt text that does not",
+  "heads": [
+   "Unhelpful",
+   "Describes the picture"
+  ],
+  "items": [
+   [
+    "IMG_4471.jpg",
+    "New tile roof on a two-story home in Coral Gables"
+   ],
+   [
+    "roofer roofing roof repair miami",
+    "Roofer replacing storm-damaged shingles"
+   ],
+   [
+    "image",
+    "Before and after of a repainted kitchen"
+   ],
+   [
+    "(left empty on a photo)",
+    "Technician fitting a tankless water heater"
+   ]
+  ]
+ },
+ "does-blogging-help-seo": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "A post that helps, and a post that does not",
+  "heads": [
+   "Does not help",
+   "Helps"
+  ],
+  "items": [
+   [
+    "Written to fill a weekly slot",
+    "Written to answer a real search"
+   ],
+   [
+    "Repeats a page you already have",
+    "Covers what no other page covers"
+   ],
+   [
+    "Could be on any company’s site",
+    "Uses what only you know"
+   ],
+   [
+    "Links nowhere",
+    "Links to the service it supports"
+   ]
+  ]
+ },
+ "what-is-a-google-core-update": {
+  "kind": "timeline",
+  "eyebrow": "Search updates",
+  "title": "Google’s core updates in 2026",
+  "items": [
+   [
+    "March 27",
+    "March core update, about 12 days"
+   ],
+   [
+    "May 21",
+    "May core update, about 12 days"
+   ],
+   [
+    "November 10",
+    "November core update, about 14 days"
+   ],
+   [
+    "December",
+    "December update, announced Nov 24"
+   ]
+  ]
+ },
+ "google-november-2026-core-update": {
+  "kind": "timeline",
+  "eyebrow": "Search updates",
+  "title": "The November 2026 core update, by date",
+  "items": [
+   [
+    "November 10",
+    "Rollout begins, worldwide"
+   ],
+   [
+    "November 24",
+    "Rollout complete"
+   ],
+   [
+    "December 1",
+    "Earliest fair comparison"
+   ],
+   [
+    "After that",
+    "Compare a week either side"
+   ]
+  ]
+ },
+ "google-december-2026-core-update": {
+  "kind": "pairs",
+  "eyebrow": "Search updates",
+  "title": "What Google said the December update covers",
+  "heads": [
+   "Google’s words",
+   "In plain terms"
+  ],
+  "items": [
+   [
+    "How systems understand and rank relevant content",
+    "Ranking in general"
+   ],
+   [
+    "Longer and more complex questions",
+    "Detailed searches and follow-ups"
+   ],
+   [
+    "Personalized results",
+    "Only for people who have personalization on"
+   ],
+   [
+    "All locations and languages",
+    "Every market, including yours"
+   ]
+  ]
+ },
+ "search-console-generative-ai-report": {
+  "kind": "timeline",
+  "eyebrow": "AI Overviews",
+  "title": "How the report grew in 2026",
+  "items": [
+   [
+    "June 3",
+    "Launched with impressions"
+   ],
+   [
+    "August 31",
+    "Open to all sites"
+   ],
+   [
+    "December 1",
+    "Clicks and CTR added"
+   ],
+   [
+    "Rolling out",
+    "Query groups in Insights"
+   ]
+  ]
+ },
+ "google-ai-optimization-guide": {
+  "kind": "pairs",
+  "eyebrow": "AI Overviews",
+  "title": "What the guide says is needed, and what is not",
+  "heads": [
+   "Needed",
+   "Not needed"
+  ],
+  "items": [
+   [
+    "Indexed, and eligible for a snippet",
+    "Special AI files or markup"
+   ],
+   [
+    "Crawlable content",
+    "An llms.txt file"
+   ],
+   [
+    "Unique, accurate, current pages",
+    "A particular page length"
+   ],
+   [
+    "Images and video where useful",
+    "Writing just for AI systems"
+   ]
+  ]
+ },
+ "does-google-penalize-ai-content": {
+  "kind": "pairs",
+  "eyebrow": "Trust",
+  "title": "The line Google draws on AI content",
+  "heads": [
+   "Acceptable",
+   "Spam"
+  ],
+  "items": [
+   [
+    "AI helps research and structure",
+    "AI writes many pages with no added value"
+   ],
+   [
+    "Every fact checked by a person",
+    "Unchecked text published as it came"
+   ],
+   [
+    "Original detail from the business",
+    "Rewordings of what others wrote"
+   ],
+   [
+    "A named person stands behind it",
+    "Nobody is responsible for it"
+   ]
+  ]
+ },
+ "will-ai-replace-seo": {
+  "kind": "pairs",
+  "eyebrow": "Answer engines",
+  "title": "Work AI speeds up, and work it cannot do",
+  "heads": [
+   "AI speeds it up",
+   "Still needs a person"
+  ],
+  "items": [
+   [
+    "Drafting and outlining",
+    "Knowing the business and its customers"
+   ],
+   [
+    "Spotting technical faults",
+    "Deciding what to fix first"
+   ],
+   [
+    "Sorting keyword lists",
+    "Judging which searches bring customers"
+   ],
+   [
+    "Summarizing reports",
+    "Earning reviews, mentions and trust"
+   ]
+  ]
+ },
+ "google-business-profile-holiday-hours": {
+  "kind": "timeline",
+  "eyebrow": "SEO basics",
+  "title": "Setting special hours, step by step",
+  "items": [
+   [
+    "Open",
+    "Your Business Profile"
+   ],
+   [
+    "Hours",
+    "Edit profile, then Hours"
+   ],
+   [
+    "Special hours",
+    "Add a date, or confirm one"
+   ],
+   [
+    "Save",
+    "Closed, or the hours you keep"
+   ]
+  ]
+ },
+ "google-business-profile-posts": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "Three kinds of post and when to use each",
+  "heads": [
+   "The post type",
+   "Use it for"
+  ],
+  "items": [
+   [
+    "Update",
+    "A finished job, a new service, a tip"
+   ],
+   [
+    "Offer",
+    "A discount with dates and terms"
+   ],
+   [
+    "Event",
+    "Something with a start and end time"
+   ],
+   [
+    "Any type",
+    "One real photo, one clear button"
+   ]
+  ]
+ },
+ "local-seo-checklist": {
+  "kind": "timeline",
+  "eyebrow": "SEO basics",
+  "title": "The checklist in four stages",
+  "items": [
+   [
+    "Profile",
+    "Claim, verify, complete"
+   ],
+   [
+    "Details",
+    "Same name, address, phone everywhere"
+   ],
+   [
+    "Pages",
+    "One per service, one per real area"
+   ],
+   [
+    "Proof",
+    "Reviews, photos, mentions"
+   ]
+  ]
+ },
+ "google-business-profile-verification": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "Verification methods and what to expect",
+  "heads": [
+   "The method",
+   "What to expect"
+  ],
+  "items": [
+   [
+    "Phone or text",
+    "A code to a line that a person answers"
+   ],
+   [
+    "Email",
+    "A code to the business address"
+   ],
+   [
+    "Video",
+    "A recording or a live call, reviewed"
+   ],
+   [
+    "Postcard",
+    "Most arrive within 14 days"
+   ]
+  ]
+ },
+ "service-area-business": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "Three ways a business can be listed",
+  "heads": [
+   "How you serve customers",
+   "How to list it"
+  ],
+  "items": [
+   [
+    "Customers come to you only",
+    "Storefront with address shown"
+   ],
+   [
+    "You go to customers only",
+    "Service area, address hidden"
+   ],
+   [
+    "Both",
+    "Hybrid: address and service area"
+   ],
+   [
+    "A mailbox or virtual office",
+    "Not eligible for a profile"
+   ]
+  ]
+ },
+ "how-much-does-google-business-profile-cost": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "What is free, and what costs money",
+  "heads": [
+   "Free from Google",
+   "Costs money, optional"
+  ],
+  "items": [
+   [
+    "Creating and claiming the profile",
+    "Google Ads, shown as Sponsored"
+   ],
+   [
+    "Verification",
+    "Help from an agency or freelancer"
+   ],
+   [
+    "Posts, photos, replies to reviews",
+    "Photography or video"
+   ],
+   [
+    "Appearing on Maps and Search",
+    "A website, if you want one"
+   ]
+  ]
+ },
+ "do-i-need-a-website-for-google-business-profile": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "What each one does",
+  "heads": [
+   "The profile",
+   "The website"
+  ],
+  "items": [
+   [
+    "Shows you on Maps",
+    "Answers questions in detail"
+   ],
+   [
+    "Hours, phone, reviews",
+    "Services, prices, proof"
+   ],
+   [
+    "Google controls the layout",
+    "You control every word"
+   ],
+   [
+    "Free",
+    "Confirms what the profile says"
+   ]
+  ]
+ },
+ "how-to-rank-higher-on-google-maps": {
+  "kind": "pillars",
+  "eyebrow": "Google Business Profile",
+  "title": "What Google says decides the map",
+  "items": [
+   [
+    "Relevance",
+    "How well you match the search"
+   ],
+   [
+    "Distance",
+    "How far you are from the searcher"
+   ],
+   [
+    "Prominence",
+    "Reviews, links and how well known you are"
+   ]
+  ],
+  "base": "A complete, verified, accurate profile"
+ },
+ "crawled-currently-not-indexed": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "Two statuses that look alike",
+  "heads": [
+   "Status",
+   "What happened"
+  ],
+  "items": [
+   [
+    "Discovered, not indexed",
+    "Google knows the address, has not fetched it"
+   ],
+   [
+    "Crawled, not indexed",
+    "Google fetched it and chose not to index it"
+   ],
+   [
+    "Indexed",
+    "The page can appear in results"
+   ],
+   [
+    "Excluded on purpose",
+    "Blocked, noindex or redirected"
+   ]
+  ]
+ },
+ "google-reviews-not-showing-up": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "Why a review may be missing",
+  "heads": [
+   "What happened",
+   "Will it come back?"
+  ],
+  "items": [
+   [
+    "Still being checked",
+    "Usually, within a few days"
+   ],
+   [
+    "Profiles merged",
+    "Usually, within a few days"
+   ],
+   [
+    "Removed for a policy breach",
+    "No"
+   ],
+   [
+    "Removed by mistake",
+    "Possibly, through support"
+   ]
+  ]
+ },
+ "fake-google-reviews": {
+  "kind": "timeline",
+  "eyebrow": "Problems and fixes",
+  "title": "Reporting a fake review, step by step",
+  "items": [
+   [
+    "Report",
+    "From your profile, choose the reason"
+   ],
+   [
+    "Wait",
+    "Google says several days"
+   ],
+   [
+    "Check",
+    "Status in the Reviews Management Tool"
+   ],
+   [
+    "Appeal",
+    "Once, if it was not removed"
+   ]
+  ]
+ },
+ "page-with-redirect-search-console": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "When the status is fine, and when it is not",
+  "heads": [
+   "What you see",
+   "What to do"
+  ],
+  "items": [
+   [
+    "Old address that now redirects",
+    "Nothing. This is working"
+   ],
+   [
+    "http or www version listed",
+    "Nothing, if it lands on the right page"
+   ],
+   [
+    "A page you want indexed",
+    "Remove the redirect"
+   ],
+   [
+    "Redirect to the wrong page",
+    "Point it at the right one"
+   ]
+  ]
+ },
+ "soft-404": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "Mixed signal and clear signal, side by side",
+  "heads": [
+   "Mixed signal",
+   "Clear signal"
+  ],
+  "items": [
+   [
+    "Page looks empty or says not found",
+    "Page says not found"
+   ],
+   [
+    "Server says 200, all is well",
+    "Server says gone"
+   ],
+   [
+    "Google has to guess",
+    "Google knows at once"
+   ],
+   [
+    "Shown as an issue in Search Console",
+    "Removed from the index"
+   ]
+  ]
+ },
+ "seo-for-new-website": {
+  "kind": "timeline",
+  "eyebrow": "SEO basics",
+  "title": "A new site’s first month",
+  "items": [
+   [
+    "Day 1",
+    "Check it can be found: site: search"
+   ],
+   [
+    "Week 1",
+    "Search Console and a sitemap"
+   ],
+   [
+    "Weeks 2 to 4",
+    "A page per service, linked"
+   ],
+   [
+    "Ongoing",
+    "Get the business known elsewhere"
+   ]
+  ]
+ },
+ "branded-search": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "Branded and unbranded searches",
+  "heads": [
+   "Branded",
+   "Unbranded"
+  ],
+  "items": [
+   [
+    "Your business name",
+    "The service or problem"
+   ],
+   [
+    "They already know you",
+    "They are still choosing"
+   ],
+   [
+    "Usually easy to win",
+    "Contested by rivals"
+   ],
+   [
+    "Grows with reputation",
+    "Grows with useful pages"
+   ]
+  ]
+ },
+ "seo-for-home-services": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "What home-service searches have in common",
+  "heads": [
+   "The pattern",
+   "What it asks of you"
+  ],
+  "items": [
+   [
+    "Urgent and nearby",
+    "A complete map profile"
+   ],
+   [
+    "Searched by the problem",
+    "A page per fault or job"
+   ],
+   [
+    "Price checked first",
+    "Honest ranges, stated"
+   ],
+   [
+    "Strangers in the home",
+    "License, insurance, real faces"
+   ]
+  ]
+ },
+ "can-you-pay-google-to-rank-higher": {
+  "kind": "pairs",
+  "eyebrow": "Answer engines",
+  "title": "What money can and cannot buy on Google",
+  "heads": [
+   "Can be bought",
+   "Cannot be bought"
+  ],
+  "items": [
+   [
+    "An ad, labeled Sponsored",
+    "A higher organic position"
+   ],
+   [
+    "A place in ad slots on Maps",
+    "A better local ranking"
+   ],
+   [
+    "Someone’s time to improve your pages",
+    "Google’s favor for advertisers"
+   ],
+   [
+    "Photography, a website",
+    "A place in AI Overviews"
+   ]
+  ]
+ },
+ "how-do-i-get-my-business-on-apple-maps": {
+  "kind": "timeline",
+  "eyebrow": "SEO basics",
+  "title": "Getting on Apple Maps",
+  "items": [
+   [
+    "Sign in",
+    "With an Apple Account"
+   ],
+   [
+    "Verify",
+    "Apple confirms the business"
+   ],
+   [
+    "Claim",
+    "Your location’s place card"
+   ],
+   [
+    "Complete",
+    "Hours, photos, details"
+   ]
+  ]
+ },
+ "how-to-change-business-name-on-google": {
+  "kind": "timeline",
+  "eyebrow": "Google Business Profile",
+  "title": "Renaming a profile, from edit to live",
+  "items": [
+   [
+    "Sign in",
+    "The account linked to the profile"
+   ],
+   [
+    "Edit",
+    "Type the name from your signage"
+   ],
+   [
+    "Review",
+    "Minutes, sometimes up to 30 days"
+   ],
+   [
+    "Verify",
+    "Only if Google asks again"
+   ]
+  ]
+ },
+ "google-local-services-ads": {
+  "kind": "timeline",
+  "eyebrow": "SEO basics",
+  "title": "From sign-up to a charged lead",
+  "items": [
+   [
+    "Check",
+    "Your category and area qualify"
+   ],
+   [
+    "Screening",
+    "License, insurance, background checks"
+   ],
+   [
+    "Budget",
+    "A weekly average you set"
+   ],
+   [
+    "Leads",
+    "Calls, messages and bookings"
+   ]
+  ]
+ },
+ "google-search-console-vs-google-analytics": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "Two free tools, two different questions",
+  "heads": [
+   "Search Console answers",
+   "Analytics answers"
+  ],
+  "items": [
+   [
+    "Can Google crawl and index my pages?",
+    "Who visited and from where?"
+   ],
+   [
+    "Which searches showed my site?",
+    "Which pages did visitors use?"
+   ],
+   [
+    "How many people clicked from Search?",
+    "Did visitors call, book or buy?"
+   ],
+   [
+    "Are there indexing or security problems?",
+    "Which channels bring visitors?"
+   ]
+  ]
+ },
+ "how-many-google-reviews-do-i-need": {
+  "kind": "pillars",
+  "eyebrow": "Google Business Profile",
+  "title": "What Google shows from your reviews",
+  "items": [
+   [
+    "Review score",
+    "The average of all ratings"
+   ],
+   [
+    "Total count",
+    "Shown beside the score"
+   ],
+   [
+    "Top reviews",
+    "Picked from what customers wrote"
+   ]
+  ],
+  "base": "Every review must reflect a genuine experience"
+ },
+ "google-keeps-changing-my-business-hours": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "Where a change to your hours comes from",
+  "heads": [
+   "Source",
+   "What you can do"
+  ],
+  "items": [
+   [
+    "A suggested edit from a user",
+    "Accept or reject within 4 days"
+   ],
+   [
+    "Google’s own update",
+    "Shown in blue; review it"
+   ],
+   [
+    "An automated call or text",
+    "Answer accurately, or edit later"
+   ],
+   [
+    "Your website disagreeing",
+    "Make both say the same"
+   ]
+  ]
+ },
+ "google-december-2026-spam-update": {
+  "kind": "timeline",
+  "eyebrow": "Search updates",
+  "title": "The December 2026 spam update, start to finish",
+  "items": [
+   [
+    "Dec 8, 2026",
+    "Google releases the update"
+   ],
+   [
+    "Up to a week",
+    "The time Google allowed"
+   ],
+   [
+    "Dec 9, 2026",
+    "Rollout complete"
+   ],
+   [
+    "Over months",
+    "Recovery, once a site complies"
+   ]
+  ]
+ },
+ "google-business-profile-not-updating": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "What each edit status means",
+  "heads": [
+   "Status",
+   "What happens next"
+  ],
+  "items": [
+   [
+    "Pending",
+    "Review continues, up to 30 days"
+   ],
+   [
+    "Not approved",
+    "Not published; an appeal may be possible"
+   ],
+   [
+    "Accepted",
+    "The new details show"
+   ],
+   [
+    "Shown in blue",
+    "Google changed it from other sources"
+   ]
+  ]
+ },
+ "website-not-secure": {
+  "kind": "timeline",
+  "eyebrow": "Problems and fixes",
+  "title": "From warning to secure, in four steps",
+  "items": [
+   [
+    "Certificate",
+    "Installed on the server"
+   ],
+   [
+    "Redirect",
+    "Every http address to https"
+   ],
+   [
+    "Clean up",
+    "Images and scripts over https"
+   ],
+   [
+    "Confirm",
+    "The HTTPS report in Search Console"
+   ]
+  ]
+ },
+ "duplicate-google-business-profile": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "Which duplicate you have, and the fix",
+  "heads": [
+   "Situation",
+   "Fix"
+  ],
+  "items": [
+   [
+    "A profile you made by mistake",
+    "Remove it"
+   ],
+   [
+    "Two Maps listings of one place",
+    "Suggest a merge"
+   ],
+   [
+    "Verified by someone else",
+    "Request ownership"
+   ],
+   [
+    "Two real businesses, one address",
+    "Keep both, with distinct signage"
+   ]
+  ]
+ },
+ "google-business-profile-photos-rejected": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "Why a photo is held back",
+  "heads": [
+   "Status",
+   "What it means"
+  ],
+  "items": [
+   [
+    "Pending",
+    "Still processing, or profile not verified"
+   ],
+   [
+    "Not approved",
+    "Flagged under a policy"
+   ],
+   [
+    "Live",
+    "Shows on Search and Maps"
+   ],
+   [
+    "Cover replaced",
+    "Google showed another photo"
+   ]
+  ]
+ },
+ "do-backlinks-still-matter": {
+  "kind": "pairs",
+  "eyebrow": "Myths and facts",
+  "title": "Claims about links, checked against Google",
+  "heads": [
+   "The claim",
+   "What Google says"
+  ],
+  "items": [
+   [
+    "Links help a page rank",
+    "True: links from prominent sites signal quality"
+   ],
+   [
+    "PageRank is all that counts",
+    "False: it is one signal of many"
+   ],
+   [
+    "Any link helps",
+    "False: links made to manipulate are spam"
+   ],
+   [
+    "Links help on Maps",
+    "True: they feed prominence"
+   ]
+  ]
+ },
+ "does-domain-age-matter": {
+  "kind": "pairs",
+  "eyebrow": "Myths and facts",
+  "title": "What Google says about domains",
+  "heads": [
+   "The claim",
+   "What Google says"
+  ],
+  "items": [
+   [
+    "Older domains rank higher",
+    "Not listed in its ranking guides"
+   ],
+   [
+    "Keywords in the name help",
+    "Hardly any effect"
+   ],
+   [
+    "A .com beats other endings",
+    "Only matters for country targeting"
+   ],
+   [
+    "Buy an old domain for its history",
+    "Can be expired domain abuse"
+   ]
+  ]
+ },
+ "does-bounce-rate-affect-seo": {
+  "kind": "pairs",
+  "eyebrow": "Myths and facts",
+  "title": "Two tools, two different numbers",
+  "heads": [
+   "Google Analytics",
+   "Google Search"
+  ],
+  "items": [
+   [
+    "Bounce rate: sessions not engaged",
+    "Not named in its ranking pages"
+   ],
+   [
+    "Engaged: over 10 seconds",
+    "Interaction data, aggregated"
+   ],
+   [
+    "Measured on your own site",
+    "Measured across searches"
+   ],
+   [
+    "A report for the owner",
+    "A signal for relevance"
+   ]
+  ]
+ },
+ "do-google-reviews-help-seo": {
+  "kind": "pillars",
+  "eyebrow": "Myths and facts",
+  "title": "Three factors Google names for local results",
+  "items": [
+   [
+    "Relevance",
+    "How well the profile matches the search"
+   ],
+   [
+    "Distance",
+    "How far the business is from the searcher"
+   ],
+   [
+    "Prominence",
+    "Includes review count and ratings"
+   ]
+  ],
+  "base": "Reviews sit inside prominence. No one can pay for a better local ranking."
+ },
+ "keyword-stuffing": {
+  "kind": "pairs",
+  "eyebrow": "Myths and facts",
+  "title": "Three patterns Google names as stuffing",
+  "heads": [
+   "Pattern",
+   "Instead"
+  ],
+  "items": [
+   [
+    "Lists of phone numbers",
+    "One number, shown clearly"
+   ],
+   [
+    "Blocks of city names",
+    "A page per area you really serve"
+   ],
+   [
+    "The same phrase again and again",
+    "Plain sentences with varied words"
+   ]
+  ]
+ },
+ "seo-myths": {
+  "kind": "pairs",
+  "eyebrow": "Myths and facts",
+  "title": "Myth, and what Google says",
+  "heads": [
+   "Myth",
+   "What Google says"
+  ],
+  "items": [
+   [
+    "Meta keywords help",
+    "Not used"
+   ],
+   [
+    "Pages need a word count",
+    "Length alone does not matter"
+   ],
+   [
+    "Duplicate content is penalized",
+    "No manual action for it"
+   ],
+   [
+    "E-E-A-T is a ranking factor",
+    "No, it is not"
+   ]
+  ]
+ },
+ "does-google-crawl-javascript": {
+  "kind": "timeline",
+  "eyebrow": "Myths and facts",
+  "title": "How Google handles a JavaScript page",
+  "items": [
+   [
+    "Crawl",
+    "Fetch the URL, if robots.txt allows"
+   ],
+   [
+    "Queue",
+    "Wait for rendering, seconds or longer"
+   ],
+   [
+    "Render",
+    "Headless Chromium runs the script"
+   ],
+   [
+    "Index",
+    "The rendered HTML is indexed"
+   ]
+  ]
+ },
+ "is-wordpress-good-for-seo": {
+  "kind": "pairs",
+  "eyebrow": "Myths and facts",
+  "title": "What matters, on any platform",
+  "heads": [
+   "What Google looks at",
+   "Platform question"
+  ],
+  "items": [
+   [
+    "Pages it can crawl and index",
+    "Any common builder can pass"
+   ],
+   [
+    "Clear titles and headings",
+    "Most CMSes handle the tags"
+   ],
+   [
+    "Fast, mobile-friendly pages",
+    "Depends on theme and hosting"
+   ],
+   [
+    "Helpful, original content",
+    "Written by you, not the platform"
+   ]
+  ]
+ },
+ "does-google-use-ai-to-answer-questions": {
+  "kind": "pairs",
+  "eyebrow": "Myths and facts",
+  "title": "Where Google says it uses AI",
+  "heads": [
+   "AI system",
+   "What Google says it does"
+  ],
+  "items": [
+   [
+    "AI Overviews",
+    "A generated snapshot, when helpful"
+   ],
+   [
+    "RankBrain",
+    "Relates words to concepts"
+   ],
+   [
+    "BERT",
+    "Reads how word combinations change meaning"
+   ],
+   [
+    "Neural matching",
+    "Matches concepts in queries and pages"
+   ]
+  ]
+ },
+ "does-https-mean-safe": {
+  "kind": "pairs",
+  "eyebrow": "Myths and facts",
+  "title": "What HTTPS covers, and what it does not",
+  "heads": [
+   "HTTPS does",
+   "HTTPS does not"
+  ],
+  "items": [
+   [
+    "Keep the connection private",
+    "Prove the site is honest"
+   ],
+   [
+    "Stop others listening in",
+    "Check the site name for you"
+   ],
+   [
+    "Stop others changing the page",
+    "Remove harmful software"
+   ],
+   [
+    "Remove the not secure label",
+    "Make a site safe on its own"
+   ]
+  ]
+ },
+ "do-yelp-reviews-help-seo": {
+  "kind": "pairs",
+  "eyebrow": "Myths and facts",
+  "title": "What Google names for local prominence",
+  "heads": [
+   "Signal",
+   "Named by Google"
+  ],
+  "items": [
+   [
+    "How well-known a business is",
+    "Yes"
+   ],
+   [
+    "How many websites link to it",
+    "Yes"
+   ],
+   [
+    "How many reviews it has",
+    "Yes"
+   ],
+   [
+    "Yelp or Facebook by name",
+    "No"
+   ]
+  ]
+ },
+ "does-google-index-pdf-content": {
+  "kind": "pairs",
+  "eyebrow": "Myths and facts",
+  "title": "File types Google lists as indexable",
+  "heads": [
+   "File type",
+   "On Google’s list"
+  ],
+  "items": [
+   [
+    "PDF",
+    "Yes, as an encoded type"
+   ],
+   [
+    "Word and PowerPoint",
+    "Yes, as encoded types"
+   ],
+   [
+    "HTML and plain text",
+    "Yes, as flat types"
+   ],
+   [
+    "Image-only PDF",
+    "Not addressed"
+   ]
+  ]
+ },
+ "subdomain-vs-subfolder": {
+  "kind": "pairs",
+  "eyebrow": "Myths and facts",
+  "title": "Subdomain or subfolder, per Google’s pages",
+  "heads": [
+   "Point",
+   "What Google’s pages say"
+  ],
+  "items": [
+   [
+    "Ranking",
+    "No preference stated"
+   ],
+   [
+    "robots.txt",
+    "One file per host"
+   ],
+   [
+    "Search Console",
+    "A Domain property covers both"
+   ],
+   [
+    "Upkeep",
+    "Subfolders share one host"
+   ]
+  ]
+ },
+ "discovered-currently-not-indexed": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "Where a page can stall",
+  "heads": [
+   "Status",
+   "What happened"
+  ],
+  "items": [
+   [
+    "Discovered - currently not indexed",
+    "Found, crawl rescheduled"
+   ],
+   [
+    "Crawled - currently not indexed",
+    "Fetched, not added"
+   ],
+   [
+    "Indexed",
+    "Can appear in results"
+   ],
+   [
+    "Not in the report",
+    "Google may not know it"
+   ]
+  ]
+ },
+ "excluded-by-noindex-tag": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "Where a noindex rule can hide",
+  "heads": [
+   "Place",
+   "How to check"
+  ],
+  "items": [
+   [
+    "Robots meta tag",
+    "Search the page source for noindex"
+   ],
+   [
+    "X-Robots-Tag header",
+    "Check the response headers"
+   ],
+   [
+    "CMS search setting",
+    "Look for a hide-from-search option"
+   ],
+   [
+    "Live test",
+    "URL Inspection, Indexing allowed"
+   ]
+  ]
+ },
+ "alternate-page-with-proper-canonical-tag": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "Alternate pages Google’s help names",
+  "heads": [
+   "Alternate page",
+   "Points to"
+  ],
+  "items": [
+   [
+    "AMP page",
+    "Desktop canonical"
+   ],
+   [
+    "Mobile version",
+    "Desktop canonical"
+   ],
+   [
+    "Desktop version",
+    "Mobile canonical"
+   ],
+   [
+    "Language versions",
+    "Not detected by Search Console"
+   ]
+  ]
+ },
+ "duplicate-without-user-selected-canonical": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "Who chose the canonical",
+  "heads": [
+   "Status",
+   "Who chose"
+  ],
+  "items": [
+   [
+    "Duplicate without user-selected canonical",
+    "Google, as the page named none"
+   ],
+   [
+    "Duplicate, Google chose different canonical than user",
+    "Google, over the page’s choice"
+   ],
+   [
+    "Alternate page with proper canonical tag",
+    "The page, correctly"
+   ],
+   [
+    "Indexed",
+    "The page is its own canonical"
+   ]
+  ]
+ },
+ "blocked-by-robots-txt": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "robots.txt or noindex",
+  "heads": [
+   "Goal",
+   "What Google says to use"
+  ],
+  "items": [
+   [
+    "Reduce crawl load",
+    "robots.txt"
+   ],
+   [
+    "Keep a page out of results",
+    "noindex or a password"
+   ],
+   [
+    "Remove a page entirely",
+    "Delete it, or use noindex"
+   ],
+   [
+    "Let Google see noindex",
+    "Do not block it in robots.txt"
+   ]
+  ]
+ },
+ "server-error-5xx": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "What Google says to check",
+  "heads": [
+   "Check",
+   "Where"
+  ],
+  "items": [
+   [
+    "Host availability",
+    "Crawl Stats report"
+   ],
+   [
+    "Reproduce the error",
+    "URL Inspection live test"
+   ],
+   [
+    "Slow dynamic pages",
+    "Your site and server"
+   ],
+   [
+    "Firewall or DoS rules",
+    "Your host or CMS settings"
+   ]
+  ]
+ },
+ "sitemap-could-not-be-read": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "Why a sitemap fetch fails",
+  "heads": [
+   "Cause",
+   "What to do"
+  ],
+  "items": [
+   [
+    "Blocked in robots.txt",
+    "Remove the rule"
+   ],
+   [
+    "Wrong address, a 404",
+    "Check the URL"
+   ],
+   [
+    "Manual action",
+    "Fix it, then resubmit"
+   ],
+   [
+    "Server or other error",
+    "Wait, then test again"
+   ]
+  ]
+ },
+ "not-found-404-google-search-console": {
+  "kind": "timeline",
+  "eyebrow": "Problems and fixes",
+  "title": "From a 404 entry to a closed issue",
+  "items": [
+   [
+    "Inspect",
+    "Open the URL in URL Inspection"
+   ],
+   [
+    "Decide",
+    "Moved, removed or linked by mistake"
+   ],
+   [
+    "Fix",
+    "Redirect, restore or remove the link"
+   ],
+   [
+    "Validate",
+    "Click Validate fix in the report"
+   ]
+  ]
+ },
+ "this-site-may-be-hacked": {
+  "kind": "timeline",
+  "eyebrow": "Problems and fixes",
+  "title": "How the label comes off",
+  "items": [
+   [
+    "Verify",
+    "Add the site to Search Console"
+   ],
+   [
+    "Read",
+    "Security issues, with sample URLs"
+   ],
+   [
+    "Fix",
+    "Clean pages and close the hole"
+   ],
+   [
+    "Review",
+    "Request one when all is clean"
+   ]
+  ]
+ },
+ "website-hacked-what-to-do": {
+  "kind": "timeline",
+  "eyebrow": "Problems and fixes",
+  "title": "Google’s recovery order",
+  "items": [
+   [
+    "Quarantine",
+    "Take the site offline with a 503"
+   ],
+   [
+    "Assess",
+    "Search Console and sample URLs"
+   ],
+   [
+    "Clean",
+    "Backup, updates and the root cause"
+   ],
+   [
+    "Review",
+    "Request it in Security issues"
+   ]
+  ]
+ },
+ "google-penalty-check": {
+  "kind": "timeline",
+  "eyebrow": "Problems and fixes",
+  "title": "A penalty check in four steps",
+  "items": [
+   [
+    "Open",
+    "Search Console, Manual actions"
+   ],
+   [
+    "Read",
+    "Type, description and affected pages"
+   ],
+   [
+    "Fix",
+    "Every affected page, every action"
+   ],
+   [
+    "Request",
+    "Request Review, then wait for email"
+   ]
+  ]
+ },
+ "google-search-console-errors": {
+  "kind": "timeline",
+  "eyebrow": "Problems and fixes",
+  "title": "Working through the reports",
+  "items": [
+   [
+    "Overview",
+    "Manual actions and security issues"
+   ],
+   [
+    "Page indexing",
+    "Why pages are not indexed"
+   ],
+   [
+    "Inspect",
+    "One URL at a time"
+   ],
+   [
+    "Validate",
+    "Fix, then Validate fix"
+   ]
+  ]
+ },
+ "ai-overviews-not-showing-up": {
+  "kind": "timeline",
+  "eyebrow": "AI Overviews",
+  "title": "Before a page can be cited",
+  "items": [
+   [
+    "Indexed",
+    "In Google’s index"
+   ],
+   [
+    "Snippet",
+    "Eligible to show with a snippet"
+   ],
+   [
+    "Included",
+    "Search generative AI features in Search Console"
+   ],
+   [
+    "Chosen",
+    "Google decides, with no promise"
+   ]
+  ]
+ },
+ "google-maps-pin-wrong-location": {
+  "kind": "timeline",
+  "eyebrow": "Google Business Profile",
+  "title": "Moving your pin as the owner",
+  "items": [
+   [
+    "Edit",
+    "Edit profile, Business location"
+   ],
+   [
+    "Adjust",
+    "Select Adjust"
+   ],
+   [
+    "Move",
+    "The map under the pin, to your door"
+   ],
+   [
+    "Wait",
+    "About 10 minutes, up to 30 days"
+   ]
+  ]
+ },
+ "google-business-profile-phone-number": {
+  "kind": "timeline",
+  "eyebrow": "Google Business Profile",
+  "title": "Getting the right number on your profile",
+  "items": [
+   [
+    "Choose",
+    "A local number you control"
+   ],
+   [
+    "Add",
+    "Primary, plus up to 2 more"
+   ],
+   [
+    "Show",
+    "Don’t show turned off"
+   ],
+   [
+    "Verify",
+    "Phone or SMS, if offered"
+   ]
+  ]
+ },
+ "temporarily-closed-google-maps": {
+  "kind": "timeline",
+  "eyebrow": "Google Business Profile",
+  "title": "A temporary closure, start to finish",
+  "items": [
+   [
+    "Decide",
+    "More than 7 days, or the off-season"
+   ],
+   [
+    "Mark",
+    "Edit profile, Hours, Temporarily closed"
+   ],
+   [
+    "Show",
+    "Label on Maps and Search"
+   ],
+   [
+    "Reopen",
+    "Open with main hours"
+   ]
+  ]
+ },
+ "permanently-closed-google-maps": {
+  "kind": "timeline",
+  "eyebrow": "Google Business Profile",
+  "title": "Fixing a wrong closed label",
+  "items": [
+   [
+    "Check",
+    "Closed, moved, renamed or a mistake"
+   ],
+   [
+    "Reopen",
+    "Open with main hours"
+   ],
+   [
+    "Moved",
+    "Add a new profile instead"
+   ],
+   [
+    "Report",
+    "Suggest Operating status changed"
+   ]
+  ]
+ },
+ "ssl-certificate-expired": {
+  "kind": "timeline",
+  "eyebrow": "Problems and fixes",
+  "title": "The life of a 90-day certificate",
+  "items": [
+   [
+    "Issue",
+    "Valid for 90 days by default"
+   ],
+   [
+    "Day 60",
+    "Let’s Encrypt suggests renewing"
+   ],
+   [
+    "Day 90",
+    "Expires, and browsers warn"
+   ],
+   [
+    "Renew",
+    "Automatic, with retries"
+   ]
+  ]
+ },
+ "domain-expired": {
+  "kind": "timeline",
+  "eyebrow": "Problems and fixes",
+  "title": "After the end date, stage by stage",
+  "items": [
+   [
+    "Before",
+    "Notices a month and a week out"
+   ],
+   [
+    "Expiry",
+    "The address can stop resolving"
+   ],
+   [
+    "Deletion",
+    "The registrar may delete it"
+   ],
+   [
+    "Redemption",
+    "30 days to restore"
+   ],
+   [
+    "Release",
+    "Open to anyone"
+   ]
+  ]
+ },
+ "google-analytics-not-tracking": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "What an empty report can mean",
+  "heads": [
+   "What you see",
+   "What to check"
+  ],
+  "items": [
+   [
+    "No data in reports yet",
+    "Processing takes 24 to 48 hours"
+   ],
+   [
+    "Nothing in Realtime",
+    "The Google tag on every page"
+   ],
+   [
+    "A brand new setup",
+    "Collection can take 30 minutes to start"
+   ],
+   [
+    "No Data Streams menu",
+    "You are in an old Universal Analytics property"
+   ]
+  ]
+ },
+ "why-is-my-website-slow": {
+  "kind": "pairs",
+  "eyebrow": "Problems and fixes",
+  "title": "Google’s three targets for a good experience",
+  "heads": [
+   "Measure",
+   "Good, at the 75th percentile"
+  ],
+  "items": [
+   [
+    "Largest Contentful Paint",
+    "2.5 seconds or less"
+   ],
+   [
+    "Interaction to Next Paint",
+    "200 milliseconds or less"
+   ],
+   [
+    "Cumulative Layout Shift",
+    "0.1 or less"
+   ]
+  ]
+ },
+ "google-business-profile-address-change": {
+  "kind": "timeline",
+  "eyebrow": "Google Business Profile",
+  "title": "Moving your profile to a new address",
+  "items": [
+   [
+    "Edit",
+    "Edit profile, then Location"
+   ],
+   [
+    "Pin",
+    "Adjust the map pin if needed"
+   ],
+   [
+    "Verify",
+    "Required after a move"
+   ],
+   [
+    "Review",
+    "Usually 10 minutes, up to 30 days"
+   ]
+  ]
+ },
+ "google-business-profile-ownership-request": {
+  "kind": "timeline",
+  "eyebrow": "Google Business Profile",
+  "title": "From request to ownership",
+  "items": [
+   [
+    "Request",
+    "From business.google.com/add"
+   ],
+   [
+    "Notice",
+    "The owner gets an email"
+   ],
+   [
+    "3 days",
+    "The owner approves or denies"
+   ],
+   [
+    "After",
+    "Manage it, appeal, or claim"
+   ]
+  ]
+ },
+ "delete-google-business-profile-permanently": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "Remove, close or report: which one",
+  "heads": [
+   "Your aim",
+   "Google’s option"
+  ],
+  "items": [
+   [
+    "Stop managing it",
+    "Remove profile content and managers"
+   ],
+   [
+    "Business has closed",
+    "Mark permanently closed"
+   ],
+   [
+    "Closed for a while",
+    "Mark temporarily closed"
+   ],
+   [
+    "Listing never existed",
+    "Request removal on Maps"
+   ]
+  ]
+ },
+ "google-business-profile-description": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "What to include, and what to leave out",
+  "heads": [
+   "Include",
+   "Avoid"
+  ],
+  "items": [
+   [
+    "What you offer",
+    "Links or HTML"
+   ],
+   [
+    "What makes you special",
+    "Prices, sales and promotions"
+   ],
+   [
+    "How long you have been in business",
+    "Gimmicky characters"
+   ],
+   [
+    "Your mission and history",
+    "Content unrelated to the business"
+   ]
+  ]
+ },
+ "google-business-profile-multiple-locations": {
+  "kind": "timeline",
+  "eyebrow": "Google Business Profile",
+  "title": "The bulk route for 10 or more locations",
+  "items": [
+   [
+    "Group",
+    "Create a business group"
+   ],
+   [
+    "Sheet",
+    "List every location"
+   ],
+   [
+    "Upload",
+    "Fix errors in the dashboard"
+   ],
+   [
+    "Verify",
+    "Request bulk verification"
+   ]
+  ]
+ },
+ "how-long-does-it-take-google-to-index-a-new-website": {
+  "kind": "timeline",
+  "eyebrow": "SEO basics",
+  "title": "From launch to indexed",
+  "items": [
+   [
+    "Launch",
+    "Pages live and linked"
+   ],
+   [
+    "Sitemap",
+    "Submitted in Search Console"
+   ],
+   [
+    "Crawl",
+    "A few days to a few weeks"
+   ],
+   [
+    "Check",
+    "URL Inspection or the indexing report"
+   ]
+  ]
+ },
+ "bing-places-for-business": {
+  "kind": "timeline",
+  "eyebrow": "SEO basics",
+  "title": "From search to a live Bing listing",
+  "items": [
+   [
+    "Search",
+    "Check Bing for an existing listing"
+   ],
+   [
+    "Claim or create",
+    "One listing per location"
+   ],
+   [
+    "Verify",
+    "PIN by phone, mail, email or text"
+   ],
+   [
+    "Publish",
+    "Usually 7 to 12 days in North America"
+   ]
+  ]
+ },
+ "nextdoor-business-page": {
+  "kind": "pillars",
+  "eyebrow": "SEO basics",
+  "title": "What a free page on Nextdoor holds",
+  "items": [
+   [
+    "Profile",
+    "Contact details and photos"
+   ],
+   [
+    "Recommendations",
+    "Word of mouth from neighbors"
+   ],
+   [
+    "Posts",
+    "Updates and expert advice"
+   ]
+  ],
+  "base": "Verification opens posting to the newsfeed"
+ },
+ "google-business-profile-q-a": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "What Google says about Q&A today",
+  "heads": [
+   "Google says",
+   "So for you"
+  ],
+  "items": [
+   [
+    "Select categories and regions only",
+    "Q&A may not appear"
+   ],
+   [
+    "Owners and managers answer",
+    "Answers come from your side"
+   ],
+   [
+    "US pilot for verified merchants",
+    "A Q&A button in the app"
+   ],
+   [
+    "No edits on mobile",
+    "Answer only when sure"
+   ]
+  ]
+ },
+ "how-to-show-up-in-near-me-searches": {
+  "kind": "pillars",
+  "eyebrow": "SEO basics",
+  "title": "What Google weighs in a local result",
+  "items": [
+   [
+    "Relevance",
+    "How well a profile matches the search"
+   ],
+   [
+    "Distance",
+    "How far the business is from the searcher"
+   ],
+   [
+    "Prominence",
+    "How well known the business is"
+   ]
+  ],
+  "base": "No way to request or pay for a better local ranking"
+ },
+ "google-guaranteed": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "The badge on Local Services Ads, then and now",
+  "heads": [
+   "Then",
+   "Now"
+  ],
+  "items": [
+   [
+    "More than one badge",
+    "One Google Verified badge"
+   ],
+   [
+    "Money back program",
+    "Discontinued"
+   ],
+   [
+    "Screening to qualify",
+    "Screening, then regular re-evaluation"
+   ]
+  ]
+ },
+ "how-to-remove-a-page-from-google-search": {
+  "kind": "timeline",
+  "eyebrow": "SEO basics",
+  "title": "Removing a page you own from Google",
+  "items": [
+   [
+    "Request",
+    "Temporarily remove URL in Search Console"
+   ],
+   [
+    "Hidden",
+    "About six months out of results"
+   ],
+   [
+    "Fix",
+    "404 or 410, a password or noindex"
+   ],
+   [
+    "Permanent",
+    "The page stays out after the block ends"
+   ]
+  ]
+ },
+ "google-knowledge-panel": {
+  "kind": "pairs",
+  "eyebrow": "SEO basics",
+  "title": "Knowledge panel or Business Profile",
+  "heads": [
+   "Knowledge panel",
+   "Business Profile"
+  ],
+  "items": [
+   [
+    "People, places, organizations, things",
+    "Businesses with a location or service area"
+   ],
+   [
+    "Generated automatically",
+    "Created or claimed by the owner"
+   ],
+   [
+    "Claim it where the option appears",
+    "Verify it, then edit it"
+   ],
+   [
+    "Suggest changes through Feedback",
+    "Edit details directly"
+   ]
+  ]
+ },
+ "google-business-profile-performance": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "What the performance report counts",
+  "heads": [
+   "Finding you",
+   "Acting on it"
+  ],
+  "items": [
+   [
+    "Searches that showed the profile",
+    "Calls from the call button"
+   ],
+   [
+    "Unique views on Search and Maps",
+    "Direction requests"
+   ],
+   [
+    "Product and menu views",
+    "Website clicks and messages"
+   ]
+  ]
+ },
+ "google-business-profile-booking-link": {
+  "kind": "timeline",
+  "eyebrow": "Google Business Profile",
+  "title": "Adding a booking link to your profile",
+  "items": [
+   [
+    "Open",
+    "Your Business Profile on Search or Maps"
+   ],
+   [
+    "Select",
+    "Booking, then Add link"
+   ],
+   [
+    "Save",
+    "Enter the web address"
+   ],
+   [
+    "Prefer",
+    "Set the link that sits at the top"
+   ]
+  ]
+ },
+ "google-business-profile-products": {
+  "kind": "pairs",
+  "eyebrow": "Google Business Profile",
+  "title": "Two ways to add products",
+  "heads": [
+   "Product editor",
+   "Local Inventory app"
+  ],
+  "items": [
+   [
+    "Products without barcodes",
+    "Products with UPC or EAN barcodes"
+   ],
+   [
+    "Added by hand",
+    "Synced from your point of sale"
+   ],
+   [
+    "Shopping ads policy applies",
+    "Eligible countries and store types"
+   ]
+  ]
+ },
+ "what-is-eeat": {
+  "kind": "pillars",
+  "eyebrow": "Guide",
+  "title": "E-E-A-T: three qualities that hold up trust",
+  "items": [
+   [
+    "Experience",
+    "You have done the work"
+   ],
+   [
+    "Expertise",
+    "You know the subject"
+   ],
+   [
+    "Authoritativeness",
+    "Others point to you"
+   ]
+  ],
+  "base": "Trust: accurate, honest, safe"
+ },
+ "seo-keyword-research": {
+  "kind": "pairs",
+  "eyebrow": "Guide",
+  "title": "One search, one page",
+  "heads": [
+   "The search",
+   "The page that answers it"
+  ],
+  "items": [
+   [
+    "emergency plumber miami",
+    "Emergency plumbing"
+   ],
+   [
+    "water heater leaking from bottom",
+    "Water heater repair"
+   ],
+   [
+    "plumber coral gables",
+    "Areas we serve: Coral Gables"
+   ],
+   [
+    "how much to repipe a house",
+    "Repiping cost guide"
+   ]
+  ]
+ },
+ "how-long-does-seo-take": {
+  "kind": "timeline",
+  "eyebrow": "Guide",
+  "title": "What moves when",
+  "items": [
+   [
+    "Days",
+    "Fixes go live"
+   ],
+   [
+    "2 to 6 weeks",
+    "Google re-reads the site"
+   ],
+   [
+    "1 to 3 months",
+    "Easier searches move"
+   ],
+   [
+    "4 to 12 months",
+    "Contested searches shift"
+   ]
+  ]
+ },
+ "how-to-choose-an-seo-company": {
+  "kind": "pairs",
+  "eyebrow": "Guide",
+  "title": "Six questions, and the answer to expect",
+  "heads": [
+   "Ask",
+   "Expect"
+  ],
+  "items": [
+   [
+    "What will you do each month?",
+    "A list of tasks"
+   ],
+   [
+    "How will I see the work?",
+    "A log, with links"
+   ],
+   [
+    "Which searches?",
+    "A map of real ones"
+   ],
+   [
+    "Who owns the accounts?",
+    "You do"
+   ],
+   [
+    "How long am I tied in?",
+    "Month to month"
+   ],
+   [
+    "What can you promise?",
+    "The work, and a remedy"
+   ]
+  ]
+ },
+ "service-vs-ecommerce-vs-b2b-seo": {
+  "kind": "pillars",
+  "eyebrow": "Guide",
+  "title": "One method, three maps",
+  "items": [
+   [
+    "Service business",
+    "A trade and a place"
+   ],
+   [
+    "Online store",
+    "A product or category"
+   ],
+   [
+    "B2B firm",
+    "A problem, then a supplier"
+   ]
+  ],
+  "base": "Relevance = Read × Confirm × Choose"
+ },
+ "about": {
+  "kind": "timeline",
+  "eyebrow": "About",
+  "title": "From one idea to a published method",
+  "items": [
+   [
+    "2010",
+    "Thomas D’Souza starts in digital marketing"
+   ],
+   [
+    "2020",
+    "Relevant Search Media is founded"
+   ],
+   [
+    "2025",
+    "The D’Souza Equation in public use"
+   ],
+   [
+    "2026",
+    "413 checks published in full"
+   ]
+  ]
+ },
+ "commitments": {
+  "kind": "pairs",
+  "eyebrow": "In writing",
+  "title": "Two commitments, and the remedy for each",
+  "heads": [
+   "We commit to",
+   "If we miss"
+  ],
+  "items": [
+   [
+    "Every item in the plan ships and is logged",
+    "That 15-day period is free"
+   ],
+   [
+    "Half your mapped searches on page one by the end of month 4",
+    "We keep working at no charge"
+   ]
+  ]
+ },
+ "results": {
+  "kind": "stats",
+  "eyebrow": "The record",
+  "title": "The record in three figures",
+  "items": [
+   [
+    "900+",
+    "businesses served since 2020"
+   ],
+   [
+    "About 400",
+    "projects"
+   ],
+   [
+    "90%",
+    "successful"
+   ]
+  ]
+ },
+ "searches": {
+  "kind": "pairs",
+  "eyebrow": "Searches",
+  "title": "Six kinds of customer search",
+  "heads": [
+   "Kind",
+   "A plumber in Miami hears it as"
+  ],
+  "items": [
+   [
+    "Emergency",
+    "“emergency plumber miami”"
+   ],
+   [
+    "By fault",
+    "“water heater leaking from bottom”"
+   ],
+   [
+    "By service",
+    "“drain cleaning miami”"
+   ],
+   [
+    "By place",
+    "“plumber coral gables”"
+   ],
+   [
+    "By price",
+    "“how much to replace a water heater”"
+   ],
+   [
+    "By trust",
+    "“licensed plumber miami reviews”"
+   ]
+  ]
+ },
+ "your-plan": {
+  "kind": "timeline",
+  "eyebrow": "Your plan",
+  "title": "The first fifteen days",
+  "items": [
+   [
+    "Day 1",
+    "Discover"
+   ],
+   [
+    "Day 2",
+    "Market study"
+   ],
+   [
+    "Day 3",
+    "Full audit"
+   ],
+   [
+    "Day 4",
+    "Growth plan"
+   ],
+   [
+    "Day 5",
+    "Fixes go live"
+   ],
+   [
+    "Day 15",
+    "First report"
+   ]
+  ]
+ },
+ "ai-recommendation-index": {
+  "kind": "timeline",
+  "eyebrow": "The Index",
+  "title": "How an assistant arrives at a name",
+  "items": [
+   [
+    "It searches",
+    "the web, for the question"
+   ],
+   [
+    "It reads",
+    "pages, listings, reviews"
+   ],
+   [
+    "It compares",
+    "facts across sources"
+   ],
+   [
+    "It names",
+    "two or three businesses"
+   ]
+  ]
+ },
+ "open-log": {
+  "kind": "stats",
+  "eyebrow": "Open Log",
+  "title": "This website, Nov 28, 2026",
+  "items": [
+   [
+    "67",
+    "pages published"
+   ],
+   [
+    "413",
+    "checks run on each page"
+   ],
+   [
+    "0",
+    "checks failed"
+   ]
+  ]
+ },
+ "plumbers": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A plumber’s customers, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Help now",
+    "emergency plumber near me"
+   ],
+   [
+    "A fault explained",
+    "toilet keeps running"
+   ],
+   [
+    "One named job",
+    "water heater replacement"
+   ],
+   [
+    "Someone local",
+    "plumber coral gables"
+   ],
+   [
+    "A fair price",
+    "cost to repipe a house"
+   ]
+  ]
+ },
+ "hvac": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "An HVAC customer, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "It stopped working",
+    "ac not cooling"
+   ],
+   [
+    "A repair nearby",
+    "ac repair dallas"
+   ],
+   [
+    "A new system",
+    "new ac unit cost"
+   ],
+   [
+    "Regular care",
+    "ac tune up"
+   ],
+   [
+    "Air quality",
+    "duct cleaning"
+   ]
+  ]
+ },
+ "roofers": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A roofing customer, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Storm damage",
+    "roof repair after hail"
+   ],
+   [
+    "A leak",
+    "roof leak repair near me"
+   ],
+   [
+    "A new roof",
+    "roof replacement cost"
+   ],
+   [
+    "Insurance help",
+    "does insurance cover roof damage"
+   ],
+   [
+    "A roofer to trust",
+    "licensed roofer denver reviews"
+   ]
+  ]
+ },
+ "electricians": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "An electrician’s customer, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A fault now",
+    "power out in half the house"
+   ],
+   [
+    "A named job",
+    "panel upgrade"
+   ],
+   [
+    "Is it safe?",
+    "is aluminum wiring dangerous"
+   ],
+   [
+    "Someone licensed",
+    "licensed electrician near me"
+   ],
+   [
+    "A price",
+    "cost to rewire a house"
+   ]
+  ]
+ },
+ "dentists": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A new dental patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Relief today",
+    "emergency dentist near me"
+   ],
+   [
+    "One treatment",
+    "dental implants chicago"
+   ],
+   [
+    "Their insurance",
+    "dentist that takes delta dental"
+   ],
+   [
+    "A family practice",
+    "family dentist near me"
+   ],
+   [
+    "A cost",
+    "how much is a crown"
+   ]
+  ]
+ },
+ "law-firms": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A legal client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "What do I do?",
+    "what to do after a car accident"
+   ],
+   [
+    "A kind of lawyer",
+    "divorce lawyer new york"
+   ],
+   [
+    "What it costs",
+    "how much does a divorce cost"
+   ],
+   [
+    "Do I have a case?",
+    "can I sue my landlord"
+   ],
+   [
+    "Someone trusted",
+    "family lawyer near me reviews"
+   ]
+  ]
+ },
+ "contractors": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A remodeling customer, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Ideas",
+    "small kitchen remodel ideas"
+   ],
+   [
+    "A cost",
+    "bathroom remodel cost atlanta"
+   ],
+   [
+    "A project",
+    "kitchen remodeling contractor"
+   ],
+   [
+    "The process",
+    "do I need a permit to remodel"
+   ],
+   [
+    "Someone proven",
+    "licensed general contractor near me reviews"
+   ]
+  ]
+ },
+ "landscapers": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A landscaping customer, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Regular care",
+    "lawn care service near me"
+   ],
+   [
+    "A project",
+    "paver patio installation"
+   ],
+   [
+    "A design",
+    "backyard landscape design ideas"
+   ],
+   [
+    "A cost",
+    "how much does sod cost"
+   ],
+   [
+    "A seasonal job",
+    "spring cleanup"
+   ]
+  ]
+ },
+ "auto-repair": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A driver with a problem, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A symptom",
+    "car shaking when braking"
+   ],
+   [
+    "A repair",
+    "brake pad replacement"
+   ],
+   [
+    "Their make",
+    "honda mechanic houston"
+   ],
+   [
+    "A price",
+    "how much to replace brake pads"
+   ],
+   [
+    "Someone honest",
+    "honest mechanic near me reviews"
+   ]
+  ]
+ },
+ "realtors": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "Buyers and sellers, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A place to live",
+    "living in east austin"
+   ],
+   [
+    "Homes in an area",
+    "homes for sale in zilker"
+   ],
+   [
+    "A home’s value",
+    "what is my house worth"
+   ],
+   [
+    "How it works",
+    "how to sell a house fast"
+   ],
+   [
+    "An agent",
+    "top realtor in austin reviews"
+   ]
+  ]
+ },
+ "medical-clinics": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A patient seeking care, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "What is wrong?",
+    "sore throat that won’t go away"
+   ],
+   [
+    "Care nearby",
+    "urgent care near me"
+   ],
+   [
+    "A service",
+    "sports physical"
+   ],
+   [
+    "A doctor",
+    "female primary care doctor near me"
+   ],
+   [
+    "Insurance",
+    "clinic that accepts medicaid"
+   ]
+  ]
+ },
+ "accountants": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "An accounting client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A service",
+    "small business bookkeeping"
+   ],
+   [
+    "A problem",
+    "received an irs notice"
+   ],
+   [
+    "Their situation",
+    "accountant for contractors"
+   ],
+   [
+    "A question",
+    "llc or s corp"
+   ],
+   [
+    "A cost",
+    "how much does a cpa charge"
+   ]
+  ]
+ },
+ "chiropractors": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A chiropractic patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A visit today",
+    "chiropractor near me walk in"
+   ],
+   [
+    "Their complaint",
+    "chiropractor for sciatica"
+   ],
+   [
+    "The price",
+    "chiropractor cost without insurance"
+   ],
+   [
+    "Their insurance",
+    "chiropractor that takes insurance"
+   ],
+   [
+    "How often",
+    "how often should you see a chiropractor for back pain"
+   ]
+  ]
+ },
+ "pest-control": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A pest control customer, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "One pest",
+    "pest control for mice"
+   ],
+   [
+    "An exterminator",
+    "exterminator for roaches"
+   ],
+   [
+    "The cost",
+    "pest control cost per month"
+   ],
+   [
+    "Now",
+    "pest control near me open now"
+   ],
+   [
+    "Termites",
+    "termite inspection cost"
+   ]
+  ]
+ },
+ "med-spas": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A med spa client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A treatment nearby",
+    "med spa near me botox"
+   ],
+   [
+    "What it costs",
+    "how much is botox per unit"
+   ],
+   [
+    "The result",
+    "lip filler before and after"
+   ],
+   [
+    "Aftercare",
+    "lip filler aftercare"
+   ],
+   [
+    "Today",
+    "botox near me open now"
+   ]
+  ]
+ },
+ "painters": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A painting customer, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Inside or outside",
+    "painters near me interior"
+   ],
+   [
+    "The cost",
+    "house painting cost per square foot"
+   ],
+   [
+    "Cabinets",
+    "cabinet painting near me"
+   ],
+   [
+    "A small job",
+    "painters near me small jobs"
+   ],
+   [
+    "A business",
+    "commercial painting companies near me"
+   ]
+  ]
+ },
+ "cleaning-companies": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A cleaning customer, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A cleaner nearby",
+    "house cleaning near me prices"
+   ],
+   [
+    "The cost",
+    "house cleaning cost per hour"
+   ],
+   [
+    "Moving out",
+    "move out cleaning services near me"
+   ],
+   [
+    "A deep clean",
+    "deep cleaning services near me"
+   ],
+   [
+    "An office",
+    "commercial cleaning services near me"
+   ]
+  ]
+ },
+ "moving-companies": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A moving customer, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Movers nearby",
+    "movers near me prices"
+   ],
+   [
+    "The cost",
+    "how much do movers cost per hour"
+   ],
+   [
+    "A long move",
+    "long distance movers cost"
+   ],
+   [
+    "Not a broker",
+    "long distance movers that are not brokers"
+   ],
+   [
+    "One heavy thing",
+    "piano movers near me"
+   ]
+  ]
+ },
+ "veterinarians": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A pet owner, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Open now",
+    "vet near me open now"
+   ],
+   [
+    "An emergency",
+    "emergency vet clinic near me"
+   ],
+   [
+    "The cost",
+    "low cost vet clinics near me"
+   ],
+   [
+    "Ways to pay",
+    "veterinarian that does payment plans"
+   ],
+   [
+    "A home visit",
+    "veterinarian that makes house calls"
+   ]
+  ]
+ },
+ "locksmiths": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A locksmith’s customer, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Right now",
+    "locksmith near me open now"
+   ],
+   [
+    "A car",
+    "locksmith for cars near me"
+   ],
+   [
+    "The price",
+    "locksmith cost to open house door"
+   ],
+   [
+    "A new key",
+    "car key replacement cost"
+   ],
+   [
+    "Locked out",
+    "locked out of car"
+   ]
+  ]
+ },
+ "tree-services": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A tree service customer, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company nearby",
+    "tree service near me free estimate"
+   ],
+   [
+    "Removal cost",
+    "tree removal cost calculator"
+   ],
+   [
+    "Trimming",
+    "tree trimming service near me"
+   ],
+   [
+    "The stump",
+    "stump grinding near me"
+   ],
+   [
+    "An emergency",
+    "emergency tree removal service"
+   ]
+  ]
+ },
+ "garage-door-companies": {
+  "kind": "pairs",
+  "eyebrow": "Industry",
+  "title": "A garage door customer, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The fault",
+    "garage door wont close"
+   ],
+   [
+    "The spring",
+    "garage door spring replacement cost"
+   ],
+   [
+    "The opener",
+    "garage door opener repair near me"
+   ],
+   [
+    "Help nearby",
+    "garage door repair near me open now"
+   ],
+   [
+    "A new door",
+    "garage door installation cost"
+   ]
+  ]
+ },
+ "plumbers-dallas": {
+  "kind": "pairs",
+  "eyebrow": "Plumbers · Dallas",
+  "title": "Plumbing in North Texas, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Help now",
+    "emergency plumber dallas tx"
+   ],
+   [
+    "Under the slab",
+    "slab leak repair dallas"
+   ],
+   [
+    "Hot water",
+    "water heater repair dallas"
+   ],
+   [
+    "Drains",
+    "drain cleaning dallas tx"
+   ],
+   [
+    "The whole metro",
+    "plumber dallas fort worth"
+   ]
+  ]
+ },
+ "plumbers-houston": {
+  "kind": "pairs",
+  "eyebrow": "Plumbers · Houston",
+  "title": "Gulf Coast plumbing, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Someone tonight",
+    "24 hour plumber houston"
+   ],
+   [
+    "By neighborhood",
+    "plumber houston heights"
+   ],
+   [
+    "No charge to look",
+    "plumber houston free estimate"
+   ],
+   [
+    "The tap itself",
+    "why is the water in houston brown"
+   ],
+   [
+    "Hot water",
+    "water heater replacement houston"
+   ]
+  ]
+ },
+ "plumbers-new-york": {
+  "kind": "pairs",
+  "eyebrow": "Plumbers · New York",
+  "title": "New York plumbing, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Right now",
+    "plumber nyc 24 7"
+   ],
+   [
+    "By borough",
+    "emergency plumber manhattan"
+   ],
+   [
+    "What it costs",
+    "nyc plumber rates"
+   ],
+   [
+    "The apartment",
+    "water leak nyc apartment"
+   ],
+   [
+    "The water",
+    "why is my nyc water brown"
+   ]
+  ]
+ },
+ "plumbers-los-angeles": {
+  "kind": "pairs",
+  "eyebrow": "Plumbers · Los Angeles",
+  "title": "Southern California plumbing, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Emergency, by area",
+    "emergency plumber west los angeles"
+   ],
+   [
+    "The permit",
+    "water heater permit los angeles"
+   ],
+   [
+    "Money back",
+    "water heater rebate los angeles"
+   ],
+   [
+    "A price in the search",
+    "drain cleaning los angeles $100"
+   ],
+   [
+    "Finding the leak",
+    "water leak detection los angeles"
+   ]
+  ]
+ },
+ "plumbers-chicago": {
+  "kind": "pairs",
+  "eyebrow": "Plumbers · Chicago",
+  "title": "Midwest plumbing, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Open this minute",
+    "emergency plumber chicago open now"
+   ],
+   [
+    "By neighborhood",
+    "plumber chicago lakeview"
+   ],
+   [
+    "The hourly figure",
+    "plumber hourly rate chicago"
+   ],
+   [
+    "Sewer, not just drain",
+    "sewer cleaning chicago"
+   ],
+   [
+    "Is he licensed?",
+    "chicago plumbing license lookup"
+   ]
+  ]
+ },
+ "plumbers-miami": {
+  "kind": "pairs",
+  "eyebrow": "Plumbers · Miami",
+  "title": "South Florida plumbing, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The city next door",
+    "plumber miami beach"
+   ],
+   [
+    "Open at this hour",
+    "plumber in miami florida open now"
+   ],
+   [
+    "All night on the beach",
+    "24 hour plumber miami beach"
+   ],
+   [
+    "After the rain",
+    "storm drain cleaning miami"
+   ],
+   [
+    "The color of the water",
+    "why is the water brown in miami"
+   ]
+  ]
+ },
+ "plumbers-atlanta": {
+  "kind": "pairs",
+  "eyebrow": "Plumbers · Atlanta",
+  "title": "Georgia plumbing, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The bill arrived",
+    "why is my atlanta water bill so high"
+   ],
+   [
+    "Something is wrong",
+    "water issues in atlanta"
+   ],
+   [
+    "Tonight",
+    "24 hour plumber atlanta"
+   ],
+   [
+    "A new heater",
+    "tankless water heater atlanta"
+   ],
+   [
+    "The drain",
+    "drain cleaning atlanta ga"
+   ]
+  ]
+ },
+ "plumbers-phoenix": {
+  "kind": "pairs",
+  "eyebrow": "Plumbers · Phoenix",
+  "title": "Desert plumbing, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Under the floor",
+    "slab leak detection phoenix"
+   ],
+   [
+    "The bill",
+    "why is my phoenix water bill so high"
+   ],
+   [
+    "Homes only",
+    "plumber phoenix residential"
+   ],
+   [
+    "Businesses",
+    "commercial drain cleaning phoenix"
+   ],
+   [
+    "The heater",
+    "water heater replacement phoenix"
+   ]
+  ]
+ },
+ "plumbers-denver": {
+  "kind": "pairs",
+  "eyebrow": "Plumbers · Denver",
+  "title": "Front Range plumbing, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The sewer",
+    "sewer cleaning denver"
+   ],
+   [
+    "Urgent help",
+    "emergency plumbing denver"
+   ],
+   [
+    "The right Denver",
+    "plumber denver colorado"
+   ],
+   [
+    "Tap water",
+    "is denver tap water safe to drink"
+   ],
+   [
+    "Hot water",
+    "tankless water heater denver co"
+   ]
+  ]
+ },
+ "plumbers-fresno": {
+  "kind": "pairs",
+  "eyebrow": "Plumbers · Fresno",
+  "title": "Central Valley plumbing, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Fix it myself",
+    "water heater parts fresno"
+   ],
+   [
+    "Homes only",
+    "plumbers fresno residential"
+   ],
+   [
+    "Tonight",
+    "24 hour plumber fresno"
+   ],
+   [
+    "The heater",
+    "water heater repair fresno"
+   ],
+   [
+    "What it costs",
+    "slab leak detection cost"
+   ]
+  ]
+ },
+ "hvac-dallas": {
+  "kind": "pairs",
+  "eyebrow": "HVAC · Dallas",
+  "title": "North Texas cooling, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Cool air tonight",
+    "24 hour ac repair dallas"
+   ],
+   [
+    "Across the metroplex",
+    "ac repair dallas fort worth"
+   ],
+   [
+    "The big bill",
+    "hvac replacement cost dallas"
+   ],
+   [
+    "Is a heat pump right here?",
+    "are heat pumps good in texas"
+   ],
+   [
+    "Heat, sometimes",
+    "furnace repair dallas tx"
+   ]
+  ]
+ },
+ "hvac-houston": {
+  "kind": "pairs",
+  "eyebrow": "HVAC · Houston",
+  "title": "Gulf Coast cooling, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "By neighborhood, at night",
+    "24 hour ac repair heights houston"
+   ],
+   [
+    "No charge to look",
+    "ac repair houston free estimate"
+   ],
+   [
+    "The average",
+    "average ac replacement cost in houston"
+   ],
+   [
+    "Which system?",
+    "heat pump vs ac in houston"
+   ],
+   [
+    "Does it work here?",
+    "do heat pumps work in houston"
+   ]
+  ]
+ },
+ "hvac-new-york": {
+  "kind": "pairs",
+  "eyebrow": "HVAC · New York",
+  "title": "New York heating and cooling, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The window unit",
+    "window ac installation cost nyc"
+   ],
+   [
+    "What is allowed",
+    "air conditioning nyc law"
+   ],
+   [
+    "A heat pump in a flat",
+    "heat pump nyc apartment"
+   ],
+   [
+    "Money back",
+    "nyc hvac rebate"
+   ],
+   [
+    "It stopped",
+    "emergency hvac repair nyc"
+   ]
+  ]
+ },
+ "hvac-los-angeles": {
+  "kind": "pairs",
+  "eyebrow": "HVAC · Los Angeles",
+  "title": "Southern California heating and cooling, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The rebate",
+    "los angeles hvac rebate"
+   ],
+   [
+    "What a heat pump costs",
+    "heat pump los angeles cost"
+   ],
+   [
+    "The old heater",
+    "floor furnace repair los angeles"
+   ],
+   [
+    "Open today",
+    "ac repair los angeles open now"
+   ],
+   [
+    "The rules",
+    "air conditioning los angeles law"
+   ]
+  ]
+ },
+ "hvac-chicago": {
+  "kind": "pairs",
+  "eyebrow": "HVAC · Chicago",
+  "title": "Midwest heating and cooling, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Both at once",
+    "furnace and ac replacement cost chicago"
+   ],
+   [
+    "Which to choose",
+    "heat pump vs furnace chicago"
+   ],
+   [
+    "Before it breaks",
+    "furnace maintenance chicago"
+   ],
+   [
+    "It broke",
+    "emergency hvac repair chicago"
+   ],
+   [
+    "The rules",
+    "air conditioning ordinance chicago"
+   ]
+  ]
+ },
+ "hvac-miami": {
+  "kind": "pairs",
+  "eyebrow": "HVAC · Miami",
+  "title": "South Florida cooling, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The city next door",
+    "ac repair miami beach"
+   ],
+   [
+    "The county",
+    "ac repair miami dade"
+   ],
+   [
+    "At any hour",
+    "24 hour ac repair miami"
+   ],
+   [
+    "A renter’s question",
+    "is broken ac a maintenance emergency"
+   ],
+   [
+    "Upkeep",
+    "hvac maintenance miami"
+   ]
+  ]
+ },
+ "hvac-atlanta": {
+  "kind": "pairs",
+  "eyebrow": "HVAC · Atlanta",
+  "title": "Georgia heating and cooling, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "What a new system costs",
+    "hvac replacement cost atlanta"
+   ],
+   [
+    "Will insurance pay?",
+    "is ac replacement covered by insurance"
+   ],
+   [
+    "A heat pump",
+    "heat pump installation atlanta"
+   ],
+   [
+    "It stopped",
+    "emergency hvac repair atlanta"
+   ],
+   [
+    "Keep it running",
+    "hvac service atlanta"
+   ]
+  ]
+ },
+ "hvac-phoenix": {
+  "kind": "pairs",
+  "eyebrow": "HVAC · Phoenix",
+  "title": "Desert cooling, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Now",
+    "emergency ac service phoenix"
+   ],
+   [
+    "The price of a new one",
+    "ac replacement cost phoenix az"
+   ],
+   [
+    "Statewide price",
+    "how much is a new ac unit in az"
+   ],
+   [
+    "The pool",
+    "pool heat pump phoenix"
+   ],
+   [
+    "Heat, briefly",
+    "heating repair phoenix az"
+   ]
+  ]
+ },
+ "hvac-denver": {
+  "kind": "pairs",
+  "eyebrow": "HVAC · Denver",
+  "title": "Front Range heating and cooling, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The rebate",
+    "heat pump denver rebate"
+   ],
+   [
+    "The cost",
+    "heat pump cost denver"
+   ],
+   [
+    "No heat",
+    "furnace repair denver co"
+   ],
+   [
+    "Adding cooling",
+    "denver air conditioning installation"
+   ],
+   [
+    "Replacing it all",
+    "hvac replacement cost denver"
+   ]
+  ]
+ },
+ "hvac-fresno": {
+  "kind": "pairs",
+  "eyebrow": "HVAC · Fresno",
+  "title": "Central Valley heating and cooling, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Fix it",
+    "ac repair fresno ca"
+   ],
+   [
+    "Keep it going",
+    "ac maintenance fresno"
+   ],
+   [
+    "Compare them",
+    "fresno hvac companies"
+   ],
+   [
+    "Winter",
+    "heater repair fresno"
+   ],
+   [
+    "A new system",
+    "ac system replacement cost"
+   ]
+  ]
+ },
+ "electricians-dallas": {
+  "kind": "pairs",
+  "eyebrow": "Electricians · Dallas",
+  "title": "North Texas electrical work, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Power in a storm",
+    "generator installation dallas"
+   ],
+   [
+    "The car",
+    "ev charger installation dallas"
+   ],
+   [
+    "The paperwork",
+    "dallas electrical permit"
+   ],
+   [
+    "A second opinion",
+    "electrical inspection dallas"
+   ],
+   [
+    "Right now",
+    "24 hour electrician dallas"
+   ]
+  ]
+ },
+ "electricians-houston": {
+  "kind": "pairs",
+  "eyebrow": "Electricians · Houston",
+  "title": "Gulf Coast electrical work, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Never again",
+    "generator installation houston tx"
+   ],
+   [
+    "What it costs",
+    "how much does it cost to get a home generator installed"
+   ],
+   [
+    "The city form",
+    "houston electrical permit application"
+   ],
+   [
+    "The inspector",
+    "electrical inspection city of houston"
+   ],
+   [
+    "By neighborhood",
+    "electrician houston heights"
+   ]
+  ]
+ },
+ "electricians-new-york": {
+  "kind": "pairs",
+  "eyebrow": "Electricians · New York",
+  "title": "New York electrical work, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The rate",
+    "nyc electrician hourly rate"
+   ],
+   [
+    "The permit",
+    "nyc electrical permit lookup"
+   ],
+   [
+    "The inspection",
+    "electrical inspection nyc"
+   ],
+   [
+    "A small job",
+    "lamp rewiring nyc"
+   ],
+   [
+    "Tonight",
+    "24 hour electrician nyc"
+   ]
+  ]
+ },
+ "electricians-los-angeles": {
+  "kind": "pairs",
+  "eyebrow": "Electricians · Los Angeles",
+  "title": "Southern California electrical work, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The panel",
+    "electrical panel upgrade cost los angeles"
+   ],
+   [
+    "The permit for it",
+    "electrical panel upgrade permit los angeles"
+   ],
+   [
+    "The charger",
+    "ev charger installation cost los angeles"
+   ],
+   [
+    "The hourly figure",
+    "los angeles electrician hourly rate"
+   ],
+   [
+    "How long?",
+    "how long does a panel upgrade take"
+   ]
+  ]
+ },
+ "electricians-chicago": {
+  "kind": "pairs",
+  "eyebrow": "Electricians · Chicago",
+  "title": "Midwest electrical work, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The code",
+    "can you use romex in chicago"
+   ],
+   [
+    "The permit fee",
+    "chicago electrical permit fee"
+   ],
+   [
+    "The inspection",
+    "chicago electrical inspection request"
+   ],
+   [
+    "The hourly figure",
+    "electrician hourly rate chicago"
+   ],
+   [
+    "The panel",
+    "electrical panel upgrade chicago"
+   ]
+  ]
+ },
+ "electricians-miami": {
+  "kind": "pairs",
+  "eyebrow": "Electricians · Miami",
+  "title": "South Florida electrical work, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "By city",
+    "electrician miami beach"
+   ],
+   [
+    "Backup power",
+    "generator installation miami"
+   ],
+   [
+    "The county inspection",
+    "electrical inspection miami dade"
+   ],
+   [
+    "The car",
+    "ev charger installation miami"
+   ],
+   [
+    "At night",
+    "24 hour electrician miami"
+   ]
+  ]
+ },
+ "electricians-atlanta": {
+  "kind": "pairs",
+  "eyebrow": "Electricians · Atlanta",
+  "title": "Georgia electrical work, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Backup power",
+    "generator installation atlanta"
+   ],
+   [
+    "The charger",
+    "ev charger installation atlanta"
+   ],
+   [
+    "Fast charging",
+    "ev fast charger installation cost"
+   ],
+   [
+    "The permit",
+    "atlanta electrical permit"
+   ],
+   [
+    "Tonight",
+    "24 hour electrician atlanta"
+   ]
+  ]
+ },
+ "electricians-phoenix": {
+  "kind": "pairs",
+  "eyebrow": "Electricians · Phoenix",
+  "title": "Desert electrical work, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The big upgrade",
+    "400 amp panel upgrade phoenix"
+   ],
+   [
+    "The usual upgrade",
+    "electric panel upgrade phoenix"
+   ],
+   [
+    "Homes only",
+    "electrician phoenix residential"
+   ],
+   [
+    "The charger",
+    "ev charger installation phoenix az"
+   ],
+   [
+    "The permit",
+    "phoenix electrical permit"
+   ]
+  ]
+ },
+ "electricians-denver": {
+  "kind": "pairs",
+  "eyebrow": "Electricians · Denver",
+  "title": "Front Range electrical work, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The fee",
+    "denver electrical permit fees"
+   ],
+   [
+    "The record",
+    "denver electrical permit search"
+   ],
+   [
+    "The panel",
+    "electrical panel upgrade denver"
+   ],
+   [
+    "The charger",
+    "ev charger installation denver"
+   ],
+   [
+    "The inspection",
+    "electrical inspection denver"
+   ]
+  ]
+ },
+ "electricians-fresno": {
+  "kind": "pairs",
+  "eyebrow": "Electricians · Fresno",
+  "title": "Central Valley electrical work, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Homes only",
+    "electrician fresno residential"
+   ],
+   [
+    "Backup on gas",
+    "natural gas generator installation fresno ca"
+   ],
+   [
+    "The charger",
+    "ev charger installation fresno"
+   ],
+   [
+    "City permit",
+    "city of fresno electrical permit"
+   ],
+   [
+    "County permit",
+    "fresno county electrical permit"
+   ]
+  ]
+ },
+ "roofers-dallas": {
+  "kind": "pairs",
+  "eyebrow": "Roofers · Dallas",
+  "title": "A North Texas roof, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "After the storm",
+    "hail damage roof repair dallas"
+   ],
+   [
+    "Will the insurer pay?",
+    "does insurance cover hail damage to roof"
+   ],
+   [
+    "The local average",
+    "average roof replacement cost in dallas texas"
+   ],
+   [
+    "The permit",
+    "dallas roofing permit"
+   ],
+   [
+    "Flat and commercial",
+    "commercial flat roofing dallas"
+   ]
+  ]
+ },
+ "roofers-houston": {
+  "kind": "pairs",
+  "eyebrow": "Roofers · Houston",
+  "title": "A Gulf Coast roof, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "By neighborhood",
+    "roof repair houston heights"
+   ],
+   [
+    "The repair bill",
+    "roof repair houston cost"
+   ],
+   [
+    "Is the estimate free?",
+    "do roofers give free estimates"
+   ],
+   [
+    "Metal instead",
+    "metal roof houston tx"
+   ],
+   [
+    "Flat roofs",
+    "flat roof repair specialists houston tx"
+   ]
+  ]
+ },
+ "roofers-new-york": {
+  "kind": "pairs",
+  "eyebrow": "Roofers · New York",
+  "title": "A New York roof, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "It is dripping",
+    "ceiling leak nyc"
+   ],
+   [
+    "The flat roof",
+    "flat roof replacement nyc"
+   ],
+   [
+    "The price",
+    "roof repair nyc cost"
+   ],
+   [
+    "The permit",
+    "nyc roof permit"
+   ],
+   [
+    "How long will it last?",
+    "how long does a roof last in ny"
+   ]
+  ]
+ },
+ "roofers-los-angeles": {
+  "kind": "pairs",
+  "eyebrow": "Roofers · Los Angeles",
+  "title": "A Southern California roof, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The classic tile",
+    "spanish roof tiles los angeles"
+   ],
+   [
+    "Fixing tile",
+    "tile roof repair los angeles"
+   ],
+   [
+    "Modern metal",
+    "standing seam metal roof los angeles"
+   ],
+   [
+    "The bill",
+    "roof replacement cost los angeles"
+   ],
+   [
+    "How long it lasts",
+    "how long does a tile roof last in california"
+   ]
+  ]
+ },
+ "roofers-chicago": {
+  "kind": "pairs",
+  "eyebrow": "Roofers · Chicago",
+  "title": "A Midwest roof, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The flat roof bill",
+    "flat roof replacement cost chicago"
+   ],
+   [
+    "The permit question",
+    "do you need a permit to replace a roof in chicago"
+   ],
+   [
+    "A specialist",
+    "flat roof contractors chicago"
+   ],
+   [
+    "A repair",
+    "roof repair chicago cost"
+   ],
+   [
+    "Old tile",
+    "clay tile roof chicago"
+   ]
+  ]
+ },
+ "roofers-miami": {
+  "kind": "pairs",
+  "eyebrow": "Roofers · Miami",
+  "title": "A South Florida roof, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Is it approved?",
+    "metal roof miami dade approved"
+   ],
+   [
+    "The permit record",
+    "miami roof permit search"
+   ],
+   [
+    "Flat roof doubts",
+    "are flat roofs bad in florida"
+   ],
+   [
+    "Tile",
+    "tile roof repair miami"
+   ],
+   [
+    "By city",
+    "roof repair miami springs"
+   ]
+  ]
+ },
+ "roofers-atlanta": {
+  "kind": "pairs",
+  "eyebrow": "Roofers · Atlanta",
+  "title": "A Georgia roof, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "What the insurer pays",
+    "how much does insurance pay for roof replacement"
+   ],
+   [
+    "Is a leak covered?",
+    "is roof leaks covered by insurance"
+   ],
+   [
+    "The local cost",
+    "roof replacement cost atlanta ga"
+   ],
+   [
+    "Metal for a house",
+    "metal roofing atlanta residential"
+   ],
+   [
+    "A repair",
+    "roof leak repair atlanta"
+   ]
+  ]
+ },
+ "roofers-phoenix": {
+  "kind": "pairs",
+  "eyebrow": "Roofers · Phoenix",
+  "title": "A desert roof, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Under the tile",
+    "roof underlayment replacement cost phoenix"
+   ],
+   [
+    "How long?",
+    "how long does a tile roof last in phoenix"
+   ],
+   [
+    "Flat roofs",
+    "flat roof repair phoenix az"
+   ],
+   [
+    "Tile work",
+    "tile roof repair phoenix"
+   ],
+   [
+    "The total",
+    "average roof replacement cost in phoenix arizona"
+   ]
+  ]
+ },
+ "roofers-denver": {
+  "kind": "pairs",
+  "eyebrow": "Roofers · Denver",
+  "title": "A Front Range roof, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The permit fee",
+    "denver roofing permit fee"
+   ],
+   [
+    "The permit record",
+    "denver roof permit lookup"
+   ],
+   [
+    "Who may do it",
+    "denver roofing license requirements"
+   ],
+   [
+    "The code",
+    "denver roofing codes"
+   ],
+   [
+    "The cost",
+    "average roof replacement cost denver"
+   ]
+  ]
+ },
+ "roofers-fresno": {
+  "kind": "pairs",
+  "eyebrow": "Roofers · Fresno",
+  "title": "A Central Valley roof, in five real searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The price",
+    "roof repair fresno prices"
+   ],
+   [
+    "For free?",
+    "can i get my roof replaced for free"
+   ],
+   [
+    "City permit",
+    "city of fresno roofing permit"
+   ],
+   [
+    "County permit",
+    "fresno county roofing permit"
+   ],
+   [
+    "How long?",
+    "how long does it take to get a roofing permit"
+   ]
+  ]
+ },
+ "dentists-dallas": {
+  "kind": "pairs",
+  "eyebrow": "Dentists · Dallas",
+  "title": "A new dental patient in North Texas, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "In pain, uninsured",
+    "emergency dentist dallas no insurance"
+   ],
+   [
+    "Open at this hour",
+    "emergency dentist dallas open now"
+   ],
+   [
+    "Spreading the cost",
+    "affordable dentist dallas accepting payment plans"
+   ],
+   [
+    "Implants",
+    "dental implants dallas cost"
+   ],
+   [
+    "Aligners",
+    "invisalign cost dallas with insurance"
+   ]
+  ]
+ },
+ "dentists-houston": {
+  "kind": "pairs",
+  "eyebrow": "Dentists · Houston",
+  "title": "A Gulf Coast dental patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Any hour",
+    "emergency dentist houston 24/7"
+   ],
+   [
+    "For the children",
+    "pediatric dentist houston that accept medicaid"
+   ],
+   [
+    "On a budget",
+    "cheap dentist in houston no insurance accepting payment plans"
+   ],
+   [
+    "By neighborhood",
+    "invisalign houston heights"
+   ],
+   [
+    "Another route",
+    "dental schools in houston that take patients"
+   ]
+  ]
+ },
+ "dentists-new-york": {
+  "kind": "pairs",
+  "eyebrow": "Dentists · New York",
+  "title": "A New York dental patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The borough",
+    "dentist nyc bronx"
+   ],
+   [
+    "Medicaid",
+    "nyc dentist that accept medicaid"
+   ],
+   [
+    "Does it cover it?",
+    "does nyc medicaid cover dental"
+   ],
+   [
+    "Paying over time",
+    "invisalign nyc payment plan"
+   ],
+   [
+    "Without cover",
+    "teeth whitening nyc cost without insurance"
+   ]
+  ]
+ },
+ "dentists-los-angeles": {
+  "kind": "pairs",
+  "eyebrow": "Dentists · Los Angeles",
+  "title": "A Southern California dental patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "State coverage",
+    "dentist los angeles that take medical"
+   ],
+   [
+    "Paying monthly",
+    "dentist los angeles accepting payment plans"
+   ],
+   [
+    "A whiter smile",
+    "teeth whitening los angeles prices"
+   ],
+   [
+    "Implants",
+    "average cost of dental implants in los angeles"
+   ],
+   [
+    "For children",
+    "kids dentist los angeles"
+   ]
+  ]
+ },
+ "dentists-chicago": {
+  "kind": "pairs",
+  "eyebrow": "Dentists · Chicago",
+  "title": "A Midwest dental patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "On a Sunday",
+    "emergency dentist chicago open sunday"
+   ],
+   [
+    "Uninsured",
+    "emergency dentist chicago no insurance"
+   ],
+   [
+    "By neighborhood",
+    "pediatric dentist chicago south loop"
+   ],
+   [
+    "Monthly payments",
+    "invisalign chicago payment plan"
+   ],
+   [
+    "State coverage",
+    "chicago dentist that accepts medicaid"
+   ]
+  ]
+ },
+ "dentists-miami": {
+  "kind": "pairs",
+  "eyebrow": "Dentists · Miami",
+  "title": "A South Florida dental patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Implants, priced",
+    "dental implants miami cost"
+   ],
+   [
+    "Whitening, by district",
+    "teeth whitening miami brickell"
+   ],
+   [
+    "Aligners nearby",
+    "invisalign miami lakes"
+   ],
+   [
+    "For the children",
+    "pediatric dentist miami gardens"
+   ],
+   [
+    "Without cover",
+    "dental cleaning miami no insurance"
+   ]
+  ]
+ },
+ "dentists-atlanta": {
+  "kind": "pairs",
+  "eyebrow": "Dentists · Atlanta",
+  "title": "A Georgia dental patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "An alternative",
+    "dental schools in atlanta that take patients"
+   ],
+   [
+    "State coverage",
+    "dentist atlanta that take medicaid"
+   ],
+   [
+    "Paying monthly",
+    "affordable dentist atlanta accepting payment plans"
+   ],
+   [
+    "Open now",
+    "emergency dentist atlanta open now"
+   ],
+   [
+    "By neighborhood",
+    "dentist atlanta midtown"
+   ]
+  ]
+ },
+ "dentists-phoenix": {
+  "kind": "pairs",
+  "eyebrow": "Dentists · Phoenix",
+  "title": "A Valley dental patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "State coverage",
+    "phoenix dentist that accept ahcccs"
+   ],
+   [
+    "For the kids",
+    "dentist phoenix kids"
+   ],
+   [
+    "Right now",
+    "dentist phoenix open now"
+   ],
+   [
+    "Paying later",
+    "emergency dentist phoenix accepting payment plans"
+   ],
+   [
+    "Implants",
+    "cost of dental implants in arizona"
+   ]
+  ]
+ },
+ "dentists-denver": {
+  "kind": "pairs",
+  "eyebrow": "Dentists · Denver",
+  "title": "A Front Range dental patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The whole brief",
+    "open and affordable dentist denver"
+   ],
+   [
+    "Aligner offers",
+    "invisalign deals denver"
+   ],
+   [
+    "State coverage",
+    "denver dentist that accept medicaid"
+   ],
+   [
+    "Uninsured, urgent",
+    "emergency dentist denver no insurance"
+   ],
+   [
+    "The right city",
+    "dentist denver colorado"
+   ]
+  ]
+ },
+ "dentists-fresno": {
+  "kind": "pairs",
+  "eyebrow": "Dentists · Fresno",
+  "title": "A Central Valley dental patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Coverage, every time",
+    "dentist fresno ca accepts medical"
+   ],
+   [
+    "Emergency, covered",
+    "emergency dentist fresno ca medi-cal"
+   ],
+   [
+    "For children",
+    "pediatric dentist fresno ca medi-cal"
+   ],
+   [
+    "At night",
+    "24 hour dentist fresno"
+   ],
+   [
+    "Help with cost",
+    "how can i get free dental work in california"
+   ]
+  ]
+ },
+ "law-firms-dallas": {
+  "kind": "pairs",
+  "eyebrow": "Law firms · Dallas",
+  "title": "A North Texas legal client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The first meeting",
+    "dallas divorce lawyer free consultation"
+   ],
+   [
+    "The fee",
+    "divorce lawyers dallas cost"
+   ],
+   [
+    "No win, no fee",
+    "employment lawyer dallas contingency"
+   ],
+   [
+    "A referral",
+    "dallas lawyer referral service"
+   ],
+   [
+    "The county",
+    "lawyer dallas county"
+   ]
+  ]
+ },
+ "law-firms-houston": {
+  "kind": "pairs",
+  "eyebrow": "Law firms · Houston",
+  "title": "A Gulf Coast legal client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "In Spanish",
+    "divorce lawyers houston spanish speaking"
+   ],
+   [
+    "What it costs",
+    "how much does a divorce lawyer cost in houston"
+   ],
+   [
+    "When money is short",
+    "employment lawyer houston pro bono"
+   ],
+   [
+    "Renters",
+    "tenant lawyer houston free consultation"
+   ],
+   [
+    "After a crash",
+    "car wreck lawyer houston"
+   ]
+  ]
+ },
+ "law-firms-new-york": {
+  "kind": "pairs",
+  "eyebrow": "Law firms · New York",
+  "title": "A New York legal client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Cost, for renters",
+    "how much does a tenant lawyer cost in nyc"
+   ],
+   [
+    "Cost, for a ticket",
+    "how much does a traffic lawyer cost in nyc"
+   ],
+   [
+    "Leaving a job",
+    "employment lawyer nyc severance package"
+   ],
+   [
+    "Being let go",
+    "employment lawyer nyc wrongful termination"
+   ],
+   [
+    "The borough",
+    "tenant lawyer nyc queens"
+   ]
+  ]
+ },
+ "law-firms-los-angeles": {
+  "kind": "pairs",
+  "eyebrow": "Law firms · Los Angeles",
+  "title": "A Southern California legal client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The county",
+    "tenant lawyer los angeles county"
+   ],
+   [
+    "On contingency",
+    "employment lawyer los angeles contingency"
+   ],
+   [
+    "The divorce bill",
+    "how much does a divorce lawyer cost in los angeles"
+   ],
+   [
+    "Free help",
+    "criminal defense attorney los angeles pro bono"
+   ],
+   [
+    "After a crash",
+    "car accident lawyer los angeles free consultation"
+   ]
+  ]
+ },
+ "law-firms-chicago": {
+  "kind": "pairs",
+  "eyebrow": "Law firms · Chicago",
+  "title": "A Midwest legal client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Low cost",
+    "divorce lawyers chicago low cost"
+   ],
+   [
+    "The general price",
+    "how much does a lawyer cost in chicago"
+   ],
+   [
+    "Contingency",
+    "employment lawyer chicago contingency"
+   ],
+   [
+    "Evictions",
+    "eviction lawyer chicago"
+   ],
+   [
+    "Federal cases",
+    "federal criminal defense lawyer chicago"
+   ]
+  ]
+ },
+ "law-firms-miami": {
+  "kind": "pairs",
+  "eyebrow": "Law firms · Miami",
+  "title": "A South Florida legal client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Immigration, first meeting",
+    "immigration lawyer miami free consultation"
+   ],
+   [
+    "“Labor”, not employment",
+    "labor lawyer miami free consultation"
+   ],
+   [
+    "The county",
+    "eviction lawyer miami dade"
+   ],
+   [
+    "A nearby city",
+    "divorce lawyer miami lakes"
+   ],
+   [
+    "North of the river",
+    "car accident lawyer north miami"
+   ]
+  ]
+ },
+ "law-firms-atlanta": {
+  "kind": "pairs",
+  "eyebrow": "Law firms · Atlanta",
+  "title": "A Georgia legal client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A local field",
+    "entertainment lawyer atlanta free consultation"
+   ],
+   [
+    "Family",
+    "family lawyer atlanta ga"
+   ],
+   [
+    "Renting",
+    "landlord tenant lawyer atlanta ga"
+   ],
+   [
+    "Immigration, priced",
+    "immigration lawyer atlanta cost"
+   ],
+   [
+    "Work",
+    "employment lawyers atlanta free consultation"
+   ]
+  ]
+ },
+ "law-firms-phoenix": {
+  "kind": "pairs",
+  "eyebrow": "Law firms · Phoenix",
+  "title": "A Valley legal client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Family",
+    "family lawyers phoenix"
+   ],
+   [
+    "Divorce, priced",
+    "divorce lawyers phoenix cost"
+   ],
+   [
+    "Renters’ rights",
+    "tenant rights lawyer phoenix"
+   ],
+   [
+    "A first meeting",
+    "tenant lawyer phoenix free consultation"
+   ],
+   [
+    "Work",
+    "labor lawyer phoenix az"
+   ]
+  ]
+ },
+ "law-firms-denver": {
+  "kind": "pairs",
+  "eyebrow": "Law firms · Denver",
+  "title": "A Front Range legal client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Who you serve",
+    "divorce lawyers denver for men"
+   ],
+   [
+    "Contingency",
+    "employment lawyers denver contingency"
+   ],
+   [
+    "First meeting",
+    "criminal defense attorney denver free consultation"
+   ],
+   [
+    "Renters",
+    "tenant lawyer denver free consultation"
+   ],
+   [
+    "The right city",
+    "lawyer denver colorado"
+   ]
+  ]
+ },
+ "law-firms-fresno": {
+  "kind": "pairs",
+  "eyebrow": "Law firms · Fresno",
+  "title": "A Central Valley legal client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A pointer",
+    "fresno lawyer referral service"
+   ],
+   [
+    "How fees work",
+    "personal injury lawyer fee structure"
+   ],
+   [
+    "Near the courts",
+    "immigration lawyer downtown fresno"
+   ],
+   [
+    "A common charge",
+    "dui lawyer fresno"
+   ],
+   [
+    "Renting",
+    "how much does a tenant lawyer cost"
+   ]
+  ]
+ },
+ "contractors-dallas": {
+  "kind": "pairs",
+  "eyebrow": "Contractors · Dallas",
+  "title": "A North Texas remodel, in five planning searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The kitchen budget",
+    "kitchen remodel dallas cost"
+   ],
+   [
+    "A backyard unit",
+    "dallas adu rules"
+   ],
+   [
+    "Checking the contractor",
+    "dallas contractor license search"
+   ],
+   [
+    "Permit fees",
+    "dallas building permit fee schedule"
+   ],
+   [
+    "Doing it alone",
+    "can you build a home addition yourself"
+   ]
+  ]
+ },
+ "contractors-houston": {
+  "kind": "pairs",
+  "eyebrow": "Contractors · Houston",
+  "title": "A Gulf Coast building project, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Adding on",
+    "home additions houston tx"
+   ],
+   [
+    "A unit in the yard",
+    "houston adu requirements"
+   ],
+   [
+    "Is a license needed?",
+    "general contractor license houston texas"
+   ],
+   [
+    "The permit",
+    "houston building permit application"
+   ],
+   [
+    "The kitchen",
+    "kitchen remodel cost houston"
+   ]
+  ]
+ },
+ "contractors-new-york": {
+  "kind": "pairs",
+  "eyebrow": "Contractors · New York",
+  "title": "A New York renovation, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The license, by name",
+    "nyc contractor license search by name"
+   ],
+   [
+    "The permit",
+    "nyc building permit search by address"
+   ],
+   [
+    "Getting it filed",
+    "nyc building permit expediter"
+   ],
+   [
+    "The kitchen",
+    "kitchen remodel nyc cost"
+   ],
+   [
+    "The bathroom",
+    "bathroom remodel nyc cost"
+   ]
+  ]
+ },
+ "contractors-los-angeles": {
+  "kind": "pairs",
+  "eyebrow": "Contractors · Los Angeles",
+  "title": "A Southern California building project, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The cost of a unit",
+    "adu los angeles cost"
+   ],
+   [
+    "What is required",
+    "adu los angeles requirements"
+   ],
+   [
+    "What it looks like",
+    "adu los angeles photos"
+   ],
+   [
+    "An addition",
+    "home addition cost los angeles"
+   ],
+   [
+    "The record",
+    "los angeles building permit history"
+   ]
+  ]
+ },
+ "contractors-chicago": {
+  "kind": "pairs",
+  "eyebrow": "Contractors · Chicago",
+  "title": "A Midwest remodel, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The new units",
+    "adu chicago ordinance"
+   ],
+   [
+    "The basement",
+    "basement remodel cost chicago"
+   ],
+   [
+    "The license",
+    "chicago contractor license lookup"
+   ],
+   [
+    "The permit",
+    "chicago building permit status"
+   ],
+   [
+    "The kitchen",
+    "kitchen remodel chicago cost"
+   ]
+  ]
+ },
+ "contractors-miami": {
+  "kind": "pairs",
+  "eyebrow": "Contractors · Miami",
+  "title": "A South Florida building project, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The county license",
+    "miami dade contractor license search"
+   ],
+   [
+    "A backyard unit",
+    "adu miami dade cost"
+   ],
+   [
+    "The bathroom",
+    "bathroom remodel miami cost"
+   ],
+   [
+    "On the Beach",
+    "general contractor miami beach"
+   ],
+   [
+    "The permit",
+    "miami building permit portal"
+   ]
+  ]
+ },
+ "contractors-atlanta": {
+  "kind": "pairs",
+  "eyebrow": "Contractors · Atlanta",
+  "title": "A Georgia renovation, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The basement",
+    "basement finishing atlanta ga"
+   ],
+   [
+    "The kitchen average",
+    "average kitchen remodel cost atlanta"
+   ],
+   [
+    "A backyard unit",
+    "atlanta adu rules"
+   ],
+   [
+    "Homes only",
+    "general contractor atlanta residential"
+   ],
+   [
+    "The permit",
+    "atlanta building permit tracker"
+   ]
+  ]
+ },
+ "contractors-phoenix": {
+  "kind": "pairs",
+  "eyebrow": "Contractors · Phoenix",
+  "title": "A Valley building project, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The backyard budget",
+    "how much does it cost for a backyard remodel"
+   ],
+   [
+    "Setbacks",
+    "phoenix adu setbacks"
+   ],
+   [
+    "The law",
+    "phoenix adu laws"
+   ],
+   [
+    "Homes only",
+    "residential general contractor phoenix"
+   ],
+   [
+    "The kitchen",
+    "kitchen remodel phoenix cost"
+   ]
+  ]
+ },
+ "contractors-denver": {
+  "kind": "pairs",
+  "eyebrow": "Contractors · Denver",
+  "title": "A Front Range building project, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Downstairs",
+    "basement finishing denver co"
+   ],
+   [
+    "In the yard",
+    "adu denver rules"
+   ],
+   [
+    "Which license?",
+    "denver contractor license types"
+   ],
+   [
+    "The fee",
+    "denver building permit fee schedule"
+   ],
+   [
+    "A modest kitchen",
+    "small kitchen remodel denver"
+   ]
+  ]
+ },
+ "contractors-fresno": {
+  "kind": "pairs",
+  "eyebrow": "Contractors · Fresno",
+  "title": "A Central Valley building project, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The program",
+    "fresno adu program"
+   ],
+   [
+    "City or county",
+    "adu fresno city"
+   ],
+   [
+    "Is a license needed?",
+    "can you be a general contractor without a license"
+   ],
+   [
+    "Old houses",
+    "old home renovation contractors near me"
+   ],
+   [
+    "The bathroom",
+    "how much is a bathroom remodel in california"
+   ]
+  ]
+ },
+ "landscapers-dallas": {
+  "kind": "pairs",
+  "eyebrow": "Landscapers · Dallas",
+  "title": "A North Texas yard, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The rules",
+    "dallas lawn watering schedule"
+   ],
+   [
+    "The sprinklers",
+    "sprinkler repair dallas cost"
+   ],
+   [
+    "No more mowing",
+    "artificial turf dallas cost"
+   ],
+   [
+    "A new lawn",
+    "sod installation dallas tx"
+   ],
+   [
+    "A design",
+    "landscape design dallas texas"
+   ]
+  ]
+ },
+ "landscapers-houston": {
+  "kind": "pairs",
+  "eyebrow": "Landscapers · Houston",
+  "title": "A Gulf Coast yard, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Tree prices",
+    "tree trimming houston prices"
+   ],
+   [
+    "Sod, costed",
+    "houston sod installation cost"
+   ],
+   [
+    "By neighborhood",
+    "landscaping houston heights"
+   ],
+   [
+    "Turf",
+    "artificial turf houston cost"
+   ],
+   [
+    "Mowing",
+    "lawn mowing houston"
+   ]
+  ]
+ },
+ "landscapers-new-york": {
+  "kind": "pairs",
+  "eyebrow": "Landscapers · New York",
+  "title": "A New York garden, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A designed garden",
+    "garden design nyc"
+   ],
+   [
+    "Pruning",
+    "tree pruning nyc"
+   ],
+   [
+    "Removal, costed",
+    "tree removal nyc cost"
+   ],
+   [
+    "Turf",
+    "artificial turf nyc"
+   ],
+   [
+    "Companies",
+    "nyc landscaping companies"
+   ]
+  ]
+ },
+ "landscapers-los-angeles": {
+  "kind": "pairs",
+  "eyebrow": "Landscapers · Los Angeles",
+  "title": "A Southern California yard, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The restrictions",
+    "los angeles lawn watering restrictions"
+   ],
+   [
+    "Is turf allowed?",
+    "artificial turf los angeles ban"
+   ],
+   [
+    "Turf, priced",
+    "artificial turf los angeles cost"
+   ],
+   [
+    "Smart watering",
+    "smart sprinkler repair los angeles"
+   ],
+   [
+    "Trees",
+    "tree trimming los angeles cost"
+   ]
+  ]
+ },
+ "landscapers-chicago": {
+  "kind": "pairs",
+  "eyebrow": "Landscapers · Chicago",
+  "title": "A Midwest yard, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "By side of town",
+    "landscaping chicago south side"
+   ],
+   [
+    "Trees, costed",
+    "tree removal chicago cost"
+   ],
+   [
+    "A doubt",
+    "is artificial turf safe"
+   ],
+   [
+    "Another doubt",
+    "is xeriscaping worth it"
+   ],
+   [
+    "The round",
+    "lawn maintenance chicago"
+   ]
+  ]
+ },
+ "landscapers-miami": {
+  "kind": "pairs",
+  "eyebrow": "Landscapers · Miami",
+  "title": "A South Florida yard, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Prices, plainly",
+    "landscaping miami prices"
+   ],
+   [
+    "The neighboring city",
+    "landscaping miami shores"
+   ],
+   [
+    "The pump",
+    "sprinkler pump repair miami"
+   ],
+   [
+    "Turf, priced",
+    "artificial grass miami price"
+   ],
+   [
+    "The county schedule",
+    "miami dade lawn watering schedule"
+   ]
+  ]
+ },
+ "landscapers-atlanta": {
+  "kind": "pairs",
+  "eyebrow": "Landscapers · Atlanta",
+  "title": "A Georgia yard, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The backyard budget",
+    "how much does it cost to get a backyard landscape"
+   ],
+   [
+    "Trees, costed",
+    "tree removal atlanta cost"
+   ],
+   [
+    "Seasonal care",
+    "when to stop watering lawn in georgia"
+   ],
+   [
+    "Irrigation",
+    "irrigation repair atlanta ga"
+   ],
+   [
+    "A design",
+    "landscape design atlanta ga"
+   ]
+  ]
+ },
+ "landscapers-phoenix": {
+  "kind": "pairs",
+  "eyebrow": "Landscapers · Phoenix",
+  "title": "A desert yard, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Desert design",
+    "xeriscape landscape design phoenix"
+   ],
+   [
+    "Turf, costed",
+    "artificial turf phoenix cost"
+   ],
+   [
+    "The winter lawn",
+    "phoenix winter lawn watering schedule"
+   ],
+   [
+    "Irrigation",
+    "irrigation repair phoenix az"
+   ],
+   [
+    "Homes",
+    "residential landscape design phoenix"
+   ]
+  ]
+ },
+ "landscapers-denver": {
+  "kind": "pairs",
+  "eyebrow": "Landscapers · Denver",
+  "title": "A Front Range yard, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The rules",
+    "denver lawn watering restrictions"
+   ],
+   [
+    "The rebate",
+    "xeriscape denver rebate"
+   ],
+   [
+    "The plants",
+    "xeriscape denver plants"
+   ],
+   [
+    "The system",
+    "sprinkler maintenance denver"
+   ],
+   [
+    "Turf, costed",
+    "artificial turf denver cost"
+   ]
+  ]
+ },
+ "landscapers-fresno": {
+  "kind": "pairs",
+  "eyebrow": "Landscapers · Fresno",
+  "title": "A Central Valley yard, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The watering day",
+    "city of fresno lawn watering schedule"
+   ],
+   [
+    "Tree prices",
+    "tree trimming fresno prices"
+   ],
+   [
+    "Low-water, costed",
+    "xeriscape cost per square foot"
+   ],
+   [
+    "Both cities",
+    "landscaping fresno clovis"
+   ],
+   [
+    "Doing it themselves",
+    "is there a free app for landscape design"
+   ]
+  ]
+ },
+ "auto-repair-dallas": {
+  "kind": "pairs",
+  "eyebrow": "Auto repair · Dallas",
+  "title": "A North Texas driver, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The law",
+    "is smog check required in texas"
+   ],
+   [
+    "The fee",
+    "car inspection dallas cost"
+   ],
+   [
+    "Cold air",
+    "car ac repair dallas tx"
+   ],
+   [
+    "At my door",
+    "mobile mechanic dallas reviews"
+   ],
+   [
+    "The big one",
+    "transmission shop dallas"
+   ]
+  ]
+ },
+ "auto-repair-houston": {
+  "kind": "pairs",
+  "eyebrow": "Auto repair · Houston",
+  "title": "A Gulf Coast driver, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Close by",
+    "mobile mechanic houston within 5 mi"
+   ],
+   [
+    "At this hour",
+    "mobile mechanic houston open now"
+   ],
+   [
+    "No charge to look",
+    "car ac repair houston free estimate"
+   ],
+   [
+    "Prices",
+    "transmission repair houston prices"
+   ],
+   [
+    "By neighborhood",
+    "auto repair houston heights"
+   ]
+  ]
+ },
+ "auto-repair-new-york": {
+  "kind": "pairs",
+  "eyebrow": "Auto repair · New York",
+  "title": "A New York driver, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The rate",
+    "nyc mechanic labor rate"
+   ],
+   [
+    "The inspection",
+    "car inspection nyc cost"
+   ],
+   [
+    "Open now",
+    "auto repair nyc open now"
+   ],
+   [
+    "By borough",
+    "mobile mechanic nyc bronx"
+   ],
+   [
+    "The small job",
+    "oil change nyc price"
+   ]
+  ]
+ },
+ "auto-repair-los-angeles": {
+  "kind": "pairs",
+  "eyebrow": "Auto repair · Los Angeles",
+  "title": "A Southern California driver, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The smog fee",
+    "los angeles smog check cost"
+   ],
+   [
+    "The right station",
+    "los angeles star smog check"
+   ],
+   [
+    "A discount",
+    "los angeles smog check coupon"
+   ],
+   [
+    "Before buying",
+    "used car inspection los angeles"
+   ],
+   [
+    "Old cars",
+    "classic car inspection los angeles"
+   ]
+  ]
+ },
+ "auto-repair-chicago": {
+  "kind": "pairs",
+  "eyebrow": "Auto repair · Chicago",
+  "title": "A Midwest driver, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The light",
+    "free check engine light scan chicago"
+   ],
+   [
+    "The test",
+    "does chicago require smog check"
+   ],
+   [
+    "At the curb",
+    "mobile mechanic chicago prices"
+   ],
+   [
+    "Open now",
+    "auto repair chicago open now"
+   ],
+   [
+    "For work",
+    "uber car inspection chicago"
+   ]
+  ]
+ },
+ "auto-repair-miami": {
+  "kind": "pairs",
+  "eyebrow": "Auto repair · Miami",
+  "title": "A South Florida driver, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Cold air, nearby",
+    "car ac repair north miami"
+   ],
+   [
+    "At my door",
+    "mobile car ac repair miami"
+   ],
+   [
+    "The rules",
+    "does florida have smog checks"
+   ],
+   [
+    "A rebuilt title",
+    "rebuilt car inspection miami"
+   ],
+   [
+    "The small job",
+    "oil change miami prices"
+   ]
+  ]
+ },
+ "auto-repair-atlanta": {
+  "kind": "pairs",
+  "eyebrow": "Auto repair · Atlanta",
+  "title": "A Georgia driver, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Do I need it?",
+    "how do i know if i need an emissions test in georgia"
+   ],
+   [
+    "Before buying",
+    "pre purchase car inspection atlanta"
+   ],
+   [
+    "A salvage title",
+    "salvage car inspection in atlanta ga"
+   ],
+   [
+    "The costly repair",
+    "transmission repair atlanta cost"
+   ],
+   [
+    "Close and open",
+    "mobile mechanic atlanta within 5 mi"
+   ]
+  ]
+ },
+ "auto-repair-phoenix": {
+  "kind": "pairs",
+  "eyebrow": "Auto repair · Phoenix",
+  "title": "A desert driver, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Cold air, affordably",
+    "cheap car ac repair phoenix"
+   ],
+   [
+    "The law",
+    "phoenix smog laws"
+   ],
+   [
+    "Before buying",
+    "pre purchase car inspection phoenix"
+   ],
+   [
+    "Old cars",
+    "classic car inspection phoenix az"
+   ],
+   [
+    "The gearbox",
+    "transmission rebuild phoenix az"
+   ]
+  ]
+ },
+ "auto-repair-denver": {
+  "kind": "pairs",
+  "eyebrow": "Auto repair · Denver",
+  "title": "A Front Range driver, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Where to test",
+    "denver smog check locations"
+   ],
+   [
+    "Brakes",
+    "brake repair denver colorado"
+   ],
+   [
+    "At the curb",
+    "mobile mechanic denver prices"
+   ],
+   [
+    "Open now",
+    "auto repair denver open now"
+   ],
+   [
+    "Cold air",
+    "how to fix car ac not blowing cold air"
+   ]
+  ]
+ },
+ "auto-repair-fresno": {
+  "kind": "pairs",
+  "eyebrow": "Auto repair · Fresno",
+  "title": "A Central Valley driver, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Where to test",
+    "fresno smog check stations"
+   ],
+   [
+    "For free?",
+    "fresno free smog check"
+   ],
+   [
+    "Oil change",
+    "oil change fresno prices"
+   ],
+   [
+    "State fee",
+    "california car inspection cost"
+   ],
+   [
+    "Cold air",
+    "fresno car ac repair shop"
+   ]
+  ]
+ },
+ "medical-clinics-dallas": {
+  "kind": "pairs",
+  "eyebrow": "Medical clinics · Dallas",
+  "title": "A North Texas patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "No insurance",
+    "dallas walk in clinic no insurance"
+   ],
+   [
+    "For children",
+    "pediatrician dallas tx that accept medicaid"
+   ],
+   [
+    "A specialist, uninsured",
+    "dermatologist dallas no insurance"
+   ],
+   [
+    "A doubt",
+    "are free clinics really free"
+   ],
+   [
+    "From home",
+    "telehealth doctor dallas"
+   ]
+  ]
+ },
+ "medical-clinics-houston": {
+  "kind": "pairs",
+  "eyebrow": "Medical clinics · Houston",
+  "title": "A Gulf Coast patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Walk-in, uninsured",
+    "walk in clinic houston no insurance"
+   ],
+   [
+    "A doctor, uninsured",
+    "houston doctor no insurance"
+   ],
+   [
+    "Children",
+    "pediatrician houston medicaid accepted"
+   ],
+   [
+    "Nearby",
+    "urgent care houston heights"
+   ],
+   [
+    "Skin",
+    "dermatologist houston no insurance"
+   ]
+  ]
+ },
+ "medical-clinics-new-york": {
+  "kind": "pairs",
+  "eyebrow": "Medical clinics · New York",
+  "title": "A New York patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Open now",
+    "urgent care nyc open now"
+   ],
+   [
+    "By neighborhood",
+    "urgent care nyc midtown"
+   ],
+   [
+    "The price",
+    "urgent care nyc price"
+   ],
+   [
+    "Equipment",
+    "urgent care nyc x ray"
+   ],
+   [
+    "Coverage",
+    "primary care doctor nyc medicaid"
+   ]
+  ]
+ },
+ "medical-clinics-los-angeles": {
+  "kind": "pairs",
+  "eyebrow": "Medical clinics · Los Angeles",
+  "title": "A Southern California patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "State coverage",
+    "pediatrician los angeles medical"
+   ],
+   [
+    "Uninsured, urgent",
+    "urgent care los angeles no insurance"
+   ],
+   [
+    "Open now",
+    "urgent care los angeles open now"
+   ],
+   [
+    "County-wide",
+    "free clinics los angeles county"
+   ],
+   [
+    "By video",
+    "telehealth therapy los angeles"
+   ]
+  ]
+ },
+ "medical-clinics-chicago": {
+  "kind": "pairs",
+  "eyebrow": "Medical clinics · Chicago",
+  "title": "A Midwest patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Near the office",
+    "primary care doctor chicago loop"
+   ],
+   [
+    "Open now",
+    "urgent care chicago open now"
+   ],
+   [
+    "From the sofa",
+    "chicago telehealth urgent care"
+   ],
+   [
+    "Uninsured",
+    "free clinic chicago no insurance"
+   ],
+   [
+    "A specialist",
+    "dermatologist chicago no insurance"
+   ]
+  ]
+ },
+ "medical-clinics-miami": {
+  "kind": "pairs",
+  "eyebrow": "Medical clinics · Miami",
+  "title": "A South Florida patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Urgent care, by city",
+    "urgent care miami lakes"
+   ],
+   [
+    "For children",
+    "pediatrician miami lakes"
+   ],
+   [
+    "Primary care",
+    "primary care doctor miami beach"
+   ],
+   [
+    "Skin",
+    "dermatologist miami beach"
+   ],
+   [
+    "By video",
+    "telehealth miami florida"
+   ]
+  ]
+ },
+ "medical-clinics-atlanta": {
+  "kind": "pairs",
+  "eyebrow": "Medical clinics · Atlanta",
+  "title": "A Georgia patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A regular doctor",
+    "primary care physician atlanta"
+   ],
+   [
+    "By video",
+    "women’s telehealth atlanta"
+   ],
+   [
+    "By neighborhood",
+    "dermatologist atlanta buckhead"
+   ],
+   [
+    "Uninsured",
+    "can you go to a free clinic without insurance"
+   ],
+   [
+    "On the way",
+    "urgent care atlanta airport"
+   ]
+  ]
+ },
+ "medical-clinics-phoenix": {
+  "kind": "pairs",
+  "eyebrow": "Medical clinics · Phoenix",
+  "title": "A Valley patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Primary care, covered",
+    "primary care doctor phoenix that accepts ahcccs"
+   ],
+   [
+    "A specialist, covered",
+    "dermatologist phoenix that accept ahcccs"
+   ],
+   [
+    "Uninsured",
+    "dermatologist phoenix no insurance"
+   ],
+   [
+    "Open now",
+    "urgent care phoenix open now"
+   ],
+   [
+    "By video",
+    "telehealth urgent care"
+   ]
+  ]
+ },
+ "medical-clinics-denver": {
+  "kind": "pairs",
+  "eyebrow": "Medical clinics · Denver",
+  "title": "A Front Range patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Walk-in, uninsured",
+    "walk in clinic denver no insurance"
+   ],
+   [
+    "Primary care, covered",
+    "primary care doctor denver medicaid"
+   ],
+   [
+    "A specialist, covered",
+    "dermatologist denver medicaid"
+   ],
+   [
+    "Open now",
+    "urgent care denver open now"
+   ],
+   [
+    "By video",
+    "telehealth psychiatrist denver"
+   ]
+  ]
+ },
+ "medical-clinics-fresno": {
+  "kind": "pairs",
+  "eyebrow": "Medical clinics · Fresno",
+  "title": "A Central Valley patient, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Anyone with room",
+    "fresno doctors accepting new patients"
+   ],
+   [
+    "Frustration",
+    "can’t find a doctor accepting new patients"
+   ],
+   [
+    "Children, covered",
+    "pediatrician fresno ca accept medical"
+   ],
+   [
+    "Skin, covered",
+    "dermatologist fresno that accept medical"
+   ],
+   [
+    "Any hour",
+    "urgent care fresno 24 hour"
+   ]
+  ]
+ },
+ "accountants-dallas": {
+  "kind": "pairs",
+  "eyebrow": "Accountants · Dallas",
+  "title": "A North Texas business owner, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A CPA for the company",
+    "small business cpa dallas"
+   ],
+   [
+    "The rate",
+    "dallas sales tax rate"
+   ],
+   [
+    "Behind on taxes",
+    "tax relief dallas texas"
+   ],
+   [
+    "The books",
+    "bookkeeping dallas texas"
+   ],
+   [
+    "Free help",
+    "free tax filing dallas library"
+   ]
+  ]
+ },
+ "accountants-houston": {
+  "kind": "pairs",
+  "eyebrow": "Accountants · Houston",
+  "title": "A Gulf Coast business owner, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "For the business",
+    "cpa houston small business"
+   ],
+   [
+    "Close by",
+    "cpa houston heights"
+   ],
+   [
+    "Trouble",
+    "tax relief houston tx"
+   ],
+   [
+    "The return",
+    "tax preparation houston tx"
+   ],
+   [
+    "For seniors",
+    "free tax preparation houston for seniors"
+   ]
+  ]
+ },
+ "accountants-new-york": {
+  "kind": "pairs",
+  "eyebrow": "Accountants · New York",
+  "title": "A New York freelancer, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "For a small business",
+    "small business tax accountant nyc"
+   ],
+   [
+    "Checking credentials",
+    "cpa nyc lookup"
+   ],
+   [
+    "Sales tax, by item",
+    "nyc sales tax on clothing"
+   ],
+   [
+    "For individuals",
+    "accountant nyc taxes"
+   ],
+   [
+    "Free filing",
+    "free tax preparation nyc library"
+   ]
+  ]
+ },
+ "accountants-los-angeles": {
+  "kind": "pairs",
+  "eyebrow": "Accountants · Los Angeles",
+  "title": "A Southern California client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A small firm, on purpose",
+    "small accounting firms los angeles"
+   ],
+   [
+    "For the business",
+    "small business cpa los angeles"
+   ],
+   [
+    "Rates going up",
+    "los angeles sales tax increase"
+   ],
+   [
+    "Help with tax",
+    "tax relief los angeles"
+   ],
+   [
+    "Free filing",
+    "vita tax prep los angeles"
+   ]
+  ]
+ },
+ "accountants-chicago": {
+  "kind": "pairs",
+  "eyebrow": "Accountants · Chicago",
+  "title": "A Midwest business owner, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A few hours a week",
+    "part time bookkeeper chicago"
+   ],
+   [
+    "Tax for the business",
+    "small business tax accountant chicago"
+   ],
+   [
+    "A small firm",
+    "small accounting firms in chicago"
+   ],
+   [
+    "Sales tax, by item",
+    "chicago sales tax food"
+   ],
+   [
+    "For seniors",
+    "free tax preparation chicago for seniors"
+   ]
+  ]
+ },
+ "accountants-miami": {
+  "kind": "pairs",
+  "eyebrow": "Accountants · Miami",
+  "title": "A South Florida business owner, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A preparer nearby",
+    "tax preparer miami lakes"
+   ],
+   [
+    "For the business",
+    "small business tax accountant miami"
+   ],
+   [
+    "An accountant on the Beach",
+    "accountant miami beach"
+   ],
+   [
+    "Trouble",
+    "tax relief miami florida"
+   ],
+   [
+    "Free help",
+    "miami dade free tax preparation near me"
+   ]
+  ]
+ },
+ "accountants-atlanta": {
+  "kind": "pairs",
+  "eyebrow": "Accountants · Atlanta",
+  "title": "A Georgia client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A specialty",
+    "forensic accountant atlanta"
+   ],
+   [
+    "A CPA for the return",
+    "cpa atlanta tax preparation"
+   ],
+   [
+    "For the business",
+    "small business cpa atlanta"
+   ],
+   [
+    "Trouble",
+    "tax relief atlanta ga"
+   ],
+   [
+    "For seniors",
+    "free tax preparation atlanta for seniors"
+   ]
+  ]
+ },
+ "accountants-phoenix": {
+  "kind": "pairs",
+  "eyebrow": "Accountants · Phoenix",
+  "title": "A Valley business owner, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "For the business",
+    "small business cpa phoenix az"
+   ],
+   [
+    "A shortlist",
+    "phoenix cpa firms"
+   ],
+   [
+    "The rate",
+    "phoenix sales tax rate"
+   ],
+   [
+    "On a car",
+    "phoenix sales tax on cars"
+   ],
+   [
+    "Free help",
+    "vita tax services phoenix az"
+   ]
+  ]
+ },
+ "accountants-denver": {
+  "kind": "pairs",
+  "eyebrow": "Accountants · Denver",
+  "title": "A Front Range business owner, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The license",
+    "denver sales tax license"
+   ],
+   [
+    "Filing",
+    "denver sales tax online"
+   ],
+   [
+    "For the business",
+    "small business tax accountant denver"
+   ],
+   [
+    "The books",
+    "part time bookkeeper"
+   ],
+   [
+    "Free help",
+    "free tax help denver colorado"
+   ]
+  ]
+ },
+ "accountants-fresno": {
+  "kind": "pairs",
+  "eyebrow": "Accountants · Fresno",
+  "title": "A Central Valley client, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A shortlist",
+    "fresno cpa firms"
+   ],
+   [
+    "By county",
+    "accountant fresno county"
+   ],
+   [
+    "The rate",
+    "fresno sales tax rate"
+   ],
+   [
+    "Tax services",
+    "tax services fresno ca"
+   ],
+   [
+    "Free help",
+    "vita tax services fresno"
+   ]
+  ]
+ },
+ "realtors-dallas": {
+  "kind": "pairs",
+  "eyebrow": "Realtors · Dallas",
+  "title": "A North Texas move, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Comparing cities",
+    "cost of living dallas vs austin"
+   ],
+   [
+    "Weighing it up",
+    "moving to dallas texas pros and cons"
+   ],
+   [
+    "The tax",
+    "dallas property tax rate"
+   ],
+   [
+    "A first home",
+    "first time home buyer dallas texas"
+   ],
+   [
+    "Selling soon",
+    "sell my house fast dallas tx"
+   ]
+  ]
+ },
+ "realtors-houston": {
+  "kind": "pairs",
+  "eyebrow": "Realtors · Houston",
+  "title": "A Gulf Coast home search, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Before the move",
+    "moving to houston what to know"
+   ],
+   [
+    "The tax bill",
+    "houston property tax increase"
+   ],
+   [
+    "Help to buy",
+    "first time home buyer programs houston"
+   ],
+   [
+    "By neighborhood",
+    "homes for sale houston heights"
+   ],
+   [
+    "A quick sale",
+    "sell my house cash houston"
+   ]
+  ]
+ },
+ "realtors-new-york": {
+  "kind": "pairs",
+  "eyebrow": "Realtors · New York",
+  "title": "A New York home search, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "To rent",
+    "realtor nyc apartments for rent"
+   ],
+   [
+    "Help to buy",
+    "first time home buyer nyc grant"
+   ],
+   [
+    "By neighborhood",
+    "homes for sale nyc upper west side"
+   ],
+   [
+    "The tax bill",
+    "nyc property tax bill lookup"
+   ],
+   [
+    "Arriving",
+    "moving to nyc in your 30s"
+   ]
+  ]
+ },
+ "realtors-los-angeles": {
+  "kind": "pairs",
+  "eyebrow": "Realtors · Los Angeles",
+  "title": "A Southern California home search, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Where is it going?",
+    "los angeles housing market forecast 2026"
+   ],
+   [
+    "Help to buy",
+    "first time home buyer los angeles county"
+   ],
+   [
+    "Arriving",
+    "moving to los angeles from nyc"
+   ],
+   [
+    "To rent",
+    "realtor los angeles rentals"
+   ],
+   [
+    "The tax",
+    "los angeles property tax rate"
+   ]
+  ]
+ },
+ "realtors-chicago": {
+  "kind": "pairs",
+  "eyebrow": "Realtors · Chicago",
+  "title": "A Midwest home search, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The tax",
+    "chicago property tax increase"
+   ],
+   [
+    "Beyond the city",
+    "homes for sale chicago suburbs"
+   ],
+   [
+    "Timing",
+    "is it a good time to buy a house in chicago"
+   ],
+   [
+    "Help to buy",
+    "first time home buyer chicago programs"
+   ],
+   [
+    "Arriving",
+    "moving to chicago from nyc"
+   ]
+  ]
+ },
+ "realtors-miami": {
+  "kind": "pairs",
+  "eyebrow": "Realtors · Miami",
+  "title": "A South Florida purchase, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "From abroad",
+    "can foreigners buy property in miami"
+   ],
+   [
+    "From the north",
+    "moving to miami from nyc"
+   ],
+   [
+    "The trend",
+    "miami housing market trends"
+   ],
+   [
+    "A first home",
+    "first time home buyer miami dade"
+   ],
+   [
+    "On the Beach",
+    "realtor miami beach"
+   ]
+  ]
+ },
+ "realtors-atlanta": {
+  "kind": "pairs",
+  "eyebrow": "Realtors · Atlanta",
+  "title": "A Georgia move, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "From the north",
+    "moving to atlanta from nyc"
+   ],
+   [
+    "For the industry",
+    "moving to atlanta for acting"
+   ],
+   [
+    "Help to buy",
+    "first time home buyer programs atlanta ga"
+   ],
+   [
+    "The bill",
+    "atlanta property tax bill"
+   ],
+   [
+    "A quick sale",
+    "sell my house cash atlanta"
+   ]
+  ]
+ },
+ "realtors-phoenix": {
+  "kind": "pairs",
+  "eyebrow": "Realtors · Phoenix",
+  "title": "A Valley move, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Weighing it",
+    "moving to phoenix pros and cons"
+   ],
+   [
+    "Against another city",
+    "cost of living phoenix vs denver"
+   ],
+   [
+    "Looking ahead",
+    "phoenix housing market predictions"
+   ],
+   [
+    "Help to buy",
+    "first time home buyer program phoenix az"
+   ],
+   [
+    "A cash sale",
+    "sell my house cash phoenix"
+   ]
+  ]
+ },
+ "realtors-denver": {
+  "kind": "pairs",
+  "eyebrow": "Realtors · Denver",
+  "title": "A Front Range home search, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A ceiling",
+    "homes for sale denver under $300 000"
+   ],
+   [
+    "Help to buy",
+    "first time home buyer programs denver"
+   ],
+   [
+    "Tax relief",
+    "denver property tax relief program"
+   ],
+   [
+    "Arriving",
+    "moving to denver from chicago"
+   ],
+   [
+    "A fast sale",
+    "sell my house fast denver colorado"
+   ]
+  ]
+ },
+ "realtors-fresno": {
+  "kind": "pairs",
+  "eyebrow": "Realtors · Fresno",
+  "title": "A Central Valley home search, in five searches",
+  "heads": [
+   "The customer wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Against the coast",
+    "cost of living fresno vs los angeles"
+   ],
+   [
+    "Help to buy",
+    "first time home buyer programs fresno"
+   ],
+   [
+    "By zip code",
+    "homes for sale fresno 93720"
+   ],
+   [
+    "Next door",
+    "homes for sale fresno clovis"
+   ],
+   [
+    "The outlook",
+    "fresno housing market predictions"
+   ]
+  ]
+ },
+ "city-dallas": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Dallas",
+  "title": "How North Texas owners look for search help",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A firm to hire",
+    "seo company dallas tx"
+   ],
+   [
+    "The work itself",
+    "seo services dallas"
+   ],
+   [
+    "Nearby customers",
+    "local seo company dallas"
+   ],
+   [
+    "An agency",
+    "dallas seo agency"
+   ]
+  ]
+ },
+ "city-houston": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Houston",
+  "title": "What Gulf Coast owners ask Google for",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company, by state",
+    "seo company houston tx"
+   ],
+   [
+    "Customers close by",
+    "local seo company houston"
+   ],
+   [
+    "A lower price",
+    "affordable seo company houston"
+   ],
+   [
+    "Their own field",
+    "medical seo company houston"
+   ]
+  ]
+ },
+ "city-new-york": {
+  "kind": "pairs",
+  "eyebrow": "Cities · New York",
+  "title": "Four ways the boroughs ask for search help",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The whole city",
+    "seo company new york city"
+   ],
+   [
+    "Walk-in trade",
+    "local seo company new york"
+   ],
+   [
+    "AI answers",
+    "ai seo services new york"
+   ],
+   [
+    "A team",
+    "new york seo agency"
+   ]
+  ]
+ },
+ "city-los-angeles": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Los Angeles",
+  "title": "What owners in the basin want from search",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company",
+    "los angeles seo company"
+   ],
+   [
+    "Local work",
+    "local seo services los angeles"
+   ],
+   [
+    "AI search",
+    "ai seo company los angeles"
+   ],
+   [
+    "Agencies, plural",
+    "seo agencies los angeles"
+   ]
+  ]
+ },
+ "city-chicago": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Chicago",
+  "title": "What Chicagoland owners type into Google",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The service",
+    "seo services chicago"
+   ],
+   [
+    "Several firms",
+    "seo agencies chicago"
+   ],
+   [
+    "AI results",
+    "ai seo services chicago"
+   ],
+   [
+    "A fair price",
+    "affordable seo services chicago"
+   ]
+  ]
+ },
+ "city-miami": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Miami",
+  "title": "What South Florida owners search for",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The job",
+    "seo services miami"
+   ],
+   [
+    "Neighbors as customers",
+    "local seo services miami"
+   ],
+   [
+    "A firm",
+    "miami seo company"
+   ],
+   [
+    "Specialists",
+    "miami seo experts"
+   ]
+  ]
+ },
+ "city-atlanta": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Atlanta",
+  "title": "Three things metro owners want",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "Local reach",
+    "local seo company atlanta"
+   ],
+   [
+    "A team to hire",
+    "atlanta seo agency"
+   ],
+   [
+    "Work for their kind",
+    "seo services for atlanta businesses"
+   ]
+  ]
+ },
+ "city-phoenix": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Phoenix",
+  "title": "How Valley owners ask for help",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The service, with state",
+    "seo services phoenix az"
+   ],
+   [
+    "Close customers",
+    "local seo services phoenix"
+   ],
+   [
+    "A company",
+    "phoenix seo company"
+   ],
+   [
+    "One person",
+    "phoenix seo expert"
+   ]
+  ]
+ },
+ "city-denver": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Denver",
+  "title": "What Front Range owners want",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The service",
+    "seo services denver"
+   ],
+   [
+    "An agency",
+    "denver seo agency"
+   ],
+   [
+    "A check-up",
+    "seo audit service denver"
+   ],
+   [
+    "An adviser",
+    "denver seo consultant"
+   ]
+  ]
+ },
+ "city-fresno": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Fresno",
+  "title": "How Central Valley owners search for help",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company",
+    "fresno seo company"
+   ],
+   [
+    "The service",
+    "fresno seo services"
+   ],
+   [
+    "An agency",
+    "fresno seo agency"
+   ],
+   [
+    "Reversed wording",
+    "seo services fresno"
+   ]
+  ]
+ },
+ "city-philadelphia": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Philadelphia",
+  "title": "What owners in the region ask Google for",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A firm",
+    "philadelphia seo company"
+   ],
+   [
+    "The work",
+    "philadelphia seo services"
+   ],
+   [
+    "A team",
+    "philadelphia seo agency"
+   ]
+  ]
+ },
+ "city-san-diego": {
+  "kind": "pairs",
+  "eyebrow": "Cities · San Diego",
+  "title": "What county owners want from search",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company",
+    "san diego seo company"
+   ],
+   [
+    "The service",
+    "seo services san diego"
+   ],
+   [
+    "Local reach",
+    "local seo services san diego"
+   ],
+   [
+    "A local agency",
+    "local seo agency san diego"
+   ]
+  ]
+ },
+ "city-san-antonio": {
+  "kind": "pairs",
+  "eyebrow": "Cities · San Antonio",
+  "title": "How Bexar County owners ask for help",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company",
+    "seo company san antonio"
+   ],
+   [
+    "The service",
+    "seo services san antonio"
+   ],
+   [
+    "A lower cost",
+    "affordable seo company in san antonio"
+   ],
+   [
+    "An agency",
+    "seo agency san antonio"
+   ]
+  ]
+ },
+ "city-austin": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Austin",
+  "title": "What Central Texas owners type",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company",
+    "seo company in austin texas"
+   ],
+   [
+    "The service",
+    "seo services austin"
+   ],
+   [
+    "Local reach",
+    "local seo services austin"
+   ],
+   [
+    "An agency",
+    "austin seo agency"
+   ]
+  ]
+ },
+ "city-seattle": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Seattle",
+  "title": "How Puget Sound owners ask for help",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company",
+    "seattle seo company"
+   ],
+   [
+    "The service",
+    "seo services seattle"
+   ],
+   [
+    "An agency",
+    "seattle seo agency"
+   ],
+   [
+    "Broader marketing",
+    "seattle seo marketing"
+   ]
+  ]
+ },
+ "city-boston": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Boston",
+  "title": "What Greater Boston owners ask for",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company",
+    "boston seo company"
+   ],
+   [
+    "An agency",
+    "boston seo agency"
+   ],
+   [
+    "One expert",
+    "boston seo expert"
+   ],
+   [
+    "A number to call",
+    "boston seo company phone number"
+   ]
+  ]
+ },
+ "city-las-vegas": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Las Vegas",
+  "title": "How Clark County owners ask for help",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company",
+    "seo company las vegas"
+   ],
+   [
+    "An agency",
+    "seo agency las vegas"
+   ],
+   [
+    "The service",
+    "las vegas seo services"
+   ],
+   [
+    "An adviser",
+    "las vegas seo consultant"
+   ]
+  ]
+ },
+ "city-tampa": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Tampa",
+  "title": "What bay area owners ask Google for",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The service, with state",
+    "seo services tampa fl"
+   ],
+   [
+    "A company",
+    "tampa seo company"
+   ],
+   [
+    "An agency",
+    "tampa seo agency"
+   ],
+   [
+    "The long form",
+    "search engine optimization company tampa"
+   ]
+  ]
+ },
+ "city-charlotte": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Charlotte",
+  "title": "What Piedmont owners ask Google for",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company, with state",
+    "seo company charlotte nc"
+   ],
+   [
+    "The service",
+    "seo services charlotte nc"
+   ],
+   [
+    "An agency",
+    "charlotte seo agency"
+   ],
+   [
+    "A professional",
+    "charlotte seo pro"
+   ]
+  ]
+ },
+ "city-nashville": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Nashville",
+  "title": "What Middle Tennessee owners type",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "An agency",
+    "nashville seo agency"
+   ],
+   [
+    "A company",
+    "nashville seo company"
+   ],
+   [
+    "The service",
+    "seo services nashville"
+   ],
+   [
+    "Search and site together",
+    "nashville seo and web design company"
+   ]
+  ]
+ },
+ "city-plano": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Plano",
+  "title": "How Plano owners look for marketing help",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A firm to hire",
+    "plano seo company"
+   ],
+   [
+    "The work itself",
+    "seo services in plano"
+   ],
+   [
+    "Marketing as a whole",
+    "marketing agency in plano tx"
+   ],
+   [
+    "A new website",
+    "web design plano tx"
+   ]
+  ]
+ },
+ "city-frisco": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Frisco",
+  "title": "How Frisco owners look for search help",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A firm to hire",
+    "frisco seo company"
+   ],
+   [
+    "A team",
+    "frisco seo agency"
+   ],
+   [
+    "The work",
+    "seo service frisco"
+   ],
+   [
+    "A new website",
+    "website design frisco tx"
+   ]
+  ]
+ },
+ "city-mckinney": {
+  "kind": "pairs",
+  "eyebrow": "Cities · McKinney",
+  "title": "How McKinney owners look for search help",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A firm to hire",
+    "seo company mckinney"
+   ],
+   [
+    "The short form",
+    "mckinney seo"
+   ],
+   [
+    "A new website",
+    "web design mckinney tx"
+   ],
+   [
+    "Marketing as a whole",
+    "marketing agency mckinney"
+   ]
+  ]
+ },
+ "city-texas": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Texas",
+  "title": "How Texas owners ask for search help",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company",
+    "seo company texas"
+   ],
+   [
+    "The service",
+    "seo services texas"
+   ],
+   [
+    "Customers nearby",
+    "local seo agency texas"
+   ],
+   [
+    "AI answers",
+    "ai seo services in texas"
+   ]
+  ]
+ },
+ "city-california": {
+  "kind": "pairs",
+  "eyebrow": "Cities · California",
+  "title": "What California owners ask Google for",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company",
+    "seo company california"
+   ],
+   [
+    "The service",
+    "seo services california"
+   ],
+   [
+    "An agency",
+    "california seo agency"
+   ],
+   [
+    "Local reach",
+    "local seo agency california"
+   ]
+  ]
+ },
+ "city-florida": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Florida",
+  "title": "How Florida owners ask for help",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "An agency",
+    "florida seo agency"
+   ],
+   [
+    "One person",
+    "florida seo expert"
+   ],
+   [
+    "Their own field",
+    "seo company for lawyers in florida"
+   ],
+   [
+    "A town",
+    "local seo services clearwater florida"
+   ]
+  ]
+ },
+ "city-georgia": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Georgia",
+  "title": "What Georgia owners ask Google for",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company",
+    "seo company georgia"
+   ],
+   [
+    "An agency",
+    "seo agency georgia"
+   ],
+   [
+    "The reverse wording",
+    "georgia seo company"
+   ]
+  ]
+ },
+ "city-arizona": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Arizona",
+  "title": "How Arizona owners ask for help",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The service",
+    "seo services arizona"
+   ],
+   [
+    "An agency",
+    "arizona seo agency"
+   ],
+   [
+    "A named city",
+    "local seo services scottsdale arizona"
+   ],
+   [
+    "Another city",
+    "local seo services tucson arizona"
+   ]
+  ]
+ },
+ "city-colorado": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Colorado",
+  "title": "What Colorado owners type",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "A company",
+    "seo company colorado"
+   ],
+   [
+    "The service",
+    "seo services colorado"
+   ],
+   [
+    "State first",
+    "colorado seo company"
+   ],
+   [
+    "Services, state first",
+    "colorado seo services"
+   ]
+  ]
+ },
+ "city-pennsylvania": {
+  "kind": "pairs",
+  "eyebrow": "Cities · Pennsylvania",
+  "title": "How Pennsylvania owners ask for help",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The service",
+    "seo services pennsylvania"
+   ],
+   [
+    "An agency",
+    "seo agency in pennsylvania"
+   ],
+   [
+    "A professional firm",
+    "professional seo services company pennsylvania"
+   ]
+  ]
+ },
+ "city-north-carolina": {
+  "kind": "pairs",
+  "eyebrow": "Cities · North Carolina",
+  "title": "What North Carolina owners ask for",
+  "heads": [
+   "The owner wants",
+   "So they type"
+  ],
+  "items": [
+   [
+    "The service",
+    "seo services in north carolina"
+   ],
+   [
+    "An agency",
+    "seo agency north carolina"
+   ],
+   [
+    "Wider marketing",
+    "digital marketing agency north carolina"
+   ]
+  ]
+ }
+}

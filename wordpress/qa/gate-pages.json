@@ -1,0 +1,2557 @@
+{
+"/dsouza-equation/how-search-works/": {
+"kw": "how does google search work;how do ai overviews work;how does chatgpt search work",
+"type": "pillar",
+"example": "ac repair dallas",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "crawl;index;engine"
+},
+"/dsouza-equation/seo-vs-aeo-vs-geo/": {
+"kw": "seo vs geo;seo vs aeo;seo vs aeo vs geo",
+"type": "pillar",
+"example": "roofer in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "engine;assistant;invoice"
+},
+"/elements/": {
+"kw": "seo ranking factors;google ranking factors;seo factors",
+"type": "hub",
+"example": "plumber in miami",
+"original": "113;v1.0, Nov 23, 2026",
+"trade": "title tag;reviews;listings"
+},
+"/dsouza-equation/law-of-search/": {
+"kw": "d'souza's law of search;is seo dead;future of seo",
+"type": "pillar",
+"example": "when a pipe bursts",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "engine;question;customers"
+},
+"/dsouza-equation/engines/": {
+"kw": "ai search engines;best ai search engines;list of ai search engines",
+"type": "pillar",
+"example": "dentist in chicago",
+"original": "engine register;Nov 23, 2026",
+"trade": "engine;assistant;customers"
+},
+"/dsouza-equation/method/": {
+"kw": "seo strategy;seo process;how does seo work",
+"type": "pillar",
+"example": "plumber in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "log;report;day 5"
+},
+"/dsouza-equation/standard/": {
+"kw": "seo audit;seo audit checklist;website seo audit",
+"type": "reference",
+"example": "the title is 30 to 60 characters",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "checks;page;site"
+},
+"/dsouza-equation/read/": {
+"kw": "on page seo;what is on page seo;on page seo checklist",
+"type": "pillar",
+"example": "law firm in new york",
+"original": "250;v1.0, Nov 23, 2026",
+"trade": "crawl;index;markup"
+},
+"/dsouza-equation/confirm/": {
+"kw": "off page seo;what is off page seo;off page seo techniques",
+"type": "pillar",
+"example": "contractor in atlanta",
+"original": "99;v1.0, Nov 23, 2026",
+"trade": "listings;reviews;mentions"
+},
+"/dsouza-equation/choose/": {
+"kw": "conversion rate optimization;what is conversion rate optimization;conversion rate optimization examples",
+"type": "pillar",
+"example": "dentist in chicago",
+"original": "50;v1.0, Nov 23, 2026",
+"trade": "reviews;listing;call"
+},
+"/dsouza-equation/": {
+"kw": "d'souza equation;how do search engines rank websites;how does google rank websites",
+"type": "pillar",
+"example": "who fixes a burst pipe",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "engine;customers;reviews"
+},
+"/ask/": {
+"kw": "getting found online",
+"type": "tool",
+"example": "why did my reviews disappear",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "question;answer;page"
+},
+"/book/": {
+"kw": "book a discovery call",
+"type": "tool",
+"example": "roofing company denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "call;plumber;dentist"
+},
+"/problems/seo-cost/": {
+"kw": "how much does seo cost;seo pricing;seo cost for small business",
+"type": "problem",
+"example": "kitchen remodel atlanta",
+"original": "177;v4, Nov 18, 2026",
+"trade": "quote;contract;month to month"
+},
+"/problems/traffic-dropped/": {
+"kw": "website traffic dropped suddenly;google ranking dropped dramatically;why has my website traffic dropped",
+"type": "problem",
+"example": "hvac repair dallas",
+"original": "165;v4, Nov 18, 2026",
+"trade": "update;rankings;search console"
+},
+"/problems/not-recommended-by-chatgpt/": {
+"kw": "how to get my business recommended by chatgpt;how to get my business on chatgpt;how to show up in chatgpt",
+"type": "problem",
+"example": "divorce lawyer in new york",
+"original": "211;v4, Nov 18, 2026",
+"trade": "lawyer;sources;reviews"
+},
+"/problems/not-getting-leads/": {
+"kw": "how to get more leads for my business;how to get more customers for my business;how to get more leads",
+"type": "problem",
+"example": "emergency dentist chicago",
+"original": "186;v4, Nov 18, 2026",
+"trade": "dentist;reviews;listing"
+},
+"/problems/not-showing-up-on-google/": {
+"kw": "why is my business not showing up on google;why is my business not showing up on google maps;how to get my business on google",
+"type": "problem",
+"example": "roof repair denver",
+"original": "170;v4, Nov 18, 2026",
+"trade": "roofer;profile;listing"
+},
+"/problems/": {
+"kw": "seo problems;common seo issues;seo issues",
+"type": "hub",
+"example": "emergency plumber miami",
+"original": "166;v4, Nov 18, 2026",
+"trade": "plumber;roofer;dentist"
+},
+"/services/": {
+"kw": "",
+"type": "hub",
+"example": "dentist in chicago",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "services;engine;plan"
+},
+"/services/seo/": {
+"kw": "seo services;seo services company;affordable seo services for small businesses",
+"type": "service",
+"example": "electrician in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "searches;log;report"
+},
+"/services/local-seo/": {
+"kw": "local seo services;local seo agency;google maps seo",
+"type": "service",
+"example": "hvac company in dallas",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "map;listing;reviews"
+},
+"/services/ai-seo/": {
+"kw": "ai seo services;ai seo agency;ai search optimization",
+"type": "service",
+"example": "landscaper in houston",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "assistant;sources;answer"
+},
+"/services/answer-engine-optimization/": {
+"kw": "answer engine optimization;aeo services;answer engine optimization services",
+"type": "service",
+"example": "dentist in chicago",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "question;answer;quoted"
+},
+"/services/generative-engine-optimization/": {
+"kw": "generative engine optimization;generative engine optimization agency;geo services",
+"type": "service",
+"example": "law firm in new york",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "assistant;sources;mentions"
+},
+"/services/ai-overview-optimization/": {
+"kw": "ai overview optimization;how to show up in google ai overviews;google ai overview seo",
+"type": "service",
+"example": "roofer in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "overview;index;summary"
+},
+"/services/chatgpt-seo/": {
+"kw": "chatgpt seo;llm seo;how to rank in chatgpt",
+"type": "service",
+"example": "contractor in atlanta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "chatgpt;sources;reviews"
+},
+"/services/google-business-profile-optimization/": {
+"kw": "google business profile optimization;google my business optimization;google business profile management",
+"type": "service",
+"example": "dentist in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "profile;categories;reviews"
+},
+"/services/technical-seo/": {
+"kw": "technical seo;technical seo audit;schema markup services",
+"type": "service",
+"example": "law firm in dallas",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "crawl;markup;speed"
+},
+"/services/content-marketing/": {
+"kw": "content marketing agency;content marketing;seo content writing",
+"type": "service",
+"example": "hvac company in chicago",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "pages;guides;answers"
+},
+"/services/link-building/": {
+"kw": "link building services;link building agency;backlinks for seo",
+"type": "service",
+"example": "plumber in seattle",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "mentions;links;sources"
+},
+"/services/social-media-marketing/": {
+"kw": "social media marketing services;social media optimization;social media marketing for small business",
+"type": "service",
+"example": "restaurant in austin",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "profiles;posts;networks"
+},
+"/services/reputation-management/": {
+"kw": "reputation management company;online reputation management;review management services",
+"type": "service",
+"example": "roofer in tampa",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "reviews;replies;ratings"
+},
+"/services/voice-search-optimization/": {
+"kw": "voice search optimization;voice search optimization services",
+"type": "service",
+"example": "locksmith in houston",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "spoken;assistant;listings"
+},
+"/services/ecommerce-seo/": {
+"kw": "ecommerce seo;ecommerce seo services;shopify seo",
+"type": "service",
+"example": "furniture store in portland",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "products;categories;store"
+},
+"/services/b2b-seo/": {
+"kw": "b2b seo services;b2b seo agency;b2b seo strategy",
+"type": "service",
+"example": "software firm in boston",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "buyers;research;suppliers"
+},
+"/services/small-business-seo/": {
+"kw": "small business seo services;seo for small business;seo services for small businesses",
+"type": "service",
+"example": "bakery in nashville",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "owner;month;report"
+},
+"/services/lead-generation/": {
+"kw": "lead generation services;lead generation company;lead generation for small business",
+"type": "service",
+"example": "remodeler in charlotte",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "calls;inquiries;forms"
+},
+"/services/digital-marketing/": {
+"kw": "digital marketing services;digital marketing agency;digital marketing agency usa",
+"type": "service",
+"example": "dental practice in san diego",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "channels;plan;engine"
+},
+"/services/web-design/": {
+"kw": "web design services;web design company;website design services",
+"type": "service",
+"example": "law office in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "layout;pages;phone"
+},
+"/services/web-development/": {
+"kw": "web development services;web development company;custom web development",
+"type": "service",
+"example": "clinic in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "code;server;build"
+},
+"/services/app-development/": {
+"kw": "app development services;mobile app development company;app development company",
+"type": "service",
+"example": "gym in columbus",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "users;screens;release"
+},
+"/services/custom-crm/": {
+"kw": "custom crm development;custom crm software;custom crm",
+"type": "service",
+"example": "contractor in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "inquiries;quotes;follow-up"
+},
+"/services/design/": {
+"kw": "graphic design services;branding services;logo design services",
+"type": "service",
+"example": "cafe in portland",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "logo;colors;brand"
+},
+"/blog/": {
+"kw": "seo blog;seo tips;seo tips for small business",
+"type": "hub",
+"example": "roofer in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "post;search;owner"
+},
+"/blog/keyword-cannibalization/": {
+"kw": "keyword cannibalization;keyword cannibalization meaning;keyword cannibalization example",
+"type": "pillar",
+"example": "plumber in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "pages;search;redirect"
+},
+"/blog/featured-snippets/": {
+"kw": "featured snippets;how to get a featured snippet on google;featured snippet optimization",
+"type": "pillar",
+"example": "electrician in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "answer;question;heading"
+},
+"/blog/people-also-ask/": {
+"kw": "people also ask;people also ask google;people also ask tool",
+"type": "pillar",
+"example": "dentist in chicago",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "question;box;answer"
+},
+"/blog/faq-schema/": {
+"kw": "faq schema;faq schema markup;faq schema example",
+"type": "pillar",
+"example": "hvac company in houston",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "markup;question;visible"
+},
+"/blog/zero-click-searches/": {
+"kw": "zero click search;zero click searches meaning;zero click search statistics",
+"type": "pillar",
+"example": "auto repair shop in atlanta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "click;answer;listing"
+},
+"/blog/how-to-write-for-ai-search/": {
+"kw": "how to write for ai search;how to write content for ai search;how to make website ai searchable",
+"type": "pillar",
+"example": "accountant in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "passage;heading;source"
+},
+"/blog/schema-markup-for-local-business/": {
+"kw": "schema markup for local business;what is schema markup;how does schema markup work",
+"type": "pillar",
+"example": "dentist in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "address;hours;profile"
+},
+"/blog/brand-mentions-seo/": {
+"kw": "brand mentions seo;unlinked brand mentions;what is brand mentions",
+"type": "pillar",
+"example": "landscaper in atlanta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "mention;link;name"
+},
+"/blog/ai-overview-traffic-drop/": {
+"kw": "ai overview traffic drop;ai overviews traffic impact;ai overviews click through rate",
+"type": "pillar",
+"example": "law firm in chicago",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "impressions;clicks;informational"
+},
+"/blog/how-to-track-ai-overview-traffic/": {
+"kw": "how to track ai overview traffic;how to track ai overviews in ga4;how to check ai overview traffic",
+"type": "pillar",
+"example": "dentist in houston",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "referral;impressions;report"
+},
+"/blog/featured-snippets-vs-ai-overview/": {
+"kw": "featured snippets vs ai overview;ai overview vs featured snippet;difference between featured snippet and ai overview",
+"type": "pillar",
+"example": "roofer in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "excerpt;sources;generated"
+},
+"/blog/how-to-appear-in-google-ai-mode/": {
+"kw": "how to appear in google ai mode;google ai mode seo;google ai mode seo impact",
+"type": "pillar",
+"example": "accountant in new york",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "conversation;indexed;follow-up"
+},
+"/blog/what-is-llms-txt/": {
+"kw": "what is llms txt;llms.txt file;llms.txt vs robots.txt",
+"type": "pillar",
+"example": "law firm in dallas",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "markdown;crawlers;proposal"
+},
+"/blog/how-to-rank-in-perplexity/": {
+"kw": "how to rank in perplexity;perplexity seo;perplexity ai seo",
+"type": "pillar",
+"example": "accountant in chicago",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "cited;sources;recent"
+},
+"/blog/how-to-rank-in-gemini/": {
+"kw": "how to rank in gemini;how to rank in google gemini;gemini seo",
+"type": "pillar",
+"example": "dentist in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "ground;profile;indexed"
+},
+"/blog/copilot-seo/": {
+"kw": "copilot seo;bing copilot seo;how to rank in copilot",
+"type": "pillar",
+"example": "hvac company in atlanta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "bing;webmaster;indexnow"
+},
+"/blog/should-i-block-gptbot/": {
+"kw": "should i block gptbot;block gptbot robots txt;ai crawlers robots txt",
+"type": "pillar",
+"example": "dentist in los angeles",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "training;user agent;disallow"
+},
+"/blog/ai-search-visibility/": {
+"kw": "ai search visibility;ai search visibility metrics;ai search visibility checker",
+"type": "pillar",
+"example": "roofer in dallas",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "named;cited;monthly"
+},
+"/blog/google-business-profile-suspended/": {
+"kw": "google business profile suspended;google business profile suspended how to fix;google business profile suspended for no reason",
+"type": "pillar",
+"example": "locksmith in houston",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "appeal;evidence;guidelines"
+},
+"/blog/what-is-ymyl/": {
+"kw": "what is ymyl;what is ymyl content;what does ymyl stand for",
+"type": "pillar",
+"example": "electrician in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "harm;raters;qualifications"
+},
+"/blog/author-bio-seo/": {
+"kw": "author bio seo;author bio examples;how to write an author bio",
+"type": "pillar",
+"example": "electrician in chicago",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "byline;license;profile"
+},
+"/blog/about-us-page-seo/": {
+"kw": "about us page seo;about us page examples;what to put on an about us page",
+"type": "pillar",
+"example": "contractor in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "founder;address;year"
+},
+"/blog/quality-rater-guidelines/": {
+"kw": "quality rater guidelines;search quality rater guidelines;google quality rater guidelines",
+"type": "pillar",
+"example": "dentist in atlanta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "raters;purpose;reputation"
+},
+"/blog/helpful-content-update/": {
+"kw": "helpful content update;helpful content system;google helpful content",
+"type": "pillar",
+"example": "hvac company in dallas",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "schedule;core;experience"
+},
+"/blog/how-to-get-more-google-reviews/": {
+"kw": "how to get more google reviews;how to get more google reviews for my business;how to get more google reviews from customers",
+"type": "pillar",
+"example": "plumber in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "ask;link;incentive"
+},
+"/blog/how-to-respond-to-negative-reviews/": {
+"kw": "how to respond to negative reviews;how to respond to negative reviews on google;negative review response examples",
+"type": "pillar",
+"example": "auto repair shop in dallas",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "reply;acknowledge;flag"
+},
+"/blog/nap-consistency/": {
+"kw": "nap consistency;nap consistency meaning;nap consistency seo",
+"type": "pillar",
+"example": "dentist in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "name;address;phone"
+},
+"/blog/local-citations/": {
+"kw": "local citations;local citations meaning;local citations list",
+"type": "pillar",
+"example": "landscaper in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "directory;listing;claim"
+},
+"/blog/google-business-profile-categories/": {
+"kw": "google business profile categories;google business profile categories list;google business profile category options",
+"type": "pillar",
+"example": "roofer in atlanta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "primary;additional;specific"
+},
+"/blog/duplicate-content-seo/": {
+"kw": "duplicate content seo;does duplicate content hurt seo;duplicate content issue in seo",
+"type": "pillar",
+"example": "plumber in chicago",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "copies;version;rewritten"
+},
+"/blog/301-redirect-seo/": {
+"kw": "301 redirect seo;301 vs 302 redirect seo;does 301 redirect affect seo",
+"type": "pillar",
+"example": "law firm in houston",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "permanent;address;chain"
+},
+"/blog/canonical-tags/": {
+"kw": "canonical tags;canonical tags seo;canonical tag example",
+"type": "pillar",
+"example": "online store in los angeles",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "duplicate;version;hint"
+},
+"/blog/internal-linking-seo/": {
+"kw": "internal linking seo;internal linking seo strategy;internal links seo example",
+"type": "pillar",
+"example": "plumber in atlanta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "wording;orphan;hub"
+},
+"/blog/title-tag-length/": {
+"kw": "title tag length;ideal title tag length;title tag length seo",
+"type": "pillar",
+"example": "dentist in dallas",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "characters;width;ellipsis"
+},
+"/blog/meta-description-length/": {
+"kw": "meta description length;meta description length for seo;meta description length limit",
+"type": "pillar",
+"example": "hvac company in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "snippet;characters;clicks"
+},
+"/blog/core-web-vitals/": {
+"kw": "core web vitals;core web vitals metrics;core web vitals seo",
+"type": "pillar",
+"example": "restaurant in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "loads;respond;layout"
+},
+"/blog/seo-vs-google-ads/": {
+"kw": "seo vs google ads;seo vs ppc;seo vs ppc for small business",
+"type": "pillar",
+"example": "roofer in houston",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "clicks;budget;sponsored"
+},
+"/blog/submit-sitemap-to-google/": {
+"kw": "submit sitemap to google;submit sitemap to google search console;add sitemap to google search console",
+"type": "pillar",
+"example": "contractor in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "file;address;status"
+},
+"/blog/image-alt-text-seo/": {
+"kw": "image alt text seo;does image alt text help seo;image alt text seo example",
+"type": "pillar",
+"example": "roofer in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "describe;screen reader;photograph"
+},
+"/blog/does-blogging-help-seo/": {
+"kw": "does blogging help seo;how often should i blog for seo;how long should a blog post be for seo",
+"type": "pillar",
+"example": "accountant in atlanta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "post;schedule;search"
+},
+"/blog/what-is-a-google-core-update/": {
+"kw": "what is a google core update;how to recover from a google core update;google core update history",
+"type": "pillar",
+"example": "roofer in dallas",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "broad;rollout;dashboard"
+},
+"/blog/google-november-2026-core-update/": {
+"kw": "google november 2026 core update;latest google core update;google core update 2026",
+"type": "pillar",
+"example": "dentist in chicago",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "rollout;compare;holiday"
+},
+"/blog/google-december-2026-core-update/": {
+"kw": "google december 2026 core update;next google core update;google core update status",
+"type": "pillar",
+"example": "accountant in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "preannounced;complex;personalized"
+},
+"/blog/search-console-generative-ai-report/": {
+"kw": "search console generative ai report;search console ai mode;google search console generative ai performance report",
+"type": "pillar",
+"example": "plumber in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "impressions;clicks;ctr"
+},
+"/blog/google-ai-optimization-guide/": {
+"kw": "google ai optimization guide;google ai search optimization guide;google search central ai optimization guide",
+"type": "pillar",
+"example": "law firm in houston",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "indexed;snippet;non-commodity"
+},
+"/blog/does-google-penalize-ai-content/": {
+"kw": "does google penalize ai content;does ai generated content hurt seo;is ai generated content good for seo",
+"type": "pillar",
+"example": "hvac company in atlanta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "scaled;fact-check;original"
+},
+"/blog/will-ai-replace-seo/": {
+"kw": "will ai replace seo;does ai replace seo;will ai replace seo experts",
+"type": "pillar",
+"example": "realtor in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "judgment;proof;tasks"
+},
+"/blog/google-business-profile-holiday-hours/": {
+"kw": "google business profile holiday hours;holiday hours google maps;update holiday hours google",
+"type": "pillar",
+"example": "auto repair shop in houston",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "special hours;closed;holiday"
+},
+"/blog/google-business-profile-posts/": {
+"kw": "google business profile posts;google business profile posts examples;google business profile posts not showing",
+"type": "pillar",
+"example": "landscaper in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "update;offer;event"
+},
+"/blog/local-seo-checklist/": {
+"kw": "local seo checklist;local seo checklist for small businesses;local seo list",
+"type": "pillar",
+"example": "plumber in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "profile;listings;reviews"
+},
+"/blog/google-business-profile-verification/": {
+"kw": "google business profile verification;google business profile verification status;google business profile verification video",
+"type": "pillar",
+"example": "electrician in dallas",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "method;code;postcard"
+},
+"/blog/service-area-business/": {
+"kw": "service area business;service area business google business profile;service area business examples",
+"type": "pillar",
+"example": "plumber in houston",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "hide;driving;hybrid"
+},
+"/blog/how-much-does-google-business-profile-cost/": {
+"kw": "how much does google business profile cost;how much does it cost to create a google business profile;is google business profile free",
+"type": "pillar",
+"example": "dentist in fresno",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "free;charge;ads"
+},
+"/blog/do-i-need-a-website-for-google-business-profile/": {
+"kw": "do i need a website for google business profile;do you need a website for google business profile;do i need a website to create a google business profile",
+"type": "pillar",
+"example": "landscaper in atlanta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "profile;website;phone"
+},
+"/blog/how-to-rank-higher-on-google-maps/": {
+"kw": "how to rank higher on google maps;how to rank better on google maps;how to rank top 3 on google maps",
+"type": "pillar",
+"example": "hvac company in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "relevance;distance;prominence"
+},
+"/blog/crawled-currently-not-indexed/": {
+"kw": "crawled currently not indexed;crawled currently not indexed how to fix;crawled currently not indexed meaning",
+"type": "pillar",
+"example": "law firm in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "inspect;thin;sitemap"
+},
+"/blog/google-reviews-not-showing-up/": {
+"kw": "google reviews not showing up;google reviews not showing up for my business;google business profile not showing reviews",
+"type": "pillar",
+"example": "dentist in houston",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "filter;policy;support"
+},
+"/blog/fake-google-reviews/": {
+"kw": "fake google reviews;fake google reviews how to remove;fake google reviews report",
+"type": "pillar",
+"example": "auto repair shop in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "report;policy;ftc"
+},
+"/blog/page-with-redirect-search-console/": {
+"kw": "page with redirect;page with redirect google search console how to fix;google search console page with redirect error",
+"type": "pillar",
+"example": "roofer in chicago",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "redirect;target;canonical"
+},
+"/blog/soft-404/": {
+"kw": "soft 404;soft 404 google search console;soft 404 vs 404",
+"type": "pillar",
+"example": "dentist in seattle",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "status code;empty;missing"
+},
+"/blog/seo-for-new-website/": {
+"kw": "seo for new website;seo steps for new website;basic seo for new website",
+"type": "pillar",
+"example": "contractor in austin",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "launch;index;pages"
+},
+"/blog/branded-search/": {
+"kw": "branded search;what is branded search traffic;branded search volume",
+"type": "pillar",
+"example": "plumber in nashville",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "name;reputation;queries"
+},
+"/blog/seo-for-home-services/": {
+"kw": "seo for home services;seo for home service businesses;local seo for home service businesses",
+"type": "pillar",
+"example": "garage door company in tampa",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "urgent;nearby;trust"
+},
+"/blog/can-you-pay-google-to-rank-higher/": {
+"kw": "can you pay google to rank higher;pay google to be top search;pay for google search ranking",
+"type": "pillar",
+"example": "law firm in boston",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "sponsored;organic;ads"
+},
+"/blog/how-do-i-get-my-business-on-apple-maps/": {
+"kw": "how do i get my business on apple maps;how do i get my business listed on apple maps;how do i get my business on iphone maps",
+"type": "pillar",
+"example": "restaurant in chicago",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "place card;iphone;claim"
+},
+"/blog/how-to-change-business-name-on-google/": {
+"kw": "how to change business name on google;how to change business name on google maps;how to change business name on google business profile",
+"type": "pillar",
+"example": "salon in san diego",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "rebrand;signage;verify"
+},
+"/blog/google-local-services-ads/": {
+"kw": "google local services ads;google local services ads sign up;google local services ads cost",
+"type": "pillar",
+"example": "electrician in las vegas",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "lead;badge;budget"
+},
+"/blog/google-search-console-vs-google-analytics/": {
+"kw": "google search console vs google analytics;google search console account;google search console url inspection tool",
+"type": "pillar",
+"example": "chiropractor in philadelphia",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "clicks;visitors;measurement code"
+},
+"/blog/how-many-google-reviews-do-i-need/": {
+"kw": "how many google reviews do i need;how many google reviews do i have;how many google reviews to get 5 stars",
+"type": "pillar",
+"example": "pest control company in san antonio",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "average;prominence;qr code"
+},
+"/blog/google-keeps-changing-my-business-hours/": {
+"kw": "google keeps changing my business hours;google business profile update hours;google business profile hours",
+"type": "pillar",
+"example": "bakery in los angeles",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "blue;suggested edit;special hours"
+},
+"/blog/google-december-2026-spam-update/": {
+"kw": "google spam update;december 2026 spam update;google spam update 2026",
+"type": "pillar",
+"example": "pest control company in san antonio",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "spambrain;policies;recover"
+},
+"/blog/google-business-profile-not-updating/": {
+"kw": "google business profile not updating;google business profile edit status;google business profile edit not approved",
+"type": "pillar",
+"example": "chiropractor in tampa",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "pending;review;signage"
+},
+"/blog/website-not-secure/": {
+"kw": "website not secure;website not secure fix;website not secure warning",
+"type": "pillar",
+"example": "veterinarian in charlotte",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "https;certificate;redirect"
+},
+"/blog/duplicate-google-business-profile/": {
+"kw": "duplicate google business profile;remove duplicate google business profile;merge duplicate google business profiles",
+"type": "pillar",
+"example": "florist in las vegas",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "merge;owner;signage"
+},
+"/blog/google-business-profile-photos-rejected/": {
+"kw": "google business profile photos rejected;google business profile photos pending;google business profile photos not showing",
+"type": "pillar",
+"example": "bakery in san diego",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "jpg;filters;promotion"
+},
+"/blog/do-backlinks-still-matter/": {
+"kw": "do backlinks still matter;do backlinks work;do backlinks still matter in 2026",
+"type": "pillar",
+"example": "bike shop in portland",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "supplier;club;press"
+},
+"/blog/does-domain-age-matter/": {
+"kw": "does domain age matter;is domain age a ranking factor;does domain age affect seo",
+"type": "pillar",
+"example": "moving company in columbus",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "rebrand;tld;expired"
+},
+"/blog/does-bounce-rate-affect-seo/": {
+"kw": "does bounce rate affect seo;is bounce rate bad;is bounce rate a good metric",
+"type": "pillar",
+"example": "tutoring center in raleigh",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "enrollment;schedule;phone number"
+},
+"/blog/do-google-reviews-help-seo/": {
+"kw": "do google reviews help seo;does responding to google reviews help seo;do more google reviews help seo",
+"type": "pillar",
+"example": "pet groomer in tucson",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "grooming;appointment;reply"
+},
+"/blog/keyword-stuffing/": {
+"kw": "keyword stuffing;keyword stuffing example;keyword stuffing in seo",
+"type": "pillar",
+"example": "locksmith in omaha",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "lockout;rekey;suburbs"
+},
+"/blog/seo-myths/": {
+"kw": "seo myths;seo myths vs facts;common seo myths",
+"type": "pillar",
+"example": "physical therapist in milwaukee",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "clinic;therapy;appointment"
+},
+"/blog/does-google-crawl-javascript/": {
+"kw": "does google crawl javascript;can google index javascript generated content;does google crawler execute javascript",
+"type": "pillar",
+"example": "yoga studio in boulder",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "class schedule;booking widget;timetable"
+},
+"/blog/is-wordpress-good-for-seo/": {
+"kw": "is wordpress good for seo;is wordpress better for seo than wix;is wix or wordpress better for seo",
+"type": "pillar",
+"example": "bookkeeper in sacramento",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "theme;plugin;hosting"
+},
+"/blog/does-google-use-ai-to-answer-questions/": {
+"kw": "does google use ai to answer questions;does google use ai in search;does google use ai for every search",
+"type": "pillar",
+"example": "tree service in richmond",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "storm damage;stump;estimate"
+},
+"/blog/does-https-mean-safe/": {
+"kw": "does https mean safe;does https mean secure;does https mean encrypted",
+"type": "pillar",
+"example": "optometrist in albuquerque",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "eye exam;insurance;patient form"
+},
+"/blog/do-yelp-reviews-help-seo/": {
+"kw": "do yelp reviews help seo;does yelp help with seo;do facebook reviews help seo",
+"type": "pillar",
+"example": "chiropractor in portland",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "prominence;listing;rating"
+},
+"/blog/does-google-index-pdf-content/": {
+"kw": "does google index pdf content;does google index pdfs;does google crawl pdfs",
+"type": "pillar",
+"example": "accountant in kansas city",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "header;encoded;operator"
+},
+"/blog/subdomain-vs-subfolder/": {
+"kw": "subdomain vs subfolder;subdomain vs subfolder seo;subdomain vs subdirectory for seo",
+"type": "pillar",
+"example": "bakery in minneapolis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "host;property;maintenance"
+},
+"/blog/discovered-currently-not-indexed/": {
+"kw": "discovered currently not indexed;discovered currently not indexed how to fix;discovered currently not indexed meaning",
+"type": "pillar",
+"example": "physical therapist in raleigh",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "overload;rescheduled;hosting"
+},
+"/blog/excluded-by-noindex-tag/": {
+"kw": "excluded by noindex tag;excluded by noindex tag how to fix;excluded by noindex tag google search console",
+"type": "pillar",
+"example": "moving company in austin",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "header;setting;inspection"
+},
+"/blog/alternate-page-with-proper-canonical-tag/": {
+"kw": "alternate page with proper canonical tag;alternate page with proper canonical tag meaning;alternate page with proper canonical tag how to fix",
+"type": "pillar",
+"example": "auto repair shop in columbus",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "amp;mobile;inspection"
+},
+"/blog/duplicate-without-user-selected-canonical/": {
+"kw": "duplicate without user-selected canonical;duplicate without user-selected canonical meaning;duplicate without user-selected canonical how to fix",
+"type": "pillar",
+"example": "veterinarian in tucson",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "inspection;redirect;tracking"
+},
+"/blog/blocked-by-robots-txt/": {
+"kw": "blocked by robots.txt;blocked by robots.txt how to fix;blocked by robots.txt meaning",
+"type": "pillar",
+"example": "tree service in sacramento",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "disallow;crawl;password"
+},
+"/blog/server-error-5xx/": {
+"kw": "server error 5xx;server error 5xx google search console;server error 5xx how to fix",
+"type": "pillar",
+"example": "cleaning company in baltimore",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "firewall;timeout;transient"
+},
+"/blog/sitemap-could-not-be-read/": {
+"kw": "sitemap could not be read;sitemap could not be read general http error;sitemap could not be read google search console",
+"type": "pillar",
+"example": "pool service in orlando",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "fetch;resubmit;manual"
+},
+"/blog/not-found-404-google-search-console/": {
+"kw": "not found 404 google search console;how to fix not found 404 error in google search console;404 not found meaning",
+"type": "pillar",
+"example": "florist in spokane",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "redirect;sitemap;validate fix"
+},
+"/blog/this-site-may-be-hacked/": {
+"kw": "this site may be hacked;this site may be hacked google;this site may be hacked meaning",
+"type": "pillar",
+"example": "orthodontist in boise",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "security issues;request a review;spam"
+},
+"/blog/website-hacked-what-to-do/": {
+"kw": "website hacked what to do;what to do if website hacked;wordpress website hacked what to do",
+"type": "pillar",
+"example": "bakery in savannah",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "backup;passwords;hoster"
+},
+"/blog/google-penalty-check/": {
+"kw": "google penalty check;google penalty checker free;manual action report",
+"type": "pillar",
+"example": "moving company in omaha",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "manual actions;reconsideration;spam policies"
+},
+"/blog/google-search-console-errors/": {
+"kw": "google search console errors;google search console errors list;google search console problem",
+"type": "pillar",
+"example": "landscaper in raleigh",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "page indexing;url inspection;validate fix"
+},
+"/blog/ai-overviews-not-showing-up/": {
+"kw": "ai overviews not showing up;ai overview not showing up on google;ai overviews not working",
+"type": "pillar",
+"example": "chiropractor in madison",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "snippet;indexed;web filter"
+},
+"/blog/google-maps-pin-wrong-location/": {
+"kw": "google maps pin wrong location;google maps change pin location;how to remove wrong location on google maps",
+"type": "pillar",
+"example": "auto repair shop in el paso",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "adjust;business location;service area"
+},
+"/blog/google-business-profile-phone-number/": {
+"kw": "google business profile phone number;google business profile phone number not showing;google business profile phone number verification",
+"type": "pillar",
+"example": "locksmith in albuquerque",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "call center;premium;sms"
+},
+"/blog/temporarily-closed-google-maps/": {
+"kw": "temporarily closed google maps;temporarily closed google business profile;temporarily closed google maps meaning",
+"type": "pillar",
+"example": "ice cream shop in duluth",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "special hours;7 days;reopen"
+},
+"/blog/permanently-closed-google-maps/": {
+"kw": "permanently closed google maps;remove permanently closed google maps;how to change permanently closed on google maps",
+"type": "pillar",
+"example": "hair salon in fresno",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "reopen;new location;operating status"
+},
+"/blog/ssl-certificate-expired/": {
+"kw": "ssl certificate expired;ssl certificate expired how to fix;ssl certificate expired meaning",
+"type": "pillar",
+"example": "dentist in omaha",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "renew;certbot;https"
+},
+"/blog/domain-expired/": {
+"kw": "domain expired;domain expired meaning;domain expired check",
+"type": "pillar",
+"example": "roofer in tulsa",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "registrar;redemption;whois"
+},
+"/blog/google-analytics-not-tracking/": {
+"kw": "google analytics not tracking;google analytics not showing data;google analytics not working",
+"type": "pillar",
+"example": "yoga studio in boise",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "tag;realtime;stream"
+},
+"/blog/why-is-my-website-slow/": {
+"kw": "why is my website slow;why is my website slow on mobile;why is my website slow to load",
+"type": "pillar",
+"example": "landscaper in raleigh",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "image;javascript;server"
+},
+"/blog/google-business-profile-address-change/": {
+"kw": "google business profile address change;google business profile address requirements;google business profile address",
+"type": "pillar",
+"example": "chiropractor in spokane",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "verify;pin;signage"
+},
+"/blog/google-business-profile-ownership-request/": {
+"kw": "google business profile ownership request;google business profile owner vs manager;google business profile ownership transfer",
+"type": "pillar",
+"example": "pet groomer in madison",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "primary owner;manager;request"
+},
+"/blog/delete-google-business-profile-permanently/": {
+"kw": "delete google business profile permanently;delete google business profile;disable google business profile",
+"type": "pillar",
+"example": "tailor in richmond",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "permanently closed;managers;re-verify"
+},
+"/blog/google-business-profile-description/": {
+"kw": "google business profile description;google business profile description example;google business profile description character limit",
+"type": "pillar",
+"example": "bike shop in tucson",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "750 characters;links;history"
+},
+"/blog/google-business-profile-multiple-locations/": {
+"kw": "google business profile multiple locations;google business profile add multiple locations;can a google business profile have multiple locations",
+"type": "pillar",
+"example": "car wash in el paso",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "spreadsheet;chain;business group"
+},
+"/blog/how-long-does-it-take-google-to-index-a-new-website/": {
+"kw": "how long does it take google to index a new website;how long does it take google to index a page;how long does it take google to index",
+"type": "pillar",
+"example": "electrician in des moines",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "sitemap;crawl;url inspection"
+},
+"/blog/bing-places-for-business/": {
+"kw": "bing places for business;bing places for business sign up;bing places for business listing",
+"type": "pillar",
+"example": "roofer in omaha",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "roofer;postcard;publish cycle"
+},
+"/blog/nextdoor-business-page/": {
+"kw": "nextdoor business page;nextdoor business page free;nextdoor business page verification",
+"type": "pillar",
+"example": "house painter in raleigh",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "painter;recommendations;documents"
+},
+"/blog/google-business-profile-q-a/": {
+"kw": "google business profile q&a;google business profile q&a section;add q&a to google business profile",
+"type": "pillar",
+"example": "pet groomer in portland",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "groomer;attribute questions;yes or no"
+},
+"/blog/how-to-show-up-in-near-me-searches/": {
+"kw": "how to show up in near me searches;near me searches;google near me searches",
+"type": "pillar",
+"example": "locksmith in sacramento",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "locksmith;location;service area"
+},
+"/blog/google-guaranteed/": {
+"kw": "google guaranteed;google guaranteed badge;google guaranteed business",
+"type": "pillar",
+"example": "house cleaner in columbus",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "cleaner;screening;badge"
+},
+"/blog/how-to-remove-a-page-from-google-search/": {
+"kw": "how to remove a page from google search;how to remove old website from google search;outdated content removal tool",
+"type": "pillar",
+"example": "caterer in richmond",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "caterer;404;noindex"
+},
+"/blog/google-knowledge-panel/": {
+"kw": "google knowledge panel;how to get a knowledge panel on google;google knowledge panel claim",
+"type": "pillar",
+"example": "architect in minneapolis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "architect;knowledge graph;feedback"
+},
+"/blog/google-business-profile-performance/": {
+"kw": "google business profile performance;google business profile performance report;google business profile performance metrics",
+"type": "pillar",
+"example": "physical therapist in tucson",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "therapist;calls;date range"
+},
+"/blog/google-business-profile-booking-link/": {
+"kw": "google business profile booking link;google business profile add booking link;google business profile reservation link",
+"type": "pillar",
+"example": "massage therapist in kansas city",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "appointment;preferred link;provider"
+},
+"/blog/google-business-profile-products/": {
+"kw": "google business profile products;google business profile products and services;google business profile add products",
+"type": "pillar",
+"example": "hardware store in boise",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "barcodes;product editor;point of sale"
+},
+"/guides/": {
+"kw": "seo guide;seo for beginners;how to do seo",
+"type": "hub",
+"example": "plumber in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "searches;guide;owner"
+},
+"/guides/what-is-eeat/": {
+"kw": "what is e-e-a-t;google e-e-a-t;e-e-a-t seo",
+"type": "pillar",
+"example": "electrician in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "trust;raters;author"
+},
+"/guides/seo-keyword-research/": {
+"kw": "seo keyword research;how to do keyword research;keyword research",
+"type": "pillar",
+"example": "plumber in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "searches;map;autocomplete"
+},
+"/guides/how-long-does-seo-take/": {
+"kw": "how long does seo take;how long does it take to rank on google;is seo worth it",
+"type": "pillar",
+"example": "dentist in chicago",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "weeks;months;page one"
+},
+"/guides/how-to-choose-an-seo-company/": {
+"kw": "how to choose an seo company;how to choose an seo agency;how to find a good seo company",
+"type": "pillar",
+"example": "roofer in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "contract;report;log"
+},
+"/guides/service-vs-ecommerce-vs-b2b-seo/": {
+"kw": "types of seo;local seo vs seo;types of seo in digital marketing",
+"type": "pillar",
+"example": "hvac company in dallas",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "store;buyers;map"
+},
+"/about/": {
+"kw": "relevant search media",
+"type": "about",
+"example": "roofer in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "founded;equation;relevant"
+},
+"/thomas-dsouza/": {
+"kw": "thomas d'souza",
+"type": "about",
+"example": "dentist in chicago",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "founder;equation;call"
+},
+"/commitments/": {
+"kw": "seo guarantee;guaranteed seo services;pay for performance seo",
+"type": "about",
+"example": "roofer in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "log;report;page one"
+},
+"/results/": {
+"kw": "relevant search media reviews;seo case studies;seo results",
+"type": "about",
+"example": "dentist in chicago",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "figures;clients;record"
+},
+"/about/editorial-policy/": {
+"kw": "",
+"type": "about",
+"example": "plumber in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "register;checks;reviewed"
+},
+"/about/corrections/": {
+"kw": "",
+"type": "legal",
+"example": "dentist in chicago",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "corrected;date;error"
+},
+"/contact/": {
+"kw": "",
+"type": "tool",
+"example": "roofing company in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "email;phone;message"
+},
+"/privacy/": {
+"kw": "",
+"type": "legal",
+"example": "plumber in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "details;form;cookies"
+},
+"/terms/": {
+"kw": "",
+"type": "legal",
+"example": "electrician in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "terms;content;agreement"
+},
+"/industries/": {
+"kw": "seo by industry;industry specific seo;niche seo",
+"type": "hub",
+"example": "plumber in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "trade;customers;reviews"
+},
+"/cities/": {
+"kw": "seo company near me;seo agency near me;seo services near me",
+"type": "hub",
+"example": "roofer in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "city;trade;map"
+},
+"/searches/": {
+"kw": "plumber seo keywords;plumbing seo keywords",
+"type": "tool",
+"example": "plumber in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "searches;trade;city"
+},
+"/your-plan/": {
+"kw": "seo plan;seo plan template;90 day seo plan",
+"type": "tool",
+"example": "electrician in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "day;map;log"
+},
+"/open-board/": {
+"kw": "",
+"type": "tool",
+"example": "roofer in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "trade;city;open"
+},
+"/ai-recommendation-index/": {
+"kw": "how does chatgpt recommend businesses;how does chatgpt recommend products;how can chatgpt recommend my business",
+"type": "tool",
+"example": "dentist in chicago",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "assistant;sources;names"
+},
+"/open-log/": {
+"kw": "seo report example;what does an seo report look like;seo progress report",
+"type": "tool",
+"example": "roofer in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "log;report;checks"
+},
+"/industries/plumbers/": {
+"kw": "seo for plumbers;plumber seo;plumbing seo",
+"type": "service",
+"example": "plumber in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "leak;drain;water heater"
+},
+"/industries/hvac/": {
+"kw": "hvac seo;seo for hvac companies;hvac marketing",
+"type": "service",
+"example": "hvac company in dallas",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "furnace;ac;season"
+},
+"/industries/roofers/": {
+"kw": "roofing seo;seo for roofers;roofer seo",
+"type": "service",
+"example": "roofer in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "storm;shingles;license"
+},
+"/industries/electricians/": {
+"kw": "seo for electricians;electrician seo;electrician marketing",
+"type": "service",
+"example": "electrician in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "panel;wiring;license"
+},
+"/industries/dentists/": {
+"kw": "dental seo;seo for dentists;dentist seo",
+"type": "service",
+"example": "dentist in chicago",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;treatment;insurance"
+},
+"/industries/law-firms/": {
+"kw": "law firm seo;seo for lawyers;attorney seo",
+"type": "service",
+"example": "law firm in new york",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "clients;practice area;case"
+},
+"/industries/contractors/": {
+"kw": "contractor seo;seo for contractors;general contractor seo",
+"type": "service",
+"example": "contractor in atlanta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "remodel;project;permit"
+},
+"/industries/landscapers/": {
+"kw": "landscaping seo;seo for landscapers;lawn care seo",
+"type": "service",
+"example": "landscaper in portland",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "lawn;design;season"
+},
+"/industries/auto-repair/": {
+"kw": "auto repair seo;seo for auto repair shops;auto shop marketing",
+"type": "service",
+"example": "auto repair shop in houston",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "drivers;brakes;make"
+},
+"/industries/realtors/": {
+"kw": "real estate seo;seo for realtors;realtor seo",
+"type": "service",
+"example": "realtor in austin",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "neighborhood;listings;sellers"
+},
+"/industries/medical-clinics/": {
+"kw": "medical seo;healthcare seo;seo for doctors",
+"type": "service",
+"example": "medical clinic in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;doctor;appointment"
+},
+"/industries/accountants/": {
+"kw": "seo for accountants;accounting seo;cpa seo",
+"type": "service",
+"example": "accountant in seattle",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "tax;clients;deadline"
+},
+"/industries/chiropractors/": {
+"kw": "chiropractor seo;seo for chiropractors;chiropractic seo",
+"type": "service",
+"example": "chiropractor in denver",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "sciatica;insurance;walk-in"
+},
+"/industries/pest-control/": {
+"kw": "pest control seo;seo for pest control;pest control seo company",
+"type": "service",
+"example": "pest control company in houston",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "termite;roaches;inspection"
+},
+"/industries/med-spas/": {
+"kw": "med spa seo;seo for med spas;med spa seo services",
+"type": "service",
+"example": "med spa in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "treatment;injector;consultation"
+},
+"/industries/painters/": {
+"kw": "painting company seo;seo for painting contractors;painter seo",
+"type": "service",
+"example": "painter in atlanta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "interior;exterior;cabinet"
+},
+"/industries/cleaning-companies/": {
+"kw": "cleaning company seo;seo for cleaning company;cleaning business seo",
+"type": "service",
+"example": "cleaning company in chicago",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "deep clean;move-out;recurring"
+},
+"/industries/moving-companies/": {
+"kw": "moving company seo;seo for moving company;local seo for moving companies",
+"type": "service",
+"example": "moving company in dallas",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "long distance;quote;broker"
+},
+"/industries/veterinarians/": {
+"kw": "veterinary seo;seo for veterinarians;veterinarian seo",
+"type": "service",
+"example": "veterinarian in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "emergency;clinic;payment"
+},
+"/industries/locksmiths/": {
+"kw": "locksmith seo;seo for locksmiths;local seo for locksmiths",
+"type": "service",
+"example": "locksmith in miami",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "locked out;car key;call-out"
+},
+"/industries/tree-services/": {
+"kw": "tree service seo;seo for tree services;tree removal seo",
+"type": "service",
+"example": "tree service in atlanta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "stump;arborist;storm"
+},
+"/industries/garage-door-companies/": {
+"kw": "garage door seo;seo for garage door companies;garage door repair seo",
+"type": "service",
+"example": "garage door company in phoenix",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "spring;opener;same-day"
+},
+"/industries/plumbers/dallas/": {
+"kw": "seo for plumbers in dallas;dallas plumber seo;plumbing seo in dallas",
+"type": "service",
+"example": "plumber in plano",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "slab leak;water heater;drain"
+},
+"/industries/plumbers/houston/": {
+"kw": "seo for plumbers in houston;houston plumber seo;plumbing seo in houston",
+"type": "service",
+"example": "plumber in katy",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "flood;water heater;sewer"
+},
+"/industries/plumbers/new-york/": {
+"kw": "seo for plumbers in new york;nyc plumber seo;plumbing seo in new york",
+"type": "service",
+"example": "plumber in astoria",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "apartment;borough;license"
+},
+"/industries/plumbers/los-angeles/": {
+"kw": "seo for plumbers in los angeles;los angeles plumber seo;plumbing seo in los angeles",
+"type": "service",
+"example": "plumber in pasadena",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "permit;rebate;sewer"
+},
+"/industries/plumbers/chicago/": {
+"kw": "seo for plumbers in chicago;chicago plumber seo;plumbing seo in chicago",
+"type": "service",
+"example": "plumber in lakeview",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "basement;sewer;frozen"
+},
+"/industries/plumbers/miami/": {
+"kw": "seo for plumbers in miami;miami plumber seo;plumbing seo in miami",
+"type": "service",
+"example": "plumber in miami lakes",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "cast iron;condo;storm"
+},
+"/industries/plumbers/atlanta/": {
+"kw": "seo for plumbers in atlanta;atlanta plumber seo;plumbing seo in atlanta",
+"type": "service",
+"example": "plumber in decatur",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "roots;water bill;leak"
+},
+"/industries/plumbers/phoenix/": {
+"kw": "seo for plumbers in phoenix;phoenix plumber seo;plumbing seo in phoenix",
+"type": "service",
+"example": "plumber in chandler",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "hard water;slab leak;softener"
+},
+"/industries/plumbers/denver/": {
+"kw": "seo for plumbers in denver;denver plumber seo;plumbing seo in denver",
+"type": "service",
+"example": "plumber in lakewood",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "sewer;freeze;lead"
+},
+"/industries/plumbers/fresno/": {
+"kw": "seo for plumbers in fresno;fresno plumber seo;plumbing seo in fresno",
+"type": "service",
+"example": "plumber in clovis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "parts;water heater;valley"
+},
+"/industries/hvac/dallas/": {
+"kw": "hvac seo in dallas;dallas hvac seo;seo for hvac companies in dallas",
+"type": "service",
+"example": "hvac company in frisco",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "ac;furnace;heat pump"
+},
+"/industries/hvac/houston/": {
+"kw": "hvac seo in houston;houston hvac seo;seo for hvac companies in houston",
+"type": "service",
+"example": "hvac company in sugar land",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "humidity;ac;estimate"
+},
+"/industries/hvac/new-york/": {
+"kw": "hvac seo in new york;nyc hvac seo;seo for hvac companies in new york",
+"type": "service",
+"example": "hvac company in brooklyn",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "apartment;rebate;window"
+},
+"/industries/hvac/los-angeles/": {
+"kw": "hvac seo in los angeles;los angeles hvac seo;seo for hvac companies in los angeles",
+"type": "service",
+"example": "hvac company in burbank",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "rebate;heat pump;furnace"
+},
+"/industries/hvac/chicago/": {
+"kw": "hvac seo in chicago;chicago hvac seo;seo for hvac companies in chicago",
+"type": "service",
+"example": "hvac company in logan square",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "furnace;boiler;winter"
+},
+"/industries/hvac/miami/": {
+"kw": "hvac seo in miami;miami hvac seo;seo for hvac companies in miami",
+"type": "service",
+"example": "hvac company in hialeah",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "condo;salt;humidity"
+},
+"/industries/hvac/atlanta/": {
+"kw": "hvac seo in atlanta;atlanta hvac seo;seo for hvac companies in atlanta",
+"type": "service",
+"example": "hvac company in marietta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "heat pump;pollen;insurance"
+},
+"/industries/hvac/phoenix/": {
+"kw": "hvac seo in phoenix;phoenix hvac seo;seo for hvac companies in phoenix",
+"type": "service",
+"example": "hvac company in mesa",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "ac;heat;rooftop"
+},
+"/industries/hvac/denver/": {
+"kw": "hvac seo in denver;denver hvac seo;seo for hvac companies in denver",
+"type": "service",
+"example": "hvac company in arvada",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "rebate;furnace;heat pump"
+},
+"/industries/hvac/fresno/": {
+"kw": "hvac seo in fresno;fresno hvac seo;seo for hvac companies in fresno",
+"type": "service",
+"example": "hvac company in clovis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "ac;maintenance;heater"
+},
+"/industries/electricians/dallas/": {
+"kw": "seo for electricians in dallas;dallas electrician seo;electrician marketing in dallas",
+"type": "service",
+"example": "electrician in garland",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "generator;permit;charger"
+},
+"/industries/electricians/houston/": {
+"kw": "seo for electricians in houston;houston electrician seo;electrician marketing in houston",
+"type": "service",
+"example": "electrician in pearland",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "generator;outage;inspection"
+},
+"/industries/electricians/new-york/": {
+"kw": "seo for electricians in new york;nyc electrician seo;electrician marketing in new york",
+"type": "service",
+"example": "electrician in park slope",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "rate;permit;wiring"
+},
+"/industries/electricians/los-angeles/": {
+"kw": "seo for electricians in los angeles;los angeles electrician seo;electrician marketing in los angeles",
+"type": "service",
+"example": "electrician in glendale",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "panel;charger;permit"
+},
+"/industries/electricians/chicago/": {
+"kw": "seo for electricians in chicago;chicago electrician seo;electrician marketing in chicago",
+"type": "service",
+"example": "electrician in bridgeport",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "conduit;permit;code"
+},
+"/industries/electricians/miami/": {
+"kw": "seo for electricians in miami;miami electrician seo;electrician marketing in miami",
+"type": "service",
+"example": "electrician in coral gables",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "generator;inspection;condo"
+},
+"/industries/electricians/atlanta/": {
+"kw": "seo for electricians in atlanta;atlanta electrician seo;electrician marketing in atlanta",
+"type": "service",
+"example": "electrician in roswell",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "generator;charger;permit"
+},
+"/industries/electricians/phoenix/": {
+"kw": "seo for electricians in phoenix;phoenix electrician seo;electrician marketing in phoenix",
+"type": "service",
+"example": "electrician in gilbert",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "panel;solar;load"
+},
+"/industries/electricians/denver/": {
+"kw": "seo for electricians in denver;denver electrician seo;electrician marketing in denver",
+"type": "service",
+"example": "electrician in littleton",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "panel;permit;charger"
+},
+"/industries/electricians/fresno/": {
+"kw": "seo for electricians in fresno;fresno electrician seo;electrician marketing in fresno",
+"type": "service",
+"example": "electrician in clovis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "generator;solar;permit"
+},
+"/industries/roofers/dallas/": {
+"kw": "roofing seo in dallas;dallas roofing seo;seo for roofers in dallas",
+"type": "service",
+"example": "roofer in mckinney",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "hail;insurance;claim"
+},
+"/industries/roofers/houston/": {
+"kw": "roofing seo in houston;houston roofing seo;seo for roofers in houston",
+"type": "service",
+"example": "roofer in cypress",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "wind;estimate;leak"
+},
+"/industries/roofers/new-york/": {
+"kw": "roofing seo in new york;nyc roofing seo;seo for roofers in new york",
+"type": "service",
+"example": "roofer in bay ridge",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "flat roof;leak;building"
+},
+"/industries/roofers/los-angeles/": {
+"kw": "roofing seo in los angeles;los angeles roofing seo;seo for roofers in los angeles",
+"type": "service",
+"example": "roofer in pasadena",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "tile;fire;permit"
+},
+"/industries/roofers/chicago/": {
+"kw": "roofing seo in chicago;chicago roofing seo;seo for roofers in chicago",
+"type": "service",
+"example": "roofer in pilsen",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "flat roof;permit;winter"
+},
+"/industries/roofers/miami/": {
+"kw": "roofing seo in miami;miami roofing seo;seo for roofers in miami",
+"type": "service",
+"example": "roofer in miami springs",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "hurricane;approved;permit"
+},
+"/industries/roofers/atlanta/": {
+"kw": "roofing seo in atlanta;atlanta roofing seo;seo for roofers in atlanta",
+"type": "service",
+"example": "roofer in alpharetta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "insurance;storm;shingle"
+},
+"/industries/roofers/phoenix/": {
+"kw": "roofing seo in phoenix;phoenix roofing seo;seo for roofers in phoenix",
+"type": "service",
+"example": "roofer in scottsdale",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "tile;underlayment;monsoon"
+},
+"/industries/roofers/denver/": {
+"kw": "roofing seo in denver;denver roofing seo;seo for roofers in denver",
+"type": "service",
+"example": "roofer in aurora",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "hail;permit;license"
+},
+"/industries/roofers/fresno/": {
+"kw": "roofing seo in fresno;fresno roofing seo;seo for roofers in fresno",
+"type": "service",
+"example": "roofer in clovis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "prices;heat;permit"
+},
+"/industries/dentists/dallas/": {
+"kw": "dental seo in dallas;dallas dental seo;seo for dentists in dallas",
+"type": "service",
+"example": "dentist in richardson",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;insurance;payment plans"
+},
+"/industries/dentists/houston/": {
+"kw": "dental seo in houston;houston dental seo;seo for dentists in houston",
+"type": "service",
+"example": "dentist in the heights",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;medicaid;appointment"
+},
+"/industries/dentists/new-york/": {
+"kw": "dental seo in new york;nyc dental seo;seo for dentists in new york",
+"type": "service",
+"example": "dentist in astoria",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;medicaid;borough"
+},
+"/industries/dentists/los-angeles/": {
+"kw": "dental seo in los angeles;los angeles dental seo;seo for dentists in los angeles",
+"type": "service",
+"example": "dentist in glendale",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;medi-cal;cosmetic"
+},
+"/industries/dentists/chicago/": {
+"kw": "dental seo in chicago;chicago dental seo;seo for dentists in chicago",
+"type": "service",
+"example": "dentist in the south loop",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;sunday;payment plan"
+},
+"/industries/dentists/miami/": {
+"kw": "dental seo in miami;miami dental seo;seo for dentists in miami",
+"type": "service",
+"example": "dentist in miami lakes",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;implants;cosmetic"
+},
+"/industries/dentists/atlanta/": {
+"kw": "dental seo in atlanta;atlanta dental seo;seo for dentists in atlanta",
+"type": "service",
+"example": "dentist in midtown",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;medicaid;payment plans"
+},
+"/industries/dentists/phoenix/": {
+"kw": "dental seo in phoenix;phoenix dental seo;seo for dentists in phoenix",
+"type": "service",
+"example": "dentist in tempe",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;ahcccs;kids"
+},
+"/industries/dentists/denver/": {
+"kw": "dental seo in denver;denver dental seo;seo for dentists in denver",
+"type": "service",
+"example": "dentist in lakewood",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;aligners;medicaid"
+},
+"/industries/dentists/fresno/": {
+"kw": "dental seo in fresno;fresno dental seo;seo for dentists in fresno",
+"type": "service",
+"example": "dentist in clovis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;medi-cal;kids"
+},
+"/industries/law-firms/dallas/": {
+"kw": "law firm seo in dallas;dallas law firm seo;seo for lawyers in dallas",
+"type": "service",
+"example": "family lawyer in plano",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "consultation;contingency;practice area"
+},
+"/industries/law-firms/houston/": {
+"kw": "law firm seo in houston;houston law firm seo;seo for lawyers in houston",
+"type": "service",
+"example": "immigration lawyer in sugar land",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "consultation;spanish;fee"
+},
+"/industries/law-firms/new-york/": {
+"kw": "law firm seo in new york;nyc law firm seo;seo for lawyers in new york",
+"type": "service",
+"example": "tenant lawyer in queens",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "consultation;severance;tenant"
+},
+"/industries/law-firms/los-angeles/": {
+"kw": "law firm seo in los angeles;los angeles law firm seo;seo for lawyers in los angeles",
+"type": "service",
+"example": "employment lawyer in pasadena",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "contingency;county;consultation"
+},
+"/industries/law-firms/chicago/": {
+"kw": "law firm seo in chicago;chicago law firm seo;seo for lawyers in chicago",
+"type": "service",
+"example": "divorce lawyer in oak park",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "low cost;consultation;eviction"
+},
+"/industries/law-firms/miami/": {
+"kw": "law firm seo in miami;miami law firm seo;seo for lawyers in miami",
+"type": "service",
+"example": "immigration lawyer in hialeah",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "immigration;labor;consultation"
+},
+"/industries/law-firms/atlanta/": {
+"kw": "law firm seo in atlanta;atlanta law firm seo;seo for lawyers in atlanta",
+"type": "service",
+"example": "family lawyer in decatur",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "consultation;entertainment;family"
+},
+"/industries/law-firms/phoenix/": {
+"kw": "law firm seo in phoenix;phoenix law firm seo;seo for lawyers in phoenix",
+"type": "service",
+"example": "family lawyer in mesa",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "family;tenant;consultation"
+},
+"/industries/law-firms/denver/": {
+"kw": "law firm seo in denver;denver law firm seo;seo for lawyers in denver",
+"type": "service",
+"example": "employment lawyer in aurora",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "contingency;consultation;tenant"
+},
+"/industries/law-firms/fresno/": {
+"kw": "law firm seo in fresno;fresno law firm seo;seo for lawyers in fresno",
+"type": "service",
+"example": "immigration lawyer in downtown fresno",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "referral;fee;immigration"
+},
+"/industries/contractors/dallas/": {
+"kw": "contractor seo in dallas;dallas contractor seo;seo for contractors in dallas",
+"type": "service",
+"example": "contractor in frisco",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "remodel;permit;adu"
+},
+"/industries/contractors/houston/": {
+"kw": "contractor seo in houston;houston contractor seo;seo for contractors in houston",
+"type": "service",
+"example": "contractor in bellaire",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "addition;permit;rebuild"
+},
+"/industries/contractors/new-york/": {
+"kw": "contractor seo in new york;nyc contractor seo;seo for contractors in new york",
+"type": "service",
+"example": "contractor in park slope",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "renovation;permit;license"
+},
+"/industries/contractors/los-angeles/": {
+"kw": "contractor seo in los angeles;los angeles contractor seo;seo for contractors in los angeles",
+"type": "service",
+"example": "contractor in culver city",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "adu;addition;permit"
+},
+"/industries/contractors/chicago/": {
+"kw": "contractor seo in chicago;chicago contractor seo;seo for contractors in chicago",
+"type": "service",
+"example": "contractor in lincoln square",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "basement;permit;coach house"
+},
+"/industries/contractors/miami/": {
+"kw": "contractor seo in miami;miami contractor seo;seo for contractors in miami",
+"type": "service",
+"example": "contractor in coral gables",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "license;remodel;permit"
+},
+"/industries/contractors/atlanta/": {
+"kw": "contractor seo in atlanta;atlanta contractor seo;seo for contractors in atlanta",
+"type": "service",
+"example": "contractor in grant park",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "basement;renovation;permit"
+},
+"/industries/contractors/phoenix/": {
+"kw": "contractor seo in phoenix;phoenix contractor seo;seo for contractors in phoenix",
+"type": "service",
+"example": "contractor in chandler",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "backyard;adu;license"
+},
+"/industries/contractors/denver/": {
+"kw": "contractor seo in denver;denver contractor seo;seo for contractors in denver",
+"type": "service",
+"example": "contractor in arvada",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "basement;license;adu"
+},
+"/industries/contractors/fresno/": {
+"kw": "contractor seo in fresno;fresno contractor seo;seo for contractors in fresno",
+"type": "service",
+"example": "contractor in clovis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "adu;license;renovation"
+},
+"/industries/landscapers/dallas/": {
+"kw": "landscaping seo in dallas;dallas landscaping seo;seo for landscapers in dallas",
+"type": "service",
+"example": "landscaper in plano",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "watering;sprinkler;turf"
+},
+"/industries/landscapers/houston/": {
+"kw": "landscaping seo in houston;houston landscaping seo;seo for landscapers in houston",
+"type": "service",
+"example": "landscaper in the heights",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "drainage;tree trimming;sod"
+},
+"/industries/landscapers/new-york/": {
+"kw": "landscaping seo in new york;nyc landscaping seo;seo for landscapers in new york",
+"type": "service",
+"example": "garden designer in park slope",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "garden;terrace;pruning"
+},
+"/industries/landscapers/los-angeles/": {
+"kw": "landscaping seo in los angeles;los angeles landscaping seo;seo for landscapers in los angeles",
+"type": "service",
+"example": "landscaper in studio city",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "drought;watering;turf"
+},
+"/industries/landscapers/chicago/": {
+"kw": "landscaping seo in chicago;chicago landscaping seo;seo for landscapers in chicago",
+"type": "service",
+"example": "landscaper in beverly",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "season;cleanup;tree removal"
+},
+"/industries/landscapers/miami/": {
+"kw": "landscaping seo in miami;miami landscaping seo;seo for landscapers in miami",
+"type": "service",
+"example": "landscaper in miami shores",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "prices;palms;pump"
+},
+"/industries/landscapers/atlanta/": {
+"kw": "landscaping seo in atlanta;atlanta landscaping seo;seo for landscapers in atlanta",
+"type": "service",
+"example": "landscaper in brookhaven",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "backyard;tree removal;irrigation"
+},
+"/industries/landscapers/phoenix/": {
+"kw": "landscaping seo in phoenix;phoenix landscaping seo;seo for landscapers in phoenix",
+"type": "service",
+"example": "landscaper in gilbert",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "xeriscape;desert;irrigation"
+},
+"/industries/landscapers/denver/": {
+"kw": "landscaping seo in denver;denver landscaping seo;seo for landscapers in denver",
+"type": "service",
+"example": "landscaper in littleton",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "xeriscape;rebate;sprinkler"
+},
+"/industries/landscapers/fresno/": {
+"kw": "landscaping seo in fresno;fresno landscaping seo;seo for landscapers in fresno",
+"type": "service",
+"example": "landscaper in clovis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "watering;prices;tree trimming"
+},
+"/industries/auto-repair/dallas/": {
+"kw": "auto repair seo in dallas;dallas auto repair seo;seo for auto repair shops in dallas",
+"type": "service",
+"example": "auto shop in garland",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "inspection;ac;transmission"
+},
+"/industries/auto-repair/houston/": {
+"kw": "auto repair seo in houston;houston auto repair seo;seo for auto repair shops in houston",
+"type": "service",
+"example": "auto shop in spring branch",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "estimate;mobile mechanic;ac"
+},
+"/industries/auto-repair/new-york/": {
+"kw": "auto repair seo in new york;nyc auto repair seo;seo for auto repair shops in new york",
+"type": "service",
+"example": "auto shop in the bronx",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "inspection;labor rate;borough"
+},
+"/industries/auto-repair/los-angeles/": {
+"kw": "auto repair seo in los angeles;los angeles auto repair seo;seo for auto repair shops in los angeles",
+"type": "service",
+"example": "auto shop in van nuys",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "smog check;inspection;classic"
+},
+"/industries/auto-repair/chicago/": {
+"kw": "auto repair seo in chicago;chicago auto repair seo;seo for auto repair shops in chicago",
+"type": "service",
+"example": "auto shop in pilsen",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "check engine;winter;emissions"
+},
+"/industries/auto-repair/miami/": {
+"kw": "auto repair seo in miami;miami auto repair seo;seo for auto repair shops in miami",
+"type": "service",
+"example": "auto shop in hialeah",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "ac;mobile;inspection"
+},
+"/industries/auto-repair/atlanta/": {
+"kw": "auto repair seo in atlanta;atlanta auto repair seo;seo for auto repair shops in atlanta",
+"type": "service",
+"example": "auto shop in east point",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "emissions;inspection;transmission"
+},
+"/industries/auto-repair/phoenix/": {
+"kw": "auto repair seo in phoenix;phoenix auto repair seo;seo for auto repair shops in phoenix",
+"type": "service",
+"example": "auto shop in tempe",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "ac;emissions;battery"
+},
+"/industries/auto-repair/denver/": {
+"kw": "auto repair seo in denver;denver auto repair seo;seo for auto repair shops in denver",
+"type": "service",
+"example": "auto shop in englewood",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "brakes;emissions;mobile"
+},
+"/industries/auto-repair/fresno/": {
+"kw": "auto repair seo in fresno;fresno auto repair seo;seo for auto repair shops in fresno",
+"type": "service",
+"example": "auto shop in clovis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "smog check;prices;ac"
+},
+"/industries/medical-clinics/dallas/": {
+"kw": "medical seo in dallas;dallas medical seo;seo for doctors in dallas",
+"type": "service",
+"example": "clinic in oak cliff",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;insurance;appointment"
+},
+"/industries/medical-clinics/houston/": {
+"kw": "medical seo in houston;houston medical seo;seo for doctors in houston",
+"type": "service",
+"example": "clinic in the heights",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;walk-in;medicaid"
+},
+"/industries/medical-clinics/new-york/": {
+"kw": "medical seo in new york;nyc medical seo;seo for doctors in new york",
+"type": "service",
+"example": "clinic in astoria",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;urgent care;medicaid"
+},
+"/industries/medical-clinics/los-angeles/": {
+"kw": "medical seo in los angeles;los angeles medical seo;seo for doctors in los angeles",
+"type": "service",
+"example": "clinic in koreatown",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;medi-cal;telehealth"
+},
+"/industries/medical-clinics/chicago/": {
+"kw": "medical seo in chicago;chicago medical seo;seo for doctors in chicago",
+"type": "service",
+"example": "clinic in the loop",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;primary care;telehealth"
+},
+"/industries/medical-clinics/miami/": {
+"kw": "medical seo in miami;miami medical seo;seo for doctors in miami",
+"type": "service",
+"example": "clinic in miami lakes",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;urgent care;pediatrician"
+},
+"/industries/medical-clinics/atlanta/": {
+"kw": "medical seo in atlanta;atlanta medical seo;seo for doctors in atlanta",
+"type": "service",
+"example": "clinic in buckhead",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;primary care;telehealth"
+},
+"/industries/medical-clinics/phoenix/": {
+"kw": "medical seo in phoenix;phoenix medical seo;seo for doctors in phoenix",
+"type": "service",
+"example": "clinic in glendale",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;ahcccs;urgent care"
+},
+"/industries/medical-clinics/denver/": {
+"kw": "medical seo in denver;denver medical seo;seo for doctors in denver",
+"type": "service",
+"example": "clinic in aurora",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;walk-in;medicaid"
+},
+"/industries/medical-clinics/fresno/": {
+"kw": "medical seo in fresno;fresno medical seo;seo for doctors in fresno",
+"type": "service",
+"example": "clinic in clovis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "patients;new patients;medi-cal"
+},
+"/industries/accountants/dallas/": {
+"kw": "seo for accountants in dallas;dallas accounting seo;cpa seo in dallas",
+"type": "service",
+"example": "cpa in irving",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "small business;sales tax;deadline"
+},
+"/industries/accountants/houston/": {
+"kw": "seo for accountants in houston;houston accounting seo;cpa seo in houston",
+"type": "service",
+"example": "cpa in the heights",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "small business;tax help;bookkeeping"
+},
+"/industries/accountants/new-york/": {
+"kw": "seo for accountants in new york;nyc accounting seo;cpa seo in new york",
+"type": "service",
+"example": "cpa in brooklyn",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "small business;sales tax;freelancer"
+},
+"/industries/accountants/los-angeles/": {
+"kw": "seo for accountants in los angeles;los angeles accounting seo;cpa seo in los angeles",
+"type": "service",
+"example": "cpa in burbank",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "small business;freelancer;sales tax"
+},
+"/industries/accountants/chicago/": {
+"kw": "seo for accountants in chicago;chicago accounting seo;cpa seo in chicago",
+"type": "service",
+"example": "cpa in wicker park",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "small business;bookkeeper;sales tax"
+},
+"/industries/accountants/miami/": {
+"kw": "seo for accountants in miami;miami accounting seo;cpa seo in miami",
+"type": "service",
+"example": "cpa in miami lakes",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "small business;tax preparer;bilingual"
+},
+"/industries/accountants/atlanta/": {
+"kw": "seo for accountants in atlanta;atlanta accounting seo;cpa seo in atlanta",
+"type": "service",
+"example": "cpa in sandy springs",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "small business;forensic;tax preparation"
+},
+"/industries/accountants/phoenix/": {
+"kw": "seo for accountants in phoenix;phoenix accounting seo;cpa seo in phoenix",
+"type": "service",
+"example": "cpa in scottsdale",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "small business;sales tax;cpa firm"
+},
+"/industries/accountants/denver/": {
+"kw": "seo for accountants in denver;denver accounting seo;cpa seo in denver",
+"type": "service",
+"example": "cpa in lakewood",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "sales tax;license;small business"
+},
+"/industries/accountants/fresno/": {
+"kw": "seo for accountants in fresno;fresno accounting seo;cpa seo in fresno",
+"type": "service",
+"example": "cpa in clovis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "cpa firm;county;agriculture"
+},
+"/industries/realtors/dallas/": {
+"kw": "real estate seo in dallas;dallas real estate seo;seo for realtors in dallas",
+"type": "service",
+"example": "agent in frisco",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "relocation;property tax;listing"
+},
+"/industries/realtors/houston/": {
+"kw": "real estate seo in houston;houston real estate seo;seo for realtors in houston",
+"type": "service",
+"example": "agent in the heights",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "flood;property tax;first-time buyer"
+},
+"/industries/realtors/new-york/": {
+"kw": "real estate seo in new york;nyc real estate seo;seo for realtors in new york",
+"type": "service",
+"example": "agent on the upper west side",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "rental;co-op;first-time buyer"
+},
+"/industries/realtors/los-angeles/": {
+"kw": "real estate seo in los angeles;los angeles real estate seo;seo for realtors in los angeles",
+"type": "service",
+"example": "agent in silver lake",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "forecast;rental;first-time buyer"
+},
+"/industries/realtors/chicago/": {
+"kw": "real estate seo in chicago;chicago real estate seo;seo for realtors in chicago",
+"type": "service",
+"example": "agent in lincoln park",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "property tax;suburbs;first-time buyer"
+},
+"/industries/realtors/miami/": {
+"kw": "real estate seo in miami;miami real estate seo;seo for realtors in miami",
+"type": "service",
+"example": "agent in coral gables",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "foreign buyer;condo;relocation"
+},
+"/industries/realtors/atlanta/": {
+"kw": "real estate seo in atlanta;atlanta real estate seo;seo for realtors in atlanta",
+"type": "service",
+"example": "agent in east atlanta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "relocation;first-time buyer;property tax"
+},
+"/industries/realtors/phoenix/": {
+"kw": "real estate seo in phoenix;phoenix real estate seo;seo for realtors in phoenix",
+"type": "service",
+"example": "agent in peoria",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "relocation;cost of living;first-time buyer"
+},
+"/industries/realtors/denver/": {
+"kw": "real estate seo in denver;denver real estate seo;seo for realtors in denver",
+"type": "service",
+"example": "agent in wheat ridge",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "budget;property tax;first-time buyer"
+},
+"/industries/realtors/fresno/": {
+"kw": "real estate seo in fresno;fresno real estate seo;seo for realtors in fresno",
+"type": "service",
+"example": "agent in clovis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "first-time buyer;cost of living;zip code"
+},
+"/cities/dallas/": {
+"kw": "seo company in dallas;seo services dallas;dallas seo agency",
+"type": "service",
+"example": "roofer in plano",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "metroplex;suburb;map"
+},
+"/cities/houston/": {
+"kw": "seo company in houston;seo services houston tx;local seo company houston",
+"type": "service",
+"example": "dentist in katy",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "loop;flood;neighborhood"
+},
+"/cities/new-york/": {
+"kw": "seo company in new york;new york seo agency;seo services new york city",
+"type": "service",
+"example": "locksmith in astoria",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "borough;block;subway"
+},
+"/cities/los-angeles/": {
+"kw": "seo company in los angeles;los angeles seo company;local seo services los angeles",
+"type": "service",
+"example": "hvac company in pasadena",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "county;freeway;spanish"
+},
+"/cities/chicago/": {
+"kw": "seo company in chicago;seo services chicago;chicago seo agencies",
+"type": "service",
+"example": "plumber in naperville",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "neighborhood;winter;suburbs"
+},
+"/cities/miami/": {
+"kw": "seo company in miami;seo services miami;miami seo agency",
+"type": "service",
+"example": "roofer in hialeah",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "bilingual;hurricane;municipalities"
+},
+"/cities/atlanta/": {
+"kw": "seo company in atlanta;atlanta seo agency;local seo company atlanta",
+"type": "service",
+"example": "electrician in marietta",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "perimeter;metro;address"
+},
+"/cities/phoenix/": {
+"kw": "seo company in phoenix;seo services phoenix az;local seo services phoenix",
+"type": "service",
+"example": "pool service in chandler",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "valley;heat;visitors"
+},
+"/cities/denver/": {
+"kw": "seo company in denver;denver seo agency;seo services denver",
+"type": "service",
+"example": "roofer in aurora",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "front range;hail;newcomers"
+},
+"/cities/fresno/": {
+"kw": "seo company in fresno;fresno seo agency;seo services fresno",
+"type": "service",
+"example": "hvac company in clovis",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "valley;clovis;towns"
+},
+"/cities/philadelphia/": {
+"kw": "seo company in philadelphia;philadelphia seo services;philadelphia seo agency",
+"type": "service",
+"example": "electrician in fishtown",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "rowhouse;main line;jersey"
+},
+"/cities/san-diego/": {
+"kw": "seo company in san diego;seo services san diego;local seo agency san diego",
+"type": "service",
+"example": "dentist in chula vista",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "county;military;bilingual"
+},
+"/cities/san-antonio/": {
+"kw": "seo company in san antonio;seo services san antonio;seo agency san antonio",
+"type": "service",
+"example": "hvac company in stone oak",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "loop;spanish;base"
+},
+"/cities/austin/": {
+"kw": "seo company in austin;seo services austin;austin seo agency",
+"type": "service",
+"example": "plumber in round rock",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "newcomers;suburbs;interstate"
+},
+"/cities/seattle/": {
+"kw": "seo company in seattle;seo services seattle;seattle seo agency",
+"type": "service",
+"example": "roofer in bellevue",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "eastside;rain;research"
+},
+"/cities/boston/": {
+"kw": "seo company in boston;boston seo agency;boston seo expert",
+"type": "service",
+"example": "mover in somerville",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "towns;students;winter"
+},
+"/cities/las-vegas/": {
+"kw": "seo company in las vegas;seo agency las vegas;las vegas seo services",
+"type": "service",
+"example": "pool service in henderson",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "valley;residents;heat"
+},
+"/cities/tampa/": {
+"kw": "seo company in tampa;seo services tampa fl;tampa seo agency",
+"type": "service",
+"example": "roofer in saint petersburg",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "bay;storm;retirees"
+},
+"/cities/charlotte/": {
+"kw": "seo company in charlotte;seo services charlotte nc;charlotte seo agency",
+"type": "service",
+"example": "hvac company in huntersville",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "state line;suburbs;newcomers"
+},
+"/cities/nashville/": {
+"kw": "seo company in nashville;seo services nashville;nashville seo agency",
+"type": "service",
+"example": "landscaper in franklin",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "county;growth;visitors"
+},
+"/cities/plano/": {
+"kw": "seo company in plano;seo services in plano;marketing agency in plano tx",
+"type": "service",
+"example": "orthodontist in plano",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "settled;switch;illinois"
+},
+"/cities/frisco/": {
+"kw": "seo company in frisco;frisco seo agency;seo service frisco",
+"type": "service",
+"example": "dentist in frisco",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "newcomers;subdivisions;colorado"
+},
+"/cities/mckinney/": {
+"kw": "seo company in mckinney;mckinney seo;web design mckinney tx",
+"type": "service",
+"example": "plumber in mckinney",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "surname;roads;growth"
+},
+"/cities/texas/": {
+"kw": "seo company in texas;seo services texas;seo agency texas",
+"type": "service",
+"example": "roofer in fort worth",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "metros;distance;spanish"
+},
+"/cities/california/": {
+"kw": "seo company in california;seo services california;california seo agency",
+"type": "service",
+"example": "dentist in sacramento",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "regions;bilingual;valley"
+},
+"/cities/florida/": {
+"kw": "seo company in florida;florida seo agency;florida seo expert",
+"type": "service",
+"example": "roofer in orlando",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "storm;seasonal;arrivals"
+},
+"/cities/georgia/": {
+"kw": "seo company in georgia;seo agency georgia;georgia seo company",
+"type": "service",
+"example": "hvac company in savannah",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "metro;coast;counties"
+},
+"/cities/arizona/": {
+"kw": "seo company in arizona;seo services arizona;arizona seo agency",
+"type": "service",
+"example": "hvac company in tucson",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "valley;heat;winter"
+},
+"/cities/colorado/": {
+"kw": "seo company in colorado;seo services colorado;colorado seo company",
+"type": "service",
+"example": "plumber in colorado springs",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "front range;mountain;hail"
+},
+"/cities/pennsylvania/": {
+"kw": "seo company in pennsylvania;seo services pennsylvania;seo agency in pennsylvania",
+"type": "service",
+"example": "contractor in pittsburgh",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "east;west;towns"
+},
+"/cities/north-carolina/": {
+"kw": "seo company in north carolina;seo services in north carolina;seo agency north carolina",
+"type": "service",
+"example": "dentist in raleigh",
+"original": "413;v1.0, Nov 23, 2026",
+"trade": "triangle;coast;newcomers"
+}
+}
